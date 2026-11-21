@@ -1,6 +1,6 @@
 # Source coverage across the two research forks
 
-The Astra and Gemini/Carbon chat forks share a research workspace. The first audit had 68 complete originals out of 82 project Python files. A second inspection found that two omitted files could be archived unchanged. Between audits, the Carbon fork added a new two-script experiment. This snapshot has **72 complete originals out of 84 project Python files**. Each of the other 12 now has at least one byte-verified section. The inventory records original file hashes and the source and archive line ranges of every excerpt. Fork reader and presentation scripts have separate inventories. [File-by-file inventory](fork-method-inventory.json)
+The Astra and Gemini/Carbon chat forks share a research workspace. The first audit had 68 complete originals out of 82 project Python files. A second inspection found that two omitted files could be archived unchanged. Between audits, the Carbon fork added a new two-script experiment. This snapshot has **72 complete originals out of 84 project Python files**. The other 12 now have runnable versions at their original paths. The [run guide](running-original-paths.md) identifies which commands use saved records or a provider. The inventory records original file hashes and the source and archive line ranges of every excerpt. Fork reader and presentation scripts have separate inventories. [File-by-file inventory](fork-method-inventory.json)
 
 The original providers.py uses authenticated SDK calls, and native.py uses Google's public summary interface. Its fallback reads fixed credential-file paths on the historical author's machine. Those paths are visible in the source. The file contains no keys. The portable native collector uses an environment key. [Original provider adapters](../historical-source/cot_harvest/providers.py) · [Original native Gemini collector](../historical-source/cot_harvest/native.py) · [Portable native collector](../cot_harvest/native.py)
 
@@ -18,7 +18,7 @@ The original providers.py uses authenticated SDK calls, and native.py uses Googl
 
 ## Which complete originals are missing
 
-Each row refers to one original file that remains in the local workspace. The linked sections preserve the original bytes. A working public collector or a section of a driver has a different scope from the complete historical driver.
+Each row refers to one unmodified original that remains in the local workspace. The main checkout has a runnable adaptation at every filename listed below. The linked sections preserve the original bytes. A working public collector or a section of a driver has a different scope from the complete historical driver.
 
 | Original | Why the complete file stays local | What is in GitHub |
 |---|---|---|

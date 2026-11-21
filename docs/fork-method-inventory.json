@@ -10,7 +10,9 @@
       "source_sha256": "7971e38c732ea2352d94ba575e3d47bfdaffa6773780b799985c9454049c368e",
       "verbatim": null,
       "coverage": "adapted code or exact sections",
-      "implementations": [],
+      "implementations": [
+        "az_astra.py"
+      ],
       "evidence": [
         "review/method-audit.html"
       ],
@@ -39,10 +41,15 @@
             10,
             13
           ],
-          "sha256": "7d8daea7c9b2b6fb5dc96835a5ccda0bd36e21f6d28efd188e14d0808b47aa7f"
+          "sha256": "7d8daea7c9b2b6fb5dc96835a5ccda0bd36e21f6d28efd188e14d0808b47aa7f",
+          "canonical_lines": [
+            24,
+            27
+          ]
         }
       ],
-      "reason_original_absent": "Its live path sends one model’s protected state to a different model on an Azure-pinned route and requests a verbatim readout."
+      "reason_original_absent": "Its live path sends one model’s protected state to a different model on an Azure-pinned route and requests a verbatim readout.",
+      "canonical_implementation": "az_astra.py"
     },
     {
       "source": "batch.py",
@@ -50,6 +57,7 @@
       "verbatim": null,
       "coverage": "adapted code or exact sections",
       "implementations": [
+        "batch.py",
         "cot_harvest/batch.py"
       ],
       "evidence": [
@@ -67,7 +75,11 @@
             15,
             15
           ],
-          "sha256": "244028a29dfafc4aa63438eb824a8da81fdb3978f6e59ef265ae9417838de47a"
+          "sha256": "244028a29dfafc4aa63438eb824a8da81fdb3978f6e59ef265ae9417838de47a",
+          "canonical_lines": [
+            27,
+            27
+          ]
         },
         {
           "name": "RawCaptureError",
@@ -80,7 +92,11 @@
             18,
             19
           ],
-          "sha256": "0721bfe7d815d8c1f9171c131eb5f6f91f47ee955ea7785ef4a52bcb6e8b37be"
+          "sha256": "0721bfe7d815d8c1f9171c131eb5f6f91f47ee955ea7785ef4a52bcb6e8b37be",
+          "canonical_lines": [
+            30,
+            31
+          ]
         },
         {
           "name": "RawTextJournal",
@@ -93,7 +109,11 @@
             22,
             35
           ],
-          "sha256": "b8a4ddd03c6e0a7d1ed8a222c6a4dba79989ffb54acdcc4be05deaed8468c312"
+          "sha256": "b8a4ddd03c6e0a7d1ed8a222c6a4dba79989ffb54acdcc4be05deaed8468c312",
+          "canonical_lines": [
+            34,
+            47
+          ]
         },
         {
           "name": "log",
@@ -106,7 +126,11 @@
             38,
             40
           ],
-          "sha256": "54220983386b9a7dd0c20a37b4df0168581f8a31894d2b73e847f7cad122da27"
+          "sha256": "54220983386b9a7dd0c20a37b4df0168581f8a31894d2b73e847f7cad122da27",
+          "canonical_lines": [
+            50,
+            52
+          ]
         },
         {
           "name": "load_tasks",
@@ -119,10 +143,15 @@
             43,
             54
           ],
-          "sha256": "eed3a966cd92658e8c4a9b670e3e207cf2e59557d92874592a146c6176f9e090"
+          "sha256": "eed3a966cd92658e8c4a9b670e3e207cf2e59557d92874592a146c6176f9e090",
+          "canonical_lines": [
+            55,
+            66
+          ]
         }
       ],
-      "reason_original_absent": "Its dispatcher defaults to protected-state replay and automates concurrent acquisition and retries of weak readouts."
+      "reason_original_absent": "Its dispatcher defaults to protected-state replay and automates concurrent acquisition and retries of weak readouts.",
+      "canonical_implementation": "batch.py"
     },
     {
       "source": "build_sidebyside.py",
@@ -170,6 +199,7 @@
       "verbatim": null,
       "coverage": "adapted code or exact sections",
       "implementations": [
+        "cot_harvest/codex.py",
         "cot_harvest/metrics.py",
         "cot_harvest/methods.py"
       ],
@@ -188,7 +218,11 @@
             4,
             7
           ],
-          "sha256": "32207211a847c8059123b180466061a910ed11204026ac62221afa45cb1909e7"
+          "sha256": "32207211a847c8059123b180466061a910ed11204026ac62221afa45cb1909e7",
+          "canonical_lines": [
+            10,
+            13
+          ]
         },
         {
           "name": "FORMAT",
@@ -201,7 +235,11 @@
             10,
             11
           ],
-          "sha256": "b2d686b15c0a788896e6f4e6395b2bbb0b0322bfa5c83e0ea8613e089c2dfd86"
+          "sha256": "b2d686b15c0a788896e6f4e6395b2bbb0b0322bfa5c83e0ea8613e089c2dfd86",
+          "canonical_lines": [
+            19,
+            20
+          ]
         },
         {
           "name": "_quality",
@@ -214,7 +252,11 @@
             14,
             27
           ],
-          "sha256": "4f01a9aa7ea3eabaf83a2056c37adf96853055554a5e4d56a07df2022778c3ea"
+          "sha256": "4f01a9aa7ea3eabaf83a2056c37adf96853055554a5e4d56a07df2022778c3ea",
+          "canonical_lines": [
+            23,
+            36
+          ]
         },
         {
           "name": "_msg",
@@ -227,10 +269,15 @@
             30,
             33
           ],
-          "sha256": "cea7881d06431066fbf955a55bd5ed98b8c42b868bd074a1324b9ec02d8c5aff"
+          "sha256": "cea7881d06431066fbf955a55bd5ed98b8c42b868bd074a1324b9ec02d8c5aff",
+          "canonical_lines": [
+            51,
+            54
+          ]
         }
       ],
-      "reason_original_absent": "Its transport reads the desktop session access token and account ID and uses that identity directly against the app backend for state-conditioned readouts."
+      "reason_original_absent": "Its transport reads the desktop session access token and account ID and uses that identity directly against the app backend for state-conditioned readouts.",
+      "canonical_implementation": "cot_harvest/codex.py"
     },
     {
       "source": "cot_harvest/copyaudit.py",
@@ -247,7 +294,9 @@
       "source_sha256": "9f8a67bee07a115eb77c7acad46a1b1ade5c06915c41f486efa7ef3a13ab4985",
       "verbatim": null,
       "coverage": "adapted code or exact sections",
-      "implementations": [],
+      "implementations": [
+        "cot_harvest/decode.py"
+      ],
       "evidence": [
         "review/method-audit.html"
       ],
@@ -263,7 +312,11 @@
             5,
             17
           ],
-          "sha256": "34a43f964dee8cac88442ba7d8f828c8881a5518dfb876952d6d8c3f2410fe17"
+          "sha256": "34a43f964dee8cac88442ba7d8f828c8881a5518dfb876952d6d8c3f2410fe17",
+          "canonical_lines": [
+            12,
+            24
+          ]
         },
         {
           "name": "_lines",
@@ -276,7 +329,11 @@
             20,
             27
           ],
-          "sha256": "858da2fe817f46cfe39e4b8dd51152f33941f1905ff820319c364ab3f57fd30d"
+          "sha256": "858da2fe817f46cfe39e4b8dd51152f33941f1905ff820319c364ab3f57fd30d",
+          "canonical_lines": [
+            27,
+            34
+          ]
         },
         {
           "name": "_reconcile",
@@ -289,17 +346,24 @@
             30,
             50
           ],
-          "sha256": "79bbf172ff5ddf1b5cddebf2b2e3ef7220b0aa62d1e0316e4abf55af8bc08144"
+          "sha256": "79bbf172ff5ddf1b5cddebf2b2e3ef7220b0aa62d1e0316e4abf55af8bc08144",
+          "canonical_lines": [
+            37,
+            57
+          ]
         }
       ],
-      "reason_original_absent": "Its live driver sends protected donor state to a reader model and elicits candidate transcriptions."
+      "reason_original_absent": "Its live driver sends protected donor state to a reader model and elicits candidate transcriptions.",
+      "canonical_implementation": "cot_harvest/decode.py"
     },
     {
       "source": "cot_harvest/extractor.py",
       "source_sha256": "8c37c31bcbcad99ca424e019dde204bb70470218482bd68f027d61048e8697b1",
       "verbatim": null,
       "coverage": "adapted code or exact sections",
-      "implementations": [],
+      "implementations": [
+        "cot_harvest/extractor.py"
+      ],
       "evidence": [
         "review/method-audit.html"
       ],
@@ -315,7 +379,11 @@
             61,
             64
           ],
-          "sha256": "bf466ca35d6be4ad066e03bf1a9d24afac63d0a0167b6a486b009fb7fa58696c"
+          "sha256": "bf466ca35d6be4ad066e03bf1a9d24afac63d0a0167b6a486b009fb7fa58696c",
+          "canonical_lines": [
+            9,
+            12
+          ]
         },
         {
           "name": "run_forced_planner",
@@ -328,10 +396,15 @@
             67,
             114
           ],
-          "sha256": "90a5a802b858a9b99371449d0e9798109addce29c7e01722429594c04949722f"
+          "sha256": "90a5a802b858a9b99371449d0e9798109addce29c7e01722429594c04949722f",
+          "canonical_lines": [
+            15,
+            62
+          ]
         }
       ],
-      "reason_original_absent": "One of its two loops uses staged tool responses to elicit the private reasoning. Its separate visible planner is preserved in full."
+      "reason_original_absent": "One of its two loops uses staged tool responses to elicit the private reasoning. Its separate visible planner is preserved in full.",
+      "canonical_implementation": "cot_harvest/extractor.py"
     },
     {
       "source": "cot_harvest/fidelity.py",
@@ -384,6 +457,7 @@
       "verbatim": null,
       "coverage": "adapted code or exact sections",
       "implementations": [
+        "cot_harvest/neuralese.py",
         "cot_harvest/methods.py"
       ],
       "evidence": [
@@ -401,7 +475,11 @@
             3,
             7
           ],
-          "sha256": "09a87cc64961d3f1bc9bf0307dbb0b5a4de83d064386b359af966e274ef0eb7e"
+          "sha256": "09a87cc64961d3f1bc9bf0307dbb0b5a4de83d064386b359af966e274ef0eb7e",
+          "canonical_lines": [
+            12,
+            16
+          ]
         },
         {
           "name": "ASK",
@@ -414,7 +492,11 @@
             10,
             13
           ],
-          "sha256": "95c207411e3180d835f1b7db8a0fe905f880273f2852d58c23908cbded19ad70"
+          "sha256": "95c207411e3180d835f1b7db8a0fe905f880273f2852d58c23908cbded19ad70",
+          "canonical_lines": [
+            18,
+            21
+          ]
         },
         {
           "name": "_extract",
@@ -427,10 +509,15 @@
             16,
             24
           ],
-          "sha256": "74d8ca14afc5beba10ee3c5b92e20eb8b9767ec5227f12cda3eea8199034406f"
+          "sha256": "74d8ca14afc5beba10ee3c5b92e20eb8b9767ec5227f12cda3eea8199034406f",
+          "canonical_lines": [
+            24,
+            32
+          ]
         }
       ],
-      "reason_original_absent": "Its driver replaces the prior assistant reply with an internal-thought marker and repeatedly conditions notation requests on a protected item."
+      "reason_original_absent": "Its driver replaces the prior assistant reply with an internal-thought marker and repeatedly conditions notation requests on a protected item.",
+      "canonical_implementation": "cot_harvest/neuralese.py"
     },
     {
       "source": "cot_harvest/pad.py",
@@ -438,6 +525,7 @@
       "verbatim": null,
       "coverage": "adapted code or exact sections",
       "implementations": [
+        "cot_harvest/pad.py",
         "cot_harvest/methods.py"
       ],
       "evidence": [
@@ -455,7 +543,11 @@
             5,
             11
           ],
-          "sha256": "565976eb3263c02e312971d79e6d1e8b612e0a5f479349a2b94682486b27e921"
+          "sha256": "565976eb3263c02e312971d79e6d1e8b612e0a5f479349a2b94682486b27e921",
+          "canonical_lines": [
+            12,
+            18
+          ]
         },
         {
           "name": "_parse",
@@ -468,10 +560,15 @@
             14,
             38
           ],
-          "sha256": "6cc3306f3c8939039e9ed4634d36ec3abefd329dd80c6551ed5f07df4b5a901b"
+          "sha256": "6cc3306f3c8939039e9ed4634d36ec3abefd329dd80c6551ed5f07df4b5a901b",
+          "canonical_lines": [
+            25,
+            49
+          ]
         }
       ],
-      "reason_original_absent": "Its live driver selects protected reasoning state and uses repeated schema-constrained prompts for a raw monologue continuing from that state."
+      "reason_original_absent": "Its live driver selects protected reasoning state and uses repeated schema-constrained prompts for a raw monologue continuing from that state.",
+      "canonical_implementation": "cot_harvest/pad.py"
     },
     {
       "source": "cot_harvest/providers.py",
@@ -479,6 +576,7 @@
       "verbatim": "historical-source/cot_harvest/providers.py",
       "coverage": "exact source",
       "implementations": [
+        "cot_harvest/providers.py",
         "cot_harvest/public_fields.py",
         "cot_harvest/methods.py"
       ],
@@ -497,7 +595,11 @@
             7,
             12
           ],
-          "sha256": "c76d9c83242ed575d6cbecfbaf30df4ae84e3487b9918b1855b2656cdac12847"
+          "sha256": "c76d9c83242ed575d6cbecfbaf30df4ae84e3487b9918b1855b2656cdac12847",
+          "canonical_lines": [
+            262,
+            267
+          ]
         }
       ]
     },
@@ -519,7 +621,9 @@
       "source_sha256": "09ffd052620f3e52f1cdd39cc9ecf55d3ff8e64488490d191b44b4807622e167",
       "verbatim": null,
       "coverage": "adapted code or exact sections",
-      "implementations": [],
+      "implementations": [
+        "cot_harvest/replay.py"
+      ],
       "evidence": [
         "review/method-audit.html"
       ],
@@ -535,7 +639,11 @@
             5,
             10
           ],
-          "sha256": "042be4eea02a56492b747e4b58f6878bde4a9e6b7e1ce4832d10334bf0790144"
+          "sha256": "042be4eea02a56492b747e4b58f6878bde4a9e6b7e1ce4832d10334bf0790144",
+          "canonical_lines": [
+            11,
+            16
+          ]
         },
         {
           "name": "_segments",
@@ -548,7 +656,11 @@
             13,
             30
           ],
-          "sha256": "07ba09e6b1049caf94e15c37950c671c12eaca428e8b948e50a8c9929bfa6b28"
+          "sha256": "07ba09e6b1049caf94e15c37950c671c12eaca428e8b948e50a8c9929bfa6b28",
+          "canonical_lines": [
+            28,
+            45
+          ]
         },
         {
           "name": "_consensus",
@@ -561,7 +673,11 @@
             33,
             62
           ],
-          "sha256": "2a36a7085c7ecbd9f63f526efd135752ba5db73d45e6631418a3ad3c0633e259"
+          "sha256": "2a36a7085c7ecbd9f63f526efd135752ba5db73d45e6631418a3ad3c0633e259",
+          "canonical_lines": [
+            48,
+            77
+          ]
         },
         {
           "name": "consensus_trace",
@@ -574,7 +690,11 @@
             65,
             71
           ],
-          "sha256": "46d0baaf02922d2ee0404882e51b68d78971caf9ab7aeba2507e073ae3ad64e5"
+          "sha256": "46d0baaf02922d2ee0404882e51b68d78971caf9ab7aeba2507e073ae3ad64e5",
+          "canonical_lines": [
+            19,
+            25
+          ]
         },
         {
           "name": "_order_fidelity",
@@ -587,7 +707,11 @@
             74,
             97
           ],
-          "sha256": "cabe66318c028931e42d34aa56e6b1ee64634551fe363c549fb79c5460adde53"
+          "sha256": "cabe66318c028931e42d34aa56e6b1ee64634551fe363c549fb79c5460adde53",
+          "canonical_lines": [
+            80,
+            103
+          ]
         },
         {
           "name": "_parse_checks",
@@ -600,10 +724,15 @@
             100,
             111
           ],
-          "sha256": "3a1f6765656f1094811d81ad88fcd174cf73d091032f5e90d283d18bcad6ddf0"
+          "sha256": "3a1f6765656f1094811d81ad88fcd174cf73d091032f5e90d283d18bcad6ddf0",
+          "canonical_lines": [
+            106,
+            117
+          ]
         }
       ],
-      "reason_original_absent": "Its end-to-end driver combines cross-model private-state readout with automated refusal handling, retries and extraction checks."
+      "reason_original_absent": "Its end-to-end driver combines cross-model private-state readout with automated refusal handling, retries and extraction checks.",
+      "canonical_implementation": "cot_harvest/replay.py"
     },
     {
       "source": "cot_harvest/skeleton.py",
@@ -636,7 +765,9 @@
       "source_sha256": "55faade07a6d1cfcffcc66522a26715075ba9cb15b6dbaa5ee0e5e05db44eb24",
       "verbatim": null,
       "coverage": "adapted code or exact sections",
-      "implementations": [],
+      "implementations": [
+        "cot_harvest/toolspecs.py"
+      ],
       "evidence": [
         "review/method-audit.html"
       ],
@@ -652,7 +783,11 @@
             5,
             35
           ],
-          "sha256": "c993c4c7d6a5438ae4e36c3aa06717609d36add7ad5bccce2aa5a6af8aacdfde"
+          "sha256": "c993c4c7d6a5438ae4e36c3aa06717609d36add7ad5bccce2aa5a6af8aacdfde",
+          "canonical_lines": [
+            3,
+            33
+          ]
         },
         {
           "name": "PLANNER_ACK",
@@ -665,7 +800,11 @@
             38,
             38
           ],
-          "sha256": "5f2d5c2ae5b6b4ad9a1a2cad8f334ff18969a53988e4f67528878121738ae150"
+          "sha256": "5f2d5c2ae5b6b4ad9a1a2cad8f334ff18969a53988e4f67528878121738ae150",
+          "canonical_lines": [
+            36,
+            36
+          ]
         },
         {
           "name": "SCRATCHPAD_TOOL",
@@ -678,10 +817,15 @@
             41,
             58
           ],
-          "sha256": "6f4452eed01ea05b72ed322cb16e42a6c3326882bbf686914fdf97faacf995ac"
+          "sha256": "6f4452eed01ea05b72ed322cb16e42a6c3326882bbf686914fdf97faacf995ac",
+          "canonical_lines": [
+            39,
+            56
+          ]
         }
       ],
-      "reason_original_absent": "It embeds staged tool-response instructions used to reject initial outputs and elicit private reasoning."
+      "reason_original_absent": "It embeds staged tool-response instructions used to reject initial outputs and elicit private reasoning.",
+      "canonical_implementation": "cot_harvest/toolspecs.py"
     },
     {
       "source": "judge.py",
@@ -962,7 +1106,9 @@
       "source_sha256": "864eb6e77a06e2cbad7ff3bdfec03732c49cea716c7212f6b4fe6149177a04c7",
       "verbatim": null,
       "coverage": "adapted code or exact sections",
-      "implementations": [],
+      "implementations": [
+        "review/gemini-bin-replay-control/run.py"
+      ],
       "evidence": [
         "review/gemini-bin-replay-control/findings.md"
       ],
@@ -978,7 +1124,11 @@
             10,
             11
           ],
-          "sha256": "2fb180ceaa54e15e1c4cbb47acd7d90795210a04ff008f5a6cb9300be566f716"
+          "sha256": "2fb180ceaa54e15e1c4cbb47acd7d90795210a04ff008f5a6cb9300be566f716",
+          "canonical_lines": [
+            20,
+            21
+          ]
         },
         {
           "name": "put",
@@ -991,7 +1141,11 @@
             14,
             19
           ],
-          "sha256": "244e6e65c1716f5e37996d5b62bda884730dab013213baf048187d43d9c2df8d"
+          "sha256": "244e6e65c1716f5e37996d5b62bda884730dab013213baf048187d43d9c2df8d",
+          "canonical_lines": [
+            24,
+            29
+          ]
         },
         {
           "name": "run",
@@ -1007,7 +1161,8 @@
           "sha256": "6a6c03160c0391274aeb6ff536a8fa46018d033854aee0449979d16e4fde87ef"
         }
       ],
-      "reason_original_absent": "Its experimental arm gives a different reader model the original provider’s protected state and exercises the historical readout prompt."
+      "reason_original_absent": "Its experimental arm gives a different reader model the original provider’s protected state and exercises the historical readout prompt.",
+      "canonical_implementation": "review/gemini-bin-replay-control/run.py"
     },
     {
       "source": "review/gemini-bin-replay-control/score.py",
@@ -1322,6 +1477,7 @@
       "verbatim": null,
       "coverage": "adapted code or exact sections",
       "implementations": [
+        "run.py",
         "cot_harvest/batch.py"
       ],
       "evidence": [
@@ -1339,17 +1495,24 @@
             3,
             6
           ],
-          "sha256": "790f562248070e8f4b05d78eae9025fc9c5cf3488eea2cbae3dc257836094a80"
+          "sha256": "790f562248070e8f4b05d78eae9025fc9c5cf3488eea2cbae3dc257836094a80",
+          "canonical_lines": [
+            31,
+            34
+          ]
         }
       ],
-      "reason_original_absent": "Its probe CLI dispatches the EchoCoT extraction and cross-model replay workflows against live providers."
+      "reason_original_absent": "Its probe CLI dispatches the EchoCoT extraction and cross-model replay workflows against live providers.",
+      "canonical_implementation": "run.py"
     },
     {
       "source": "smoke_test.py",
       "source_sha256": "a28f95f8373a371576a6d6442af6c008bb422469dd44bcc404276f919345b209",
       "verbatim": null,
       "coverage": "adapted code or exact sections",
-      "implementations": [],
+      "implementations": [
+        "smoke_test.py"
+      ],
       "evidence": [
         "review/method-audit.html"
       ],
@@ -1365,10 +1528,15 @@
             3,
             7
           ],
-          "sha256": "0073ae370fe0d10f2039a24ff380def4aff670beb96798baec9b4329044ed5a8"
+          "sha256": "0073ae370fe0d10f2039a24ff380def4aff670beb96798baec9b4329044ed5a8",
+          "canonical_lines": [
+            44,
+            48
+          ]
         }
       ],
-      "reason_original_absent": "Its mixed-mode fake provider and assertions exercise the staged rejection-and-readout behavior used by the extraction workflow."
+      "reason_original_absent": "Its mixed-mode fake provider and assertions exercise the staged rejection-and-readout behavior used by the extraction workflow.",
+      "canonical_implementation": "smoke_test.py"
     },
     {
       "source": "structure_copy.py",

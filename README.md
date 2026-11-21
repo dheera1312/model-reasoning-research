@@ -2,7 +2,7 @@
 
 Experiments on which reasoning-related outputs a buyer can obtain, how accurately the collector preserves them, and whether saved model state adds information beyond the original prompt and answer.
 
-[Two-fork method and source audit](docs/method-coverage.md) · [File-by-file source inventory](docs/fork-method-inventory.json) · [All 11 public collection modes](cot_harvest/METHODS.md)
+[Run the twelve restored paths](docs/running-original-paths.md) · [Two-fork method and source audit](docs/method-coverage.md) · [File-by-file source inventory](docs/fork-method-inventory.json) · [All 11 public collection modes](cot_harvest/METHODS.md)
 
 ## Start with a sample
 
@@ -42,6 +42,9 @@ Run from the checkout with Python 3.
 
 ```sh
 python3 tools/verify_method_inventory.py
+python3 tools/verify_original_scores.py
+python3 tools/verify_original_structured.py
+python3 tools/verify_original_cli.py
 python3 tools/verify_collector.py
 python3 tools/verify_visible_streams.py
 python3 tools/verify_public_collectors.py
