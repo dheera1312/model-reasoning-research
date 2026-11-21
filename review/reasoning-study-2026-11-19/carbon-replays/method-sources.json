@@ -90,5 +90,27 @@
       }
     ],
     "verbatim_source": "historical-source/review/reasoning-study-2026-11-19/bin_route_check.py"
+  },
+  {
+    "original_source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/experiment.py",
+    "source_sha256": "bf47e1f7ec8bc159da38420b3d2f4130b3c4a94fa276e624af3cd24ac2a8fa7b",
+    "packaged_implementations": [
+      {
+        "path": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/experiment.py",
+        "coverage": "Original same-provider fixed-layout trial driver. Requires the operator’s archived request and stream bodies."
+      }
+    ],
+    "verbatim_source": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/experiment.py"
+  },
+  {
+    "original_source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/evaluate.py",
+    "source_sha256": "fb46bc7419331f3f7c7c74647099f11a7b518b8c4093b3ff5db50e5cf2fffc10",
+    "packaged_implementations": [
+      {
+        "path": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/evaluate.py",
+        "coverage": "Original evaluator for the same-provider study. Verifies each received body, computes exact-route and optimality scores, and updates the local experiment ledger."
+      }
+    ],
+    "verbatim_source": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/evaluate.py"
   }
 ]

@@ -1,0 +1,13 @@
+Original summary and candidate scoring from the historical experiment. The live generation path is absent.
+
+    parts = []
+    for i in (r.choices[0].message.reasoning_details or []):
+        for c in (i.get('summary') or []) if isinstance(i, dict) else []:
+            parts.append(c.get('text', '') if isinstance(c, dict) else str(c))
+    summ = " ".join(parts)
+
+
+    if not texts: return None
+    best = min(texts, key=lambda t: abs(len(t) - max(1, target)))
+    return {"task": task, "trace": best, "summary": summ,
+            "copy": copy_rate(best, summ)["rate"], "len": len(best)}

@@ -1,0 +1,7 @@
+Original test assertions for the public planner. The mixed-mode fake provider is absent.
+
+    print("== Mode A (forced planner) ==")
+    r = run_forced_planner(FakeProvider(), "test task")
+    assert r["final_answer"] == "FINAL_ANSWER: 42", r["final_answer"]
+    assert r["trace_est_tokens"] > 0
+    print("  trace tokens ~", r["trace_est_tokens"], "| calls:", r["tool_calls"])

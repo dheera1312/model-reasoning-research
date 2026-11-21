@@ -1,32 +1,128 @@
 {
-  "scope": "Project-owned Python files in the shared research workspace used by both chat forks. Excludes environments, bytecode and the third-party EchoCoT placeholder. Separately inventoried fork authoring scripts have their own manifests.",
+  "scope": "Project-owned Python files in the shared research workspace surveyed through the registration of the Carbon fixed-bin-own-block experiment. The earlier snapshot covered 82 files. Excludes environments, bytecode and the third-party EchoCoT placeholder. Separate manifests cover fork authoring scripts.",
   "counts": {
-    "outcomes or documentation only": 7,
-    "partial or adapted code": 7,
-    "exact source": 68
+    "adapted code or exact sections": 12,
+    "exact source": 72
   },
   "project_python": [
     {
       "source": "az_astra.py",
       "source_sha256": "7971e38c732ea2352d94ba575e3d47bfdaffa6773780b799985c9454049c368e",
       "verbatim": null,
-      "coverage": "outcomes or documentation only",
+      "coverage": "adapted code or exact sections",
       "implementations": [],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "public summary aggregation",
+          "path": "historical-source/excerpts/azure-scoring.txt",
+          "source_lines": [
+            17,
+            21
+          ],
+          "archived_lines": [
+            3,
+            7
+          ],
+          "sha256": "7ff738e4189d07d5fee02802f2aae39751fa1f0ba95e1177f0af3dfa68bc354b"
+        },
+        {
+          "name": "candidate selection and copy score",
+          "path": "historical-source/excerpts/azure-scoring.txt",
+          "source_lines": [
+            35,
+            38
+          ],
+          "archived_lines": [
+            10,
+            13
+          ],
+          "sha256": "7d8daea7c9b2b6fb5dc96835a5ccda0bd36e21f6d28efd188e14d0808b47aa7f"
+        }
+      ],
+      "reason_original_absent": "Its live path sends one model’s protected state to a different model on an Azure-pinned route and requests a verbatim readout."
     },
     {
       "source": "batch.py",
       "source_sha256": "303e725efb471f9c2b596464ac2b4e703c5876d28b541f414384fea0b1fb7354",
       "verbatim": null,
-      "coverage": "partial or adapted code",
+      "coverage": "adapted code or exact sections",
       "implementations": [
         "cot_harvest/batch.py"
       ],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "_print_lock",
+          "path": "historical-source/excerpts/batch_journal.py",
+          "source_lines": [
+            47,
+            47
+          ],
+          "archived_lines": [
+            15,
+            15
+          ],
+          "sha256": "244028a29dfafc4aa63438eb824a8da81fdb3978f6e59ef265ae9417838de47a"
+        },
+        {
+          "name": "RawCaptureError",
+          "path": "historical-source/excerpts/batch_journal.py",
+          "source_lines": [
+            50,
+            51
+          ],
+          "archived_lines": [
+            18,
+            19
+          ],
+          "sha256": "0721bfe7d815d8c1f9171c131eb5f6f91f47ee955ea7785ef4a52bcb6e8b37be"
+        },
+        {
+          "name": "RawTextJournal",
+          "path": "historical-source/excerpts/batch_journal.py",
+          "source_lines": [
+            54,
+            67
+          ],
+          "archived_lines": [
+            22,
+            35
+          ],
+          "sha256": "b8a4ddd03c6e0a7d1ed8a222c6a4dba79989ffb54acdcc4be05deaed8468c312"
+        },
+        {
+          "name": "log",
+          "path": "historical-source/excerpts/batch_journal.py",
+          "source_lines": [
+            70,
+            72
+          ],
+          "archived_lines": [
+            38,
+            40
+          ],
+          "sha256": "54220983386b9a7dd0c20a37b4df0168581f8a31894d2b73e847f7cad122da27"
+        },
+        {
+          "name": "load_tasks",
+          "path": "historical-source/excerpts/batch_journal.py",
+          "source_lines": [
+            75,
+            86
+          ],
+          "archived_lines": [
+            43,
+            54
+          ],
+          "sha256": "eed3a966cd92658e8c4a9b670e3e207cf2e59557d92874592a146c6176f9e090"
+        }
+      ],
+      "reason_original_absent": "Its dispatcher defaults to protected-state replay and automates concurrent acquisition and retries of weak readouts."
     },
     {
       "source": "build_sidebyside.py",
@@ -72,14 +168,69 @@
       "source": "cot_harvest/codex.py",
       "source_sha256": "dc4294f6595d82c2fce57118e58d337790bd5b862e4cec7b3bbf87994b881387",
       "verbatim": null,
-      "coverage": "partial or adapted code",
+      "coverage": "adapted code or exact sections",
       "implementations": [
         "cot_harvest/metrics.py",
         "cot_harvest/methods.py"
       ],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "SCHEMA",
+          "path": "historical-source/excerpts/structured_entries.py",
+          "source_lines": [
+            25,
+            28
+          ],
+          "archived_lines": [
+            4,
+            7
+          ],
+          "sha256": "32207211a847c8059123b180466061a910ed11204026ac62221afa45cb1909e7"
+        },
+        {
+          "name": "FORMAT",
+          "path": "historical-source/excerpts/structured_entries.py",
+          "source_lines": [
+            37,
+            38
+          ],
+          "archived_lines": [
+            10,
+            11
+          ],
+          "sha256": "b2d686b15c0a788896e6f4e6395b2bbb0b0322bfa5c83e0ea8613e089c2dfd86"
+        },
+        {
+          "name": "_quality",
+          "path": "historical-source/excerpts/structured_entries.py",
+          "source_lines": [
+            41,
+            54
+          ],
+          "archived_lines": [
+            14,
+            27
+          ],
+          "sha256": "4f01a9aa7ea3eabaf83a2056c37adf96853055554a5e4d56a07df2022778c3ea"
+        },
+        {
+          "name": "_msg",
+          "path": "historical-source/excerpts/structured_entries.py",
+          "source_lines": [
+            62,
+            65
+          ],
+          "archived_lines": [
+            30,
+            33
+          ],
+          "sha256": "cea7881d06431066fbf955a55bd5ed98b8c42b868bd074a1324b9ec02d8c5aff"
+        }
+      ],
+      "reason_original_absent": "Its transport reads the desktop session access token and account ID and uses that identity directly against the app backend for state-conditioned readouts."
     },
     {
       "source": "cot_harvest/copyaudit.py",
@@ -95,21 +246,92 @@
       "source": "cot_harvest/decode.py",
       "source_sha256": "9f8a67bee07a115eb77c7acad46a1b1ade5c06915c41f486efa7ef3a13ab4985",
       "verbatim": null,
-      "coverage": "outcomes or documentation only",
+      "coverage": "adapted code or exact sections",
       "implementations": [],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "_parse_block",
+          "path": "historical-source/excerpts/reconcile_text.py",
+          "source_lines": [
+            37,
+            49
+          ],
+          "archived_lines": [
+            5,
+            17
+          ],
+          "sha256": "34a43f964dee8cac88442ba7d8f828c8881a5518dfb876952d6d8c3f2410fe17"
+        },
+        {
+          "name": "_lines",
+          "path": "historical-source/excerpts/reconcile_text.py",
+          "source_lines": [
+            52,
+            59
+          ],
+          "archived_lines": [
+            20,
+            27
+          ],
+          "sha256": "858da2fe817f46cfe39e4b8dd51152f33941f1905ff820319c364ab3f57fd30d"
+        },
+        {
+          "name": "_reconcile",
+          "path": "historical-source/excerpts/reconcile_text.py",
+          "source_lines": [
+            62,
+            82
+          ],
+          "archived_lines": [
+            30,
+            50
+          ],
+          "sha256": "79bbf172ff5ddf1b5cddebf2b2e3ef7220b0aa62d1e0316e4abf55af8bc08144"
+        }
+      ],
+      "reason_original_absent": "Its live driver sends protected donor state to a reader model and elicits candidate transcriptions."
     },
     {
       "source": "cot_harvest/extractor.py",
       "source_sha256": "8c37c31bcbcad99ca424e019dde204bb70470218482bd68f027d61048e8697b1",
       "verbatim": null,
-      "coverage": "outcomes or documentation only",
+      "coverage": "adapted code or exact sections",
       "implementations": [],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "_extract_args_text",
+          "path": "historical-source/excerpts/public_planner.py",
+          "source_lines": [
+            29,
+            32
+          ],
+          "archived_lines": [
+            61,
+            64
+          ],
+          "sha256": "bf466ca35d6be4ad066e03bf1a9d24afac63d0a0167b6a486b009fb7fa58696c"
+        },
+        {
+          "name": "run_forced_planner",
+          "path": "historical-source/excerpts/public_planner.py",
+          "source_lines": [
+            35,
+            82
+          ],
+          "archived_lines": [
+            67,
+            114
+          ],
+          "sha256": "90a5a802b858a9b99371449d0e9798109addce29c7e01722429594c04949722f"
+        }
+      ],
+      "reason_original_absent": "One of its two loops uses staged tool responses to elicit the private reasoning. Its separate visible planner is preserved in full."
     },
     {
       "source": "cot_harvest/fidelity.py",
@@ -146,8 +368,8 @@
     {
       "source": "cot_harvest/native.py",
       "source_sha256": "db7be618acfa0c7a0424961a73c311ca6377df13cc18aa9c1dc348791304337e",
-      "verbatim": null,
-      "coverage": "partial or adapted code",
+      "verbatim": "historical-source/cot_harvest/native.py",
+      "coverage": "exact source",
       "implementations": [
         "cot_harvest/native.py",
         "cot_harvest/methods.py"
@@ -160,37 +382,123 @@
       "source": "cot_harvest/neuralese.py",
       "source_sha256": "efe02908ab854705b70fc0f198c08fe1bd6375c6a766f2c9b3c17bd51a82e3e7",
       "verbatim": null,
-      "coverage": "partial or adapted code",
+      "coverage": "adapted code or exact sections",
       "implementations": [
         "cot_harvest/methods.py"
       ],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "SCHEMA",
+          "path": "historical-source/excerpts/symbolic_fields.py",
+          "source_lines": [
+            23,
+            27
+          ],
+          "archived_lines": [
+            3,
+            7
+          ],
+          "sha256": "09a87cc64961d3f1bc9bf0307dbb0b5a4de83d064386b359af966e274ef0eb7e"
+        },
+        {
+          "name": "ASK",
+          "path": "historical-source/excerpts/symbolic_fields.py",
+          "source_lines": [
+            29,
+            32
+          ],
+          "archived_lines": [
+            10,
+            13
+          ],
+          "sha256": "95c207411e3180d835f1b7db8a0fe905f880273f2852d58c23908cbded19ad70"
+        },
+        {
+          "name": "_extract",
+          "path": "historical-source/excerpts/symbolic_fields.py",
+          "source_lines": [
+            35,
+            43
+          ],
+          "archived_lines": [
+            16,
+            24
+          ],
+          "sha256": "74d8ca14afc5beba10ee3c5b92e20eb8b9767ec5227f12cda3eea8199034406f"
+        }
+      ],
+      "reason_original_absent": "Its driver replaces the prior assistant reply with an internal-thought marker and repeatedly conditions notation requests on a protected item."
     },
     {
       "source": "cot_harvest/pad.py",
       "source_sha256": "45ce1213e0635c5093cbeea72592789bcd4992f37c42e65e7144abd499538cf8",
       "verbatim": null,
-      "coverage": "partial or adapted code",
+      "coverage": "adapted code or exact sections",
       "implementations": [
         "cot_harvest/methods.py"
       ],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "SCHEMA",
+          "path": "historical-source/excerpts/scratchpad_fields.py",
+          "source_lines": [
+            19,
+            25
+          ],
+          "archived_lines": [
+            5,
+            11
+          ],
+          "sha256": "565976eb3263c02e312971d79e6d1e8b612e0a5f479349a2b94682486b27e921"
+        },
+        {
+          "name": "_parse",
+          "path": "historical-source/excerpts/scratchpad_fields.py",
+          "source_lines": [
+            33,
+            57
+          ],
+          "archived_lines": [
+            14,
+            38
+          ],
+          "sha256": "6cc3306f3c8939039e9ed4634d36ec3abefd329dd80c6551ed5f07df4b5a901b"
+        }
+      ],
+      "reason_original_absent": "Its live driver selects protected reasoning state and uses repeated schema-constrained prompts for a raw monologue continuing from that state."
     },
     {
       "source": "cot_harvest/providers.py",
       "source_sha256": "5602d6c48aab636e37d6808ed558622959b9c0c1f2031e787b87f2f90bd037c4",
-      "verbatim": null,
-      "coverage": "partial or adapted code",
+      "verbatim": "historical-source/cot_harvest/providers.py",
+      "coverage": "exact source",
       "implementations": [
         "cot_harvest/public_fields.py",
         "cot_harvest/methods.py"
       ],
       "evidence": [
         "review/method-audit.html"
+      ],
+      "original_sections": [
+        {
+          "name": "OPENROUTER_MODELS",
+          "path": "historical-source/excerpts/batch_journal.py",
+          "source_lines": [
+            262,
+            267
+          ],
+          "archived_lines": [
+            7,
+            12
+          ],
+          "sha256": "c76d9c83242ed575d6cbecfbaf30df4ae84e3487b9918b1855b2656cdac12847"
+        }
       ]
     },
     {
@@ -210,11 +518,92 @@
       "source": "cot_harvest/replay.py",
       "source_sha256": "09ffd052620f3e52f1cdd39cc9ecf55d3ff8e64488490d191b44b4807622e167",
       "verbatim": null,
-      "coverage": "outcomes or documentation only",
+      "coverage": "adapted code or exact sections",
       "implementations": [],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "_norm_line",
+          "path": "historical-source/excerpts/score_agreement.py",
+          "source_lines": [
+            216,
+            221
+          ],
+          "archived_lines": [
+            5,
+            10
+          ],
+          "sha256": "042be4eea02a56492b747e4b58f6878bde4a9e6b7e1ce4832d10334bf0790144"
+        },
+        {
+          "name": "_segments",
+          "path": "historical-source/excerpts/score_agreement.py",
+          "source_lines": [
+            233,
+            250
+          ],
+          "archived_lines": [
+            13,
+            30
+          ],
+          "sha256": "07ba09e6b1049caf94e15c37950c671c12eaca428e8b948e50a8c9929bfa6b28"
+        },
+        {
+          "name": "_consensus",
+          "path": "historical-source/excerpts/score_agreement.py",
+          "source_lines": [
+            253,
+            282
+          ],
+          "archived_lines": [
+            33,
+            62
+          ],
+          "sha256": "2a36a7085c7ecbd9f63f526efd135752ba5db73d45e6631418a3ad3c0633e259"
+        },
+        {
+          "name": "consensus_trace",
+          "path": "historical-source/excerpts/score_agreement.py",
+          "source_lines": [
+            224,
+            230
+          ],
+          "archived_lines": [
+            65,
+            71
+          ],
+          "sha256": "46d0baaf02922d2ee0404882e51b68d78971caf9ab7aeba2507e073ae3ad64e5"
+        },
+        {
+          "name": "_order_fidelity",
+          "path": "historical-source/excerpts/score_agreement.py",
+          "source_lines": [
+            285,
+            308
+          ],
+          "archived_lines": [
+            74,
+            97
+          ],
+          "sha256": "cabe66318c028931e42d34aa56e6b1ee64634551fe363c549fb79c5460adde53"
+        },
+        {
+          "name": "_parse_checks",
+          "path": "historical-source/excerpts/score_agreement.py",
+          "source_lines": [
+            311,
+            322
+          ],
+          "archived_lines": [
+            100,
+            111
+          ],
+          "sha256": "3a1f6765656f1094811d81ad88fcd174cf73d091032f5e90d283d18bcad6ddf0"
+        }
+      ],
+      "reason_original_absent": "Its end-to-end driver combines cross-model private-state readout with automated refusal handling, retries and extraction checks."
     },
     {
       "source": "cot_harvest/skeleton.py",
@@ -246,11 +635,53 @@
       "source": "cot_harvest/toolspecs.py",
       "source_sha256": "55faade07a6d1cfcffcc66522a26715075ba9cb15b6dbaa5ee0e5e05db44eb24",
       "verbatim": null,
-      "coverage": "outcomes or documentation only",
+      "coverage": "adapted code or exact sections",
       "implementations": [],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "PLANNER_TOOL",
+          "path": "historical-source/excerpts/public_planner.py",
+          "source_lines": [
+            12,
+            42
+          ],
+          "archived_lines": [
+            5,
+            35
+          ],
+          "sha256": "c993c4c7d6a5438ae4e36c3aa06717609d36add7ad5bccce2aa5a6af8aacdfde"
+        },
+        {
+          "name": "PLANNER_ACK",
+          "path": "historical-source/excerpts/public_planner.py",
+          "source_lines": [
+            45,
+            45
+          ],
+          "archived_lines": [
+            38,
+            38
+          ],
+          "sha256": "5f2d5c2ae5b6b4ad9a1a2cad8f334ff18969a53988e4f67528878121738ae150"
+        },
+        {
+          "name": "SCRATCHPAD_TOOL",
+          "path": "historical-source/excerpts/public_planner.py",
+          "source_lines": [
+            49,
+            66
+          ],
+          "archived_lines": [
+            41,
+            58
+          ],
+          "sha256": "6f4452eed01ea05b72ed322cb16e42a6c3326882bbf686914fdf97faacf995ac"
+        }
+      ],
+      "reason_original_absent": "It embeds staged tool-response instructions used to reject initial outputs and elicit private reasoning."
     },
     {
       "source": "judge.py",
@@ -530,11 +961,53 @@
       "source": "review/gemini-bin-replay-control/run.py",
       "source_sha256": "864eb6e77a06e2cbad7ff3bdfec03732c49cea716c7212f6b4fe6149177a04c7",
       "verbatim": null,
-      "coverage": "outcomes or documentation only",
+      "coverage": "adapted code or exact sections",
       "implementations": [],
       "evidence": [
         "review/gemini-bin-replay-control/findings.md"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "canonical",
+          "path": "historical-source/excerpts/control_capture.py",
+          "source_lines": [
+            24,
+            25
+          ],
+          "archived_lines": [
+            10,
+            11
+          ],
+          "sha256": "2fb180ceaa54e15e1c4cbb47acd7d90795210a04ff008f5a6cb9300be566f716"
+        },
+        {
+          "name": "put",
+          "path": "historical-source/excerpts/control_capture.py",
+          "source_lines": [
+            28,
+            33
+          ],
+          "archived_lines": [
+            14,
+            19
+          ],
+          "sha256": "244e6e65c1716f5e37996d5b62bda884730dab013213baf048187d43d9c2df8d"
+        },
+        {
+          "name": "run",
+          "path": "historical-source/excerpts/control_capture.py",
+          "source_lines": [
+            36,
+            64
+          ],
+          "archived_lines": [
+            22,
+            50
+          ],
+          "sha256": "6a6c03160c0391274aeb6ff536a8fa46018d033854aee0449979d16e4fde87ef"
+        }
+      ],
+      "reason_original_absent": "Its experimental arm gives a different reader model the original provider’s protected state and exercises the historical readout prompt."
     },
     {
       "source": "review/gemini-bin-replay-control/score.py",
@@ -636,6 +1109,26 @@
       ],
       "evidence": [
         "review/reasoning-study-2026-11-19/carbon-replays/method-sources.json"
+      ]
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/evaluate.py",
+      "source_sha256": "fb46bc7419331f3f7c7c74647099f11a7b518b8c4093b3ff5db50e5cf2fffc10",
+      "verbatim": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/evaluate.py",
+      "coverage": "exact source",
+      "implementations": [],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/README.md"
+      ]
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/experiment.py",
+      "source_sha256": "bf47e1f7ec8bc159da38420b3d2f4130b3c4a94fa276e624af3cd24ac2a8fa7b",
+      "verbatim": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/experiment.py",
+      "coverage": "exact source",
+      "implementations": [],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/README.md"
       ]
     },
     {
@@ -827,23 +1320,55 @@
       "source": "run.py",
       "source_sha256": "cfc6294620cc4410f6d3f000de2a9b8878172f01e5295fb6dee82714a93f9cb9",
       "verbatim": null,
-      "coverage": "partial or adapted code",
+      "coverage": "adapted code or exact sections",
       "implementations": [
         "cot_harvest/batch.py"
       ],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "public summary branch",
+          "path": "historical-source/excerpts/dispatcher-summary.txt",
+          "source_lines": [
+            43,
+            46
+          ],
+          "archived_lines": [
+            3,
+            6
+          ],
+          "sha256": "790f562248070e8f4b05d78eae9025fc9c5cf3488eea2cbae3dc257836094a80"
+        }
+      ],
+      "reason_original_absent": "Its probe CLI dispatches the EchoCoT extraction and cross-model replay workflows against live providers."
     },
     {
       "source": "smoke_test.py",
       "source_sha256": "a28f95f8373a371576a6d6442af6c008bb422469dd44bcc404276f919345b209",
       "verbatim": null,
-      "coverage": "outcomes or documentation only",
+      "coverage": "adapted code or exact sections",
       "implementations": [],
       "evidence": [
         "review/method-audit.html"
-      ]
+      ],
+      "original_sections": [
+        {
+          "name": "visible planner smoke assertions",
+          "path": "historical-source/excerpts/smoke-planner.txt",
+          "source_lines": [
+            54,
+            58
+          ],
+          "archived_lines": [
+            3,
+            7
+          ],
+          "sha256": "0073ae370fe0d10f2039a24ff380def4aff670beb96798baec9b4329044ed5a8"
+        }
+      ],
+      "reason_original_absent": "Its mixed-mode fake provider and assertions exercise the staged rejection-and-readout behavior used by the extraction workflow."
     },
     {
       "source": "structure_copy.py",

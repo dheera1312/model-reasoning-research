@@ -1,0 +1,22 @@
+{
+  "source_generation_id": "gen-1795223904-wV3hIwzfpEAsvgI2e6JH",
+  "source_stream_sha256": "b4173f6d936900f60f76cdb825760566cb93ba37da1ff4de17a8f62525842398",
+  "heldout_reply_chars": 16059,
+  "heldout_reply_sha256": "a939bd48473c45d890a42f4c2f458aa21ef1446ff6f4c5e0b2b2d4a33ebfb3d7",
+  "heldout_readable_chars": 4076,
+  "earlier_readable_chars_omitted": 5913,
+  "returned_block_chars": 28261,
+  "returned_block_sha256": "5ff47fe59e8d2dff4c213921fbdf9c25ae54d0f8907a07976c6ab9caa8574c6c",
+  "earlier_block_sha256": "242d733dcf155641d6dcd5818e0d90548974bacfa005560663079a4b0c8b0307",
+  "heldout_route": [
+    "S3",
+    "S4",
+    "F4",
+    "F1",
+    "S1",
+    "F3",
+    "S2",
+    "F2"
+  ],
+  "placeholder": "[Prior reply withheld.]"
+}

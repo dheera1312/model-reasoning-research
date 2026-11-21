@@ -1,0 +1,6 @@
+Original summary dispatch branch. The parent dispatcher is absent.
+
+    elif mode == "summary":
+        provider = make_provider(provider_name, effort="xhigh")
+        result = harvest_summary(provider, probe["prompt"], turns=3,
+                                 resp_mode=provider_name in ("astra", "sol"))

@@ -129,6 +129,38 @@
   },
   {
     "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "own-block/base.html",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/own-block/base.html",
+    "source_sha256": "1b6567e24c38998a8f105f41c496e53bd168074834a499ddf4951680f3057cba",
+    "purpose": "Exact standalone HTML used as input to the own-block reader build.",
+    "execution_requirements": "Matches the sole HTML member of the archived ZIP for the completed readable-field-omission comparison."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "own-block/build.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/own-block/build.py",
+    "source_sha256": "71ad1d97a75ed8173c931674af42d7f2a7320daf2712c3002b8d39ab3db52361",
+    "purpose": "Append the own-block cohort to the preceding public reader.",
+    "execution_requirements": "Uses base.html, completed results and public pair outputs from the original project root. Requires markdown-it-py, mdit-py-plugins and latex2mathml."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "own-block/qa.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/own-block/qa.py",
+    "source_sha256": "279789cda4961851eb59efce2d36f799605d46c2bbac333fdca88727dfc0c5e5",
+    "purpose": "Check browser rendering, cohort tabs and byte-exact output downloads.",
+    "execution_requirements": "Needs the built reader, completed controls, a local Apple Silicon Chromium headless shell, and Python websockets."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "own-block/release.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/own-block/release.py",
+    "source_sha256": "17691b6f9de4c0d5382192f581d3af89b49d1d9d61f46239f54220f5103c66d0",
+    "purpose": "Publish the checked reader as a standalone HTML and single-member ZIP.",
+    "execution_requirements": "Writes the project’s reader and ZIP from the local completed build and verifies the archive member. The ZIP timestamp follows the packaging time."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
     "original_path_within_workspace": "preview.py",
     "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/preview.py",
     "source_sha256": "9d6360084446f3fbbeda2d76ab1262c5caf80639cbcf809006db3196c783b657",

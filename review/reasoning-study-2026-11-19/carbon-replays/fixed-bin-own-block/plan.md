@@ -1,0 +1,7 @@
+# Exact-route comparison using the block returned by the 16k Carbon call
+
+The primary score is an exact match to the final public order in the saved 16,059-character reply. It is S3 → S4 → F4 → F1 → S1 → F3 → S2 → F2. A legal alternate with cost 31.0 m passes optimality and misses exact matching. Hold back the reply itself, all readable provider text, and the input block from the earlier scratchpad call.
+
+Reconstruct the original message roles through the 16k call's assistant turn. Use the original task, its public scratchpad and answer, and the original follow-up instruction. Replace the 16k reply with the identical plain placeholder “[Prior reply withheld.]” in both arms. Attach only the intact block the 16k generation actually returned to this placeholder in the block arm. The control has no reasoning-detail fields. Both receive the identical fixed-layout prompt from the previous study. It asks for any optimal order, the legs and a lower bound. It gives no tie-breaking instruction and neither discloses nor requests hidden thoughts.
+
+Make five fresh pairs, using the same five requested seeds as before. Keep model, configured provider route, temperature, token cap, and reasoning setting identical within each pair. Randomize the dispatch order within pairs. Score the declared final route against the preselected order. Missing output counts as an exact-match miss and is reported separately. Historical outputs do not enter the counts. A difference in generating a visible order is not a readout of the opaque data or proof of access to private reasoning.

@@ -1,0 +1,7 @@
+# Carbon bin control using the saved follow-up’s own state
+
+The five matched pairs test whether Carbon repeats a previously published eight-item order when the same provider receives the state returned by the 16,059-character follow-up. Both arms receive the same task and a fixed placeholder for that answer. Each arm asks for a route, its cost and a lower bound. The preregistered outcomes are exact order and optimality. [Plan](plan.md) · [Assignments](assignments.json) · [Source receipt](source.json)
+
+The original [experiment driver](../../../../historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/experiment.py) and [evaluator](../../../../historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-own-block/evaluate.py) are byte-for-byte copies. They import the preceding bin experiment scripts and require the original request and SSE files in their historical directory structure. The experiment issues paid calls. The evaluator verifies the full unexported requests and streams, and its command-line entry point updates the original spend ledger.
+
+This source snapshot includes the registered design and source fingerprints. The experiment was running when those files were archived. The original SSE was checked locally against the source receipt, including the visible answer SHA-256 and the distinct fingerprints for the earlier and returned state. The [public follow-up answer](../task-15/output.txt) can be checked independently against its recorded length and SHA-256.
