@@ -6,6 +6,8 @@ Experiments on which reasoning-related outputs a buyer can obtain, how accuratel
 
 ## Start with a sample
 
+[Read the completed eight-item bin comparison](review/bin-three-models-carbon-complete-2026-11-21/README.md) for the original prompt, all three provider-returned reasoning fields, and their same-call answers.
+
 | Model | Reader | What to look for |
 |---|---|---|
 | GPT-6 Astra | [Two-page PDF](review/astra-sample/astra-sample.pdf) · [Full outputs](review/astra-sample/astra-full-outputs.html) | A provider summary and its same-call bin answer, three requested scratchpads, and two controlled factor-replay experiments. |
