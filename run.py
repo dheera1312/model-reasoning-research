@@ -8,7 +8,7 @@ import json
 import sys
 from pathlib import Path
 
-from batch import harvest_summary
+from batch import harvest_summary, public_response_error
 from cot_harvest.extractor import run_forced_planner
 from cot_harvest.probes import PROBES
 from cot_harvest.providers import OpenRouterProvider, keys_available, make_provider as historical_provider
@@ -28,12 +28,29 @@ def run_probe(provider_name: str, probe: dict, mode: str, effort: str, samples: 
     if mode == "forced":
         provider = make_provider(provider_name, effort=effort)
         result = run_forced_planner(provider, probe["prompt"])
+        captured = any(isinstance(value, str) and value.strip()
+                       for call in result["calls"] for value in call["args"].values())
+        if not captured:
+            result["error"] = "No visible planner tool arguments were returned"
+        elif not (result["final_answer"] or "").strip():
+            result["error"] = "Planner ended before a final answer"
     elif mode == "summary":
         provider = make_provider(provider_name, effort="xhigh")
         result = harvest_summary(provider, probe["prompt"], turns=3,
                                  resp_mode=provider_name in ("astra", "sol"))
+        error = public_response_error(result)
+        if error:
+            result["error"] = error
     elif mode == "all":
-        result = {m: run_probe(provider_name, probe, m, effort) for m in ("forced", "summary")}
+        result = {}
+        for method in ("forced", "summary"):
+            try:
+                result[method] = run_probe(provider_name, probe, method, effort)
+            except Exception as exc:
+                result[method] = {"error": type(exc).__name__}
+        failed = [method for method, outcome in result.items() if outcome.get("error")]
+        if failed:
+            result["error"] = "Failed methods: " + ", ".join(failed)
     else:
         raise ValueError(f"Unsupported public mode {mode!r}")
     return result
@@ -70,6 +87,7 @@ def main(argv=None):
                 result = run_probe(args.provider, probe, args.mode, args.effort)
             except Exception as exc:
                 result = {"error": type(exc).__name__}
+            if result.get("error"):
                 failures += 1
                 print(f"  ERROR: {result['error']}")
             record = {

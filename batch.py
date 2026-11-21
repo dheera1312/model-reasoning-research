@@ -125,6 +125,16 @@ def collect_task(donor_name, task, effort, turns, mode, raw_sink=None):
     return result
 
 
+def public_response_error(result):
+    """Classify a saved response without discarding its text, finish status or visible parts."""
+    if result.get("error") or result.get("structured_error"):
+        return result.get("error") or result["structured_error"]
+    stops = result.get("statuses", [result.get("status")])
+    incomplete = {"length", "max_tokens", "content_filter", "safety", "recitation", "blocklist",
+                  "prohibited_content", "incomplete", "failed", "cancelled", "error"}
+    return next((f"Provider stop: {stop}" for stop in stops if str(stop).lower() in incomplete), None)
+
+
 def harvest_one(donor_name: str, task: dict, donor_effort: str, samples: int = 1,
                 donor_turns: int = 1, max_attempts: int = 1, mode: str = "summary",
                 raw_journal=None, *, first_attempt=1) -> dict:
@@ -136,8 +146,9 @@ def harvest_one(donor_name: str, task: dict, donor_effort: str, samples: int = 1
                     if raw_journal is not None else None)
         try:
             res = collect_task(donor_name, task, donor_effort, donor_turns, mode, raw_sink)
-            if res.get("structured_error"):
-                res["error"] = res["structured_error"]
+            error = public_response_error(res)
+            if error:
+                res["error"] = error
             break
         except RawCaptureError:
             raise
@@ -226,7 +237,7 @@ def main(argv=None):
                 ap.error(f"Task {task['id']!r} already has a different prompt in {out_path}")
             if any(k in previous and previous[k] != v for k, v in config.items()):
                 ap.error(f"Task {task['id']!r} already has a different collection configuration in {out_path}")
-            if previous["result"].get("error") or previous["result"].get("structured_error"):
+            if public_response_error(previous["result"]):
                 if args.retry_errors:
                     pending.append(task)
                 else:

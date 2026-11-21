@@ -89,6 +89,50 @@ def main():
                 assert batch.main(args) == 0 and out.read_bytes() == previous
                 assert client.mock_calls == prior_calls, mode
 
+            for name, content, finish in [
+                ("malformed", '{"scratchpad":2}', "stop"),
+                ("truncated", '{"scratchpad":"unfinished', "length"),
+                ("limited", '{"scratchpad":"2+2","answer":"4"}', "length"),
+            ]:
+                out = temp / (name + ".jsonl")
+                args = [str(task_file), "--out", str(out), "--donor", "astra",
+                        "--mode", "insolve", "--turns", "1", "--workers", "1"]
+                failed = chat(content, [raw_part])
+                failed["choices"][0]["finish_reason"] = finish
+                client.chat.completions.create.side_effect = None
+                client.chat.completions.create.return_value = failed
+                assert batch.main(args) == 1 and batch.main(args) == 1
+                result = json.loads(out.read_text())["result"]
+                assert result["message_content"] == content and result["status"] == finish and result["error"]
+                assert result["fields"]["reasoning_text"]["raw"]["parts"] == [raw_part]
+                journal = out.with_name(out.name + ".raw.jsonl")
+                assert json.loads(journal.read_text().splitlines()[0])["parts"] == [raw_part]
+                client.chat.completions.create.return_value = chat('{"scratchpad":"2+2","answer":"4"}')
+                assert batch.main([*args, "--retry-errors"]) == 0 and batch.main(args) == 0
+                retry = json.loads(out.read_text().splitlines()[1])
+                assert retry["attempt"] == 2 and retry["result"]["same_call_answer"] == "4"
+
+            for field_mode in ("text", "summary"):
+                out = temp / ("absent-" + field_mode + ".jsonl")
+                args = [str(task_file), "--out", str(out), "--donor", "astra",
+                        "--mode", field_mode, "--turns", "1", "--workers", "1"]
+                client.chat.completions.create.return_value = chat(answer, [])
+                ordinary = summary("unused", answer)
+                ordinary["output"][0]["summary"] = []
+                client.responses.create.return_value = ordinary
+                assert batch.main(args) == 0
+                res = json.loads(out.read_text())["result"]
+                assert res["summary_trace"] == "" and res["final_answer"] == answer
+                assert res["raw_text_turns"][0]["parts"] == [] and "error" not in res
+            unfinished = summary(raw_part, answer)
+            unfinished["status"] = "incomplete"
+            client.responses.create.return_value = unfinished
+            incomplete_path = temp / "incomplete-summary.jsonl"
+            assert batch.main([str(task_file), "--out", str(incomplete_path), "--donor", "astra",
+                               "--mode", "summary", "--turns", "1", "--workers", "1"]) == 1
+            res = json.loads(incomplete_path.read_text())["result"]
+            assert res["statuses"] == ["incomplete"] and res["raw_text_turns"][0]["parts"] == [raw_part]
+
             failure_out = temp / "failure.jsonl"
             args = [str(task_file), "--out", str(failure_out), "--donor", "astra",
                     "--mode", "text", "--turns", "1", "--workers", "1"]
@@ -127,7 +171,28 @@ def main():
             assert result["summary"]["final_answer"] == "Done."
             assert len(result["summary"]["raw_text_turns"]) == 3
 
-    print("Verified eight batch modes, duplicate-preserving journaling, resume, error retries, input collisions, and both probe modes using local fixtures.")
+        text_only = Mock()
+        text_only.start.return_value = ProviderResponse("A usable answer with no planner step.", [])
+        endless = FakeProvider()
+        endless.tool_result = lambda *a, **kw: endless.start("another step", {"name": "record_plan_step"})
+        for mode, provider, name in [("forced", text_only, "text-only"), ("all", text_only, "all-text-only"),
+                                      ("forced", endless, "tool-limit")]:
+            out = temp / (name + ".jsonl")
+            providers = [provider, Namespace(client=client, model="fixture", effort="xhigh")]
+            with patch.object(run, "make_provider", side_effect=providers):
+                assert run.main(["--probe", run.PROBES[0]["id"], "--provider", "astra",
+                                 "--mode", mode, "--out", str(out)]) == 1
+            result = json.loads(out.read_text())["result"]
+            if mode == "all":
+                assert "error" in result and result["summary"]["final_answer"] == "Done."
+                result = result["forced"]
+            assert result["error"]
+            if provider is text_only:
+                assert result["final_answer"] == text_only.start.return_value.text and result["tool_calls"] == 0
+            else:
+                assert result["final_answer"] is None and len(result["calls"]) == 12
+
+    print("Verified eight batch modes, duplicate-preserving journaling, resume, error retries, input collisions, malformed/truncated responses, absent fields, both probe modes, and incomplete tool plans using local fixtures.")
 
 
 if __name__ == "__main__":

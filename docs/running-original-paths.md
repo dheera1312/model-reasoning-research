@@ -1,6 +1,6 @@
 # Running the twelve restored paths
 
-All twelve historical filenames now resolve to code in the main checkout. The Git [source inventory](fork-method-inventory.json) identifies the complete originals kept in the archive and the specific original sections retained by each runnable version. Each table row links to the implementation that actually executes.
+All twelve historical filenames now resolve to code in the main checkout. Of the 36 sections previously verified in the historical-source archive, 34 also match byte-for-byte at the runnable paths. Two sections were adapted to read exported public data or construct a public-input request. The Git [source inventory](fork-method-inventory.json) identifies the complete originals kept in the archive and the specific original sections retained by each runnable version. Each table row links to the implementation that actually executes.
 
 ## Run against the archive
 
@@ -30,8 +30,8 @@ python3 run.py --provider astra --mode forced --probe math-hmmt --out /tmp/astra
 
 | Original path | Supported operation |
 |---|---|
-| [batch.py](../batch.py) | Collects `summary`, `text`, `insolve`, `pad`, `structured`, `neuralese`, `skeleton`, or `native`. Accepts plain-text tasks or JSONL with task IDs and prompts. |
-| [run.py](../run.py) | Runs a visible tool planner, a three-turn summary, or both on the registered probes. |
+| [batch.py](../batch.py) | Collects `summary`, `text`, `insolve`, `pad`, `structured`, `neuralese`, `skeleton`, or `native`. Accepts plain-text tasks or JSONL with task IDs and prompts. Resuming skips successful records. Add `--retry-errors` to retry failures while retaining the earlier attempt. |
+| [run.py](../run.py) | Runs a visible tool planner, a three-turn summary, or both on the registered probes. A planner call that supplies only answer text or exhausts its calls without a final answer exits with a failure and retains the response. |
 | [pad.py](../cot_harvest/pad.py) | Generates worked notes from the task and its visible answer. Records the original answer, returned notes, turn lengths, and whether each response met the original schema. |
 | [neuralese.py](../cot_harvest/neuralese.py) | Generates a symbolic solution from the task and visible answer. Records the returned notation and per-turn schema checks. |
 | [codex.py](../cot_harvest/codex.py) | Captures public structured entries through the Responses API. Accepts a caller-supplied public client. |
@@ -50,3 +50,21 @@ python3 -B smoke_test.py
 ```
 
 The scoring verifier runs the four saved-data commands. The structured verifier checks multi-round output, malformed data, refusal and incomplete responses through the public collection interfaces. The CLI verifier exercises all eight batch modes, the journal and resume path, and the probe runner using provider fixtures. Live hosted availability and account permissions are separate from these offline checks.
+
+## Fresh-clone verification record
+
+The collection and scoring code was exercised from a clean GitHub clone of commit `e98b9fa` using Python 3.12, OpenAI SDK 3.46.0 and Google Gen AI SDK 2.34.0. All eight batch modes and both probe modes completed with deterministic fixtures. A separate fixture exercised the real Responses SDK decoder, and a Google SDK fixture serialized two native summary calls. The four saved-data commands ran against the clone's archived records, including all 14 Gemini control outputs. The corpus check validated all 632 records. These checks made zero paid provider calls.
+
+The real-inference smoke test used an installed Llama 3.1 8B model over the local Ollama endpoint. It received a simple three-box depot-to-bin task. Its chat interface rejected the router's `low` thinking setting, so the compatible chat checks used `none`. The routed batch endpoint was redirected to loopback for this test.
+
+| Local method | Observed result |
+|---|---|
+| InSolve | The root batch runner saved a 464-character scratchpad and a same-call answer. |
+| Worked notes (pad) | The first follow-up failed validation. A repeat with revised task wording returned 2,643 characters and passed the original schema. |
+| Symbolic notation | Returned 713 characters and passed the schema. |
+| Public Responses entries | Returned one 1,759-character entry and passed the schema. |
+| Tool planner | The first prompt produced an answer and zero tool calls. An explicit request to use the planner produced one visible tool call, 406 characters of arguments and a final answer. The root probe CLI records a missing tool call or final answer as a failure. |
+| Skeleton | The batch runner returned status 1, 0 characters of rendered steps and 0 characters of answer. The saved error was `ValueError`. |
+| Public summary and typed reasoning text | The model answered both calls and exposed zero characters in either requested field. The raw journals recorded the empty arrays. |
+
+Google native collection and the optional hosted bin baseline were verified with fixtures. Live Gemini, Carbon, Astra and OpenRouter availability was untested. The local numbers establish execution and field capture. For the three-box task, several generated answers gave 12 m where five 4 m legs require 20 m.
