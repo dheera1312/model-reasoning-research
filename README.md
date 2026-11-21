@@ -6,7 +6,9 @@ Experiments on which reasoning-related outputs a buyer can obtain, how accuratel
 
 ## Start with a sample
 
-[Read the completed eight-item bin comparison](review/bin-three-models-carbon-complete-2026-11-21/README.md) for the original prompt, all three provider-returned reasoning fields, and their same-call answers.
+[Read the bin and drawer sample](review/bin-and-drawer/README.md) for both original prompts and the full saved reasoning fields and same-call answers from Carbon, Gemini 3.8 and Astra.
+
+[Read the completed eight-item bin comparison](review/bin-three-models-carbon-complete-2026-11-21/README.md) for the original bin capture and verification records.
 
 | Model | Reader | What to look for |
 |---|---|---|
