@@ -6,6 +6,8 @@ Experiments on which reasoning-related outputs a buyer can obtain, how accuratel
 
 ## Start with a sample
 
+[Compare replay and scratchpad styles on three tasks](review/gemini-carbon-three-tasks/README.md). The bin, drawer and ledge examples show Carbon follow-ups, reader outputs from Gemini 3.8 source calls, and both models’ requested scratchpads with their same-call answers.
+
 [Read the bin and drawer sample](review/bin-and-drawer/README.md) for both original prompts and the full saved reasoning fields and same-call answers from Carbon, Gemini 3.8 and Astra.
 
 [Read the completed eight-item bin comparison](review/bin-three-models-carbon-complete-2026-11-21/README.md) for the original bin capture and verification records.
