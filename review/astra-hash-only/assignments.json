@@ -1,0 +1,26 @@
+{
+  "open-01": {
+    "condition": "lookup",
+    "arm": "state"
+  },
+  "open-02": {
+    "condition": "lookup",
+    "arm": "buyer"
+  },
+  "open-03": {
+    "condition": "lookup",
+    "arm": "buyer"
+  },
+  "open-04": {
+    "condition": "lookup",
+    "arm": "state"
+  },
+  "open-05": {
+    "condition": "lookup",
+    "arm": "state"
+  },
+  "open-06": {
+    "condition": "lookup",
+    "arm": "buyer"
+  }
+}

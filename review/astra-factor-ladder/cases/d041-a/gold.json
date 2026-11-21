@@ -1,0 +1,72 @@
+{
+  "verified": true,
+  "checks": {
+    "length": true,
+    "ordered": true,
+    "odd": true,
+    "coprime": true,
+    "product": true,
+    "tag": true,
+    "ratio": true
+  },
+  "unique": true,
+  "admissible_count": 1,
+  "factorization": {
+    "a": {
+      "attempts": [
+        {
+          "limit_seconds": 25,
+          "seconds": 0.10534658300457522,
+          "status": "proved"
+        }
+      ],
+      "prime_powers": [
+        [
+          "3",
+          1
+        ],
+        [
+          "19",
+          1
+        ],
+        [
+          "44101",
+          1
+        ],
+        [
+          "4375920186398287503525599331995893",
+          1
+        ]
+      ]
+    },
+    "b": {
+      "attempts": [
+        {
+          "limit_seconds": 25,
+          "seconds": 0.10565949999727309,
+          "status": "proved"
+        }
+      ],
+      "prime_powers": [
+        [
+          "359",
+          1
+        ],
+        [
+          "52924791086350974930362116991643454039",
+          1
+        ]
+      ]
+    }
+  },
+  "status": "complete",
+  "admissible_openings": [
+    [
+      "11000000000000000000000000000000000000001",
+      "19000000000000000000000000000000000000001"
+    ]
+  ],
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "caller_elapsed_seconds": 0.2235
+}

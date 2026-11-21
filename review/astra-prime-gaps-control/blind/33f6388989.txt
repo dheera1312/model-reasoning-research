@@ -1,0 +1,1 @@
+One check is whether the support restrictions ensure triple dense divisibility for the least common multiples used in the sieve. A second is whether the numerical certificate suffices for DHL[40,2]. Together with an admissible tuple of diameter 186, that conclusion bounds the liminf of consecutive prime gaps by 186.

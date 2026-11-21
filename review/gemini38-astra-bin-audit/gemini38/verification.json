@@ -1,0 +1,30 @@
+{
+  "generation_id": "gen-1795104212-oReBVRgN8JHMVabdl56U",
+  "model": "google/gemini-3.8-flash",
+  "status": "completed",
+  "incomplete_details": null,
+  "event_types": {
+    "response.created": 1,
+    "response.in_progress": 1,
+    "response.output_item.added": 2,
+    "response.content_part.added": 1,
+    "response.output_text.delta": 29,
+    "response.output_text.done": 1,
+    "response.content_part.done": 1,
+    "response.output_item.done": 2,
+    "response.completed": 1
+  },
+  "verified_text_fields": [
+    {
+      "type": "output_text",
+      "deltas": 29,
+      "chars": 2927,
+      "sha256_utf8": "4a93742c574068f018e38c8d9df3e5ef57f35c76d17c71947e197f61086fe95e"
+    }
+  ],
+  "opaque_field_lengths": [
+    277
+  ],
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00276825
+}

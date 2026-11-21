@@ -1,0 +1,81 @@
+{
+  "receipts": {
+    "A": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.02551,
+      "native_tokens_reasoning": 426,
+      "finish_reason": "stop"
+    },
+    "B": {
+      "response_model": "openai/gpt-6-astra",
+      "total_cost": 0.05201,
+      "native_tokens_reasoning": 956,
+      "metadata_http_error": 404
+    },
+    "sample-01": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.003449,
+      "native_tokens_reasoning": 0,
+      "finish_reason": "stop"
+    },
+    "sample-02": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.02654,
+      "native_tokens_reasoning": 441,
+      "finish_reason": "stop"
+    },
+    "sample-03": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.00867,
+      "native_tokens_reasoning": 0,
+      "finish_reason": "stop"
+    },
+    "sample-04": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.0168925,
+      "native_tokens_reasoning": 0,
+      "finish_reason": "stop"
+    },
+    "sample-05": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.00867,
+      "native_tokens_reasoning": 0,
+      "finish_reason": "stop"
+    },
+    "sample-06": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.00867,
+      "native_tokens_reasoning": 0,
+      "finish_reason": "stop"
+    },
+    "sample-07": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.03029,
+      "native_tokens_reasoning": 516,
+      "finish_reason": "stop"
+    },
+    "sample-08": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.003449,
+      "native_tokens_reasoning": 0,
+      "finish_reason": "stop"
+    },
+    "sample-09": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.02094,
+      "native_tokens_reasoning": 329,
+      "finish_reason": "stop"
+    }
+  },
+  "total_usd": "0.2050905"
+}

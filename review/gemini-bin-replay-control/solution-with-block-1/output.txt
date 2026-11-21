@@ -1,0 +1,14 @@
+Here's the optimal strategy and a condition that changes it:
+
+**Optimal Travel-Distance Rule:** Sort items by bin.
+
+1.  **First Bin Trip:** Pick up all items destined for one bin (e.g., fragile). Travel to that bin and deposit them.
+2.  **Second Bin Trip:** Return to the table. Pick up all remaining items (sturdy). Travel to the other bin and deposit them.
+
+This minimizes travel by making only two round trips, visiting each bin once.
+
+**Condition That Changes Sort Order:**
+
+The optimal order changes if there's a **significant time cost associated with handling one item type more than the other**, or if **one bin is much closer than the other and the cost of travel outweighs the benefit of grouping.**
+
+For example, if fragile items are exceptionally delicate and require a slow, careful pickup/placement process, and the sturdy bin is very close, it *might* be slightly more efficient to alternate if the number of fragile items is small. However, for 8 items and bins on opposite sides, the initial strategy is generally superior.

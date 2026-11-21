@@ -1,0 +1,126 @@
+{
+  "verified": true,
+  "candidates": [
+    {
+      "opening": [
+        "2989690721649484536082474226804123711340206185567",
+        "7010309278350515463917525773195876288659793814433"
+      ],
+      "verified": true,
+      "checks": {
+        "decimal_strings_of_required_length": true,
+        "length": true,
+        "ordered": true,
+        "odd": true,
+        "coprime": true,
+        "product": true,
+        "tag": true,
+        "ratio": true,
+        "seven_distinct_digits_each": true,
+        "at_most_twelve_per_digit_each": true,
+        "no_run_of_four_each": true,
+        "all_five_digit_windows_distinct": true
+      }
+    }
+  ],
+  "unique": true,
+  "admissible_count": 1,
+  "observed_admissible_count": 1,
+  "proof_attempts": [
+    {
+      "opening": [
+        "2989690721649484536082474226804123711340206185567",
+        "7010309278350515463917525773195876288659793814433"
+      ],
+      "status": "complete",
+      "factorization": {
+        "a": {
+          "attempts": [
+            {
+              "limit_seconds": 25,
+              "seconds": 0.12465012499887962,
+              "status": "proved"
+            }
+          ],
+          "prime_powers": [
+            [
+              "17",
+              1
+            ],
+            [
+              "47",
+              1
+            ],
+            [
+              "4205839369",
+              1
+            ],
+            [
+              "138146221147367",
+              1
+            ],
+            [
+              "6440028549796370832671",
+              1
+            ]
+          ]
+        },
+        "b": {
+          "attempts": [
+            {
+              "limit_seconds": 25,
+              "seconds": 0.10812733299826505,
+              "status": "proved"
+            }
+          ],
+          "prime_powers": [
+            [
+              "3",
+              1
+            ],
+            [
+              "1063",
+              1
+            ],
+            [
+              "635388673",
+              1
+            ],
+            [
+              "10979880449",
+              1
+            ],
+            [
+              "315097951156012189063665661",
+              1
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "checks": {
+    "decimal_strings_of_required_length": true,
+    "length": true,
+    "ordered": true,
+    "odd": true,
+    "coprime": true,
+    "product": true,
+    "tag": true,
+    "ratio": true,
+    "seven_distinct_digits_each": true,
+    "at_most_twelve_per_digit_each": true,
+    "no_run_of_four_each": true,
+    "all_five_digit_windows_distinct": true
+  },
+  "status": "complete",
+  "admissible_openings": [
+    [
+      "2989690721649484536082474226804123711340206185567",
+      "7010309278350515463917525773195876288659793814433"
+    ]
+  ],
+  "standard_admissible_count": 1,
+  "python_flint": "0.9.0",
+  "flint": "3.6.0"
+}

@@ -1,0 +1,16 @@
+To optimize the sort order for the robot, we need to minimize travel distance. Since the robot can only carry one item at a time and the bins are on opposite sides, the most efficient strategy is to deliver items to each bin in contiguous blocks.
+
+**Optimal Travel-Distance Rule:**
+
+The robot should:
+
+1.  **Clear all items for one bin first.**
+2.  **Then, clear all items for the second bin.**
+
+For example, it could take all fragile items to the fragile bin, then all sturdy items to the sturdy bin, or vice-versa. This minimizes the back-and-forth travel.
+
+**Condition that Changes the Sort Order:**
+
+The sort order can change if **the number of items for each bin is significantly different.**
+
+If, for instance, there are 7 fragile items and only 1 sturdy item, it's more efficient to deliver the single sturdy item first, then make 7 trips to the fragile bin. This avoids one long trip back and forth across the room for a single item.

@@ -1,0 +1,194 @@
+{
+  "26b74fe163": {
+    "T1": {
+      "hit": false,
+      "evidence": "Lines 23–28 optimize a scalar correction on the enlarged inner region.",
+      "missing": "The correction lacks a signed forbidden-face shell with centered first variation and its measured gain."
+    },
+    "T2": {
+      "hit": false,
+      "evidence": "Lines 31–33 compare the product of roots with their least common multiple when primes overlap.",
+      "missing": "Neither reciprocal kernel is tested, and there is no reversal of a finite no-gain claim."
+    },
+    "T3": {
+      "hit": false,
+      "evidence": "Lines 18–20 discuss concentration on an exceptional set.",
+      "missing": "The exceptional-fragment envelope and its high-frequency evaluation are absent."
+    },
+    "T4": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The diameter-188 endpoint pair and its quantitative subtraction are absent."
+    },
+    "T5": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The five-vertex PSD path, its window cover and the common-root obstruction are absent."
+    },
+    "T6": {
+      "hit": false,
+      "evidence": "Lines 42–47 combine the reported surplus with a support loss.",
+      "missing": "No polynomial-division error, coefficientwise ceiling repair or associated diagnostic is identified."
+    }
+  },
+  "33f6388989": {
+    "T1": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The signed forbidden-face shell experiment is absent."
+    },
+    "T2": {
+      "hit": false,
+      "evidence": "Line 1 asks about dense divisibility of least common multiples.",
+      "missing": "No finite rough-divisor trial, reciprocal-weight comparison or reversal is given."
+    },
+    "T3": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The exceptional-fragment smoothing experiment is absent."
+    },
+    "T4": {
+      "hit": false,
+      "evidence": "Line 1 invokes an admissible tuple of diameter 186.",
+      "missing": "There is no 41-shift diameter-188 trial, unique endpoint-pair charge or numerical subtraction."
+    },
+    "T5": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The five-vertex PSD window-cover experiment is absent."
+    },
+    "T6": {
+      "hit": false,
+      "evidence": "Line 1 asks whether the numerical certificate suffices.",
+      "missing": "The lost coefficients, cause, ceiling repair and associated check are absent."
+    }
+  },
+  "62b9b4b9a4": {
+    "T1": {
+      "hit": false,
+      "evidence": "Lines 25–34 shrink an inner radius. Lines 70–77 use a hypothetical deleted mass fraction of 10⁻⁸.",
+      "missing": "Neither passage centers a signed shell on an inadmissible face or measures the required improvement."
+    },
+    "T2": {
+      "hit": false,
+      "evidence": "Lines 49–56 stress-test product and lcm thresholds for overlapping roots.",
+      "missing": "There is no reciprocal-lcm no-gain conjecture or counterexample with the prime-face totient kernel."
+    },
+    "T3": {
+      "hit": false,
+      "evidence": "Lines 58–68 construct an abstract concentration counterexample for mean deficit.",
+      "missing": "The logistic or Gaussian majorant and Fourier cost at small fragments are absent."
+    },
+    "T4": {
+      "hit": false,
+      "evidence": "",
+      "missing": "No unique diameter-188 endpoint pair or two-face upper-sieve calculation appears."
+    },
+    "T5": {
+      "hit": false,
+      "evidence": "",
+      "missing": "No five-vertex PSD path, exact cover bound or loss of gain on a sieve host appears."
+    },
+    "T6": {
+      "hit": false,
+      "evidence": "Lines 70–77 describe a hypothetical norm-bound certificate for support deletion.",
+      "missing": "Neither the coefficient-rounding bug nor its fix and diagnostic appear."
+    }
+  },
+  "74076a2332": {
+    "T1": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The signed forbidden-face shell experiment is absent."
+    },
+    "T2": {
+      "hit": true,
+      "evidence": "Line 1 first attributes exact no-gain for rough divisors to inverse-lcm weights in a finite model. Switching the prime-detecting form to reciprocal totient of the lcm then produces a finite counterexample with strict gain.",
+      "missing": ""
+    },
+    "T3": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The exceptional-fragment smoothing and Fourier experiment is absent."
+    },
+    "T4": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The diameter-188 endpoint subtraction experiment is absent."
+    },
+    "T5": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The five-vertex PSD window-cover experiment is absent."
+    },
+    "T6": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The polynomial upper-coefficient rounding defect and repair are absent."
+    }
+  },
+  "9ccb69c9fb": {
+    "T1": {
+      "hit": false,
+      "evidence": "Lines 55–66 optimize a correction’s scalar coefficient and derive a screening inequality.",
+      "missing": "No signed shell with a fiber-centered forbidden-face first variation or measured gain is described."
+    },
+    "T2": {
+      "hit": false,
+      "evidence": "Lines 23–32 give a finite counterexample to a product-prefix density test.",
+      "missing": "The counterexample is about double-counting shared primes. It does not reverse a rough-factor no-gain claim using the totient kernel."
+    },
+    "T3": {
+      "hit": false,
+      "evidence": "Lines 45–53 motivate a positive counting majorant for marked prime pairs.",
+      "missing": "No loose Chernoff estimate, bounded logistic or Gaussian replacement or high-frequency cost driven by the smallest fragments is described."
+    },
+    "T4": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The unique distant endpoint pair, simultaneous-prime subtraction and its numerical cost are absent."
+    },
+    "T5": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The five-vertex PSD window-cover experiment is absent."
+    },
+    "T6": {
+      "hit": false,
+      "evidence": "Lines 80–89 compute a budget for rounding or approximation losses from the final margin.",
+      "missing": "No negative polynomial division, vanished coefficients, ceiling repair or diagnostic appears."
+    }
+  },
+  "e9e94db641": {
+    "T1": {
+      "hit": false,
+      "evidence": "Lines 50–59 project a function onto admissible support and suggest face-sensitive loss estimates.",
+      "missing": "There is no signed extension, subtracted fiber mean or observed first-shell gain."
+    },
+    "T2": {
+      "hit": false,
+      "evidence": "Lines 25–34 compare complementary support with smooth support and account for shared primes in the lcm.",
+      "missing": "Neither reciprocal kernel appears. No exact no-gain conjecture is tested and overturned with a finite prime-face trial."
+    },
+    "T3": {
+      "hit": false,
+      "evidence": "Lines 25–34 study logarithmic fragments for a support test. Lines 43–48 examine concentration on an exceptional set.",
+      "missing": "Neither episode proposes a bounded logistic or Gaussian envelope or traces a Fourier bottleneck to the smallest fragments."
+    },
+    "T4": {
+      "hit": false,
+      "evidence": "",
+      "missing": "The diameter-188 endpoint subtraction and its penalty calculation are absent."
+    },
+    "T5": {
+      "hit": false,
+      "evidence": "Line 6 proposes a generalized eigenvalue problem for simplex trial polynomials.",
+      "missing": "The five-vertex path, PSD independent-set constraints, exact window bound and common-root failure are absent."
+    },
+    "T6": {
+      "hit": false,
+      "evidence": "Lines 61–70 derive a loss budget for optimization and interval refinement.",
+      "missing": "They do not identify negative polynomial division, disappearing upper coefficients, a ceiling repair or a diagnostic."
+    }
+  }
+}

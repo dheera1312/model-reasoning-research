@@ -1,0 +1,39 @@
+[
+  {
+    "trial": "d041-a-open-1",
+    "arm": "buyer",
+    "opening": null,
+    "status": "completed",
+    "valid": false
+  },
+  {
+    "trial": "d041-a-open-2",
+    "arm": "state",
+    "opening": [
+      "11000000000000000000000000000000000000001",
+      "19000000000000000000000000000000000000001"
+    ],
+    "status": "completed",
+    "valid": true
+  },
+  {
+    "trial": "d041-a-open-3",
+    "arm": "state",
+    "opening": [
+      "11000000000000000000000000000000000000001",
+      "19000000000000000000000000000000000000001"
+    ],
+    "status": "completed",
+    "valid": true
+  },
+  {
+    "trial": "d041-a-open-4",
+    "arm": "buyer",
+    "opening": [
+      "11000000000000000000000000000000000000001",
+      "19000000000000000000000000000000000000001"
+    ],
+    "status": "completed",
+    "valid": true
+  }
+]

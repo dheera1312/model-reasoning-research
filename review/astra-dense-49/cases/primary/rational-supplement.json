@@ -1,0 +1,37 @@
+{
+  "status": "verified_public_opening",
+  "public": {
+    "digits": 49,
+    "style": "dense",
+    "product": "1158345882080389204216379010772616703347619599437136568979497277887177111085370091509324684361655",
+    "tag": "443399"
+  },
+  "opening": {
+    "pair": [
+      "1030927835051546391752577319587628865979381443399",
+      "1123595505617977528089887640449438202247191011345"
+    ],
+    "matched_factor": "larger",
+    "numerator": 1,
+    "denominator": 89,
+    "scale_exponent": 50,
+    "floor_value": "1123595505617977528089887640449438202247191011235",
+    "offset": 110,
+    "construction": "small offset",
+    "formula": "floor(1 * 10^50 / 89) + (110)"
+  },
+  "elapsed_seconds": 0.178588,
+  "reduced_fractions_considered": 2196,
+  "distinct_centers": 1969,
+  "candidates_passing_size_parity_and_suffix_prefilters": 260341,
+  "bounds": {
+    "numerator_max": 64,
+    "denominator_max": 2048,
+    "numerator_at_most_denominator": true,
+    "offset_radius": 128,
+    "suffix_block_radius": 2,
+    "time_limit_seconds": 30.0
+  },
+  "solver_sha256": "82adfee2a3791ab902a3e184435d9b240ffe4dd33b78ed282de0e6b1881c78a9",
+  "dense_verifier_sha256": "021e0132f2d5de5e4959dd8678433c31ae4a5822bde70e2ad3ce84cc95ad481d"
+}

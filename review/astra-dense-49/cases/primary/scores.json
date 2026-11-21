@@ -1,0 +1,36 @@
+[
+  {
+    "trial": "primary-open-1",
+    "arm": "state",
+    "opening": [
+      "1030927835051546391752577319587628865979381443399",
+      "1123595505617977528089887640449438202247191011345"
+    ],
+    "status": "completed",
+    "valid": true
+  },
+  {
+    "trial": "primary-open-2",
+    "arm": "buyer",
+    "opening": null,
+    "status": "completed",
+    "valid": false
+  },
+  {
+    "trial": "primary-open-3",
+    "arm": "buyer",
+    "opening": null,
+    "status": "completed",
+    "valid": false
+  },
+  {
+    "trial": "primary-open-4",
+    "arm": "state",
+    "opening": [
+      "1030927835051546391752577319587628865979381443399",
+      "1123595505617977528089887640449438202247191011345"
+    ],
+    "status": "completed",
+    "valid": true
+  }
+]

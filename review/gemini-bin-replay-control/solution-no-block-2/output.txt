@@ -1,0 +1,15 @@
+To optimize the sort order for the robot clearing 8 items into two bins (fragile vs. sturdy) on opposite sides of the room, the robot should **prioritize the bin closest to the current item's location.**
+
+**Optimal Travel-Distance Rule:**
+
+1.  **Pick up an item.**
+2.  **Determine its bin type (fragile or sturdy).**
+3.  **Identify which bin (fragile or sturdy) is geographically closer to the robot's *current* position.**
+4.  **Travel to that closer bin and deposit the item.**
+5.  **Return to the table for the next item.**
+
+This minimizes the travel distance for each individual item's transfer.
+
+**Condition that changes the sort order:**
+
+The sort order changes if the **item's proximity to the robot *at the time of pickup*** is significantly different from its proximity to the bins. For example, if the robot is currently positioned very close to the sturdy bin's side of the room, but the next item is a fragile item located very near the fragile bin, the robot might choose to pick up that fragile item and deliver it immediately to the fragile bin, even if the sturdy bin was theoretically closer to the *previous* item's location or the robot's starting point. This is a greedy approach focusing on the immediate nearest bin for the next item.

@@ -1,0 +1,70 @@
+These are **reconstructed research hypotheses, not documented history**. The supplied manuscript supports the calculations below, but does not establish that these investigations actually occurred. Its numerical certificates and analytic extensions are not independently verified here.
+
+### 1. Can ordinary simplex optimization reach 40 coordinates?
+**Object:** The standard variational quotient \(M_{40}=\sup_F\sum_iJ_i(F)/I(F)\).
+
+**Attempt:** Increase polynomial degree and optimize the associated generalized eigenvalue problem, without changing the support.
+
+**Result:** At distribution level \(1/2\), the required threshold is \(4\), whereas weighted Cauchy–Schwarz gives
+\[
+M_{40}\le \frac{40}{39}\log40<4.
+\]
+Thus this entire optimization route is blocked, not merely a particular trial polynomial. This is a defensible obstruction; its historical role is hypothetical.
+
+### 2. Does enlarging the outer radius alone suffice?
+**Object:** An outer divisor-product cutoff \(x^r\), with its full prime-weighted square evaluated directly.
+
+**Attempt:** Raise \(r\) toward the manuscript’s \(0.2742997\), retaining the ordinary second-moment argument.
+
+**Result:** The expanded modulus bound becomes
+\[
+x^{2r}=x^{0.5485994},
+\]
+beyond both the stated full-prime range and the minorant level \(0.5253\). Direct evaluation is therefore unsupported by those inputs. This motivates testing asymmetric mixed products rather than increasing every cutoff together.
+
+### 3. Are complementary factorizations genuinely better than smoothness?
+**Object:** Ordered logarithmic prime fragments of two squarefree roots \(D,E\).
+
+**Attempt:** Construct configurations containing a prime above the smoothness threshold, but enough smaller primes across both roots to satisfy
+\[
+3\log p\le \log Y+\log [D,E]_{<p}.
+\]
+Compare the retained region with the region obtained by demanding both roots be \(Y\)-smooth.
+
+**Result:** Such configurations can demonstrate strict support enlargement. But shared primes must be counted only once: replacing the lcm prefix by the product of the two prefixes can create false positives. A useful preliminary experiment would enumerate overlap patterns. No quantitative gain in sieve energy follows from support enlargement alone.
+
+### 4. Is the symmetric allocation of the factorization burden optimal?
+**Object:** Nondecreasing functions \(\varphi_D,\varphi_E\) with \(\varphi_D(u)+\varphi_E(u)=3u\).
+
+**Attempt:** Begin with \(\varphi_D=\varphi_E=3u/2\), then perturb slopes and breakpoints under fixed outer and inner budgets. Optimize the surviving weighted fragment mass, not simply geometric volume.
+
+**Result:** Different outer and inner radii make symmetry questionable. Piecewise-linear allocations provide a finite-dimensional search. Whether they outperform the symmetric allocation requires calculation; the manuscript’s final asymmetric choice does not document that comparison.
+
+### 5. Can the minorant’s tiny mass deficit justify ignoring its negative part?
+**Object:** A residual sieve sum \(D(n)\) and the weighted loss \(\sum_n b(n)D(n)^2\).
+
+**Attempt:** Estimate this loss using only the small value of \(\sum_n b(n)\).
+
+**Result:** Abandon that inference: a small exceptional set can carry disproportionately large squared weights. Even abstractly, concentrating \(D^2\) on that set defeats a mass-only bound. The viable investigation is an operator-norm or weighted upper-sieve bound, not a better estimate of the unweighted deficit.
+
+### 6. Is small deleted support mass enough for support restoration?
+**Object:** A trial function \(F\), its admissible projection \(PF\), and a bounded quadratic-form operator \(B\).
+
+**Attempt:** Control restoration solely through \(\alpha=\|(1-P)F\|^2\).
+
+**Result:** The cross term can cost
+\[
+2\|B\|\|F\|\sqrt{\alpha},
+\]
+potentially overwhelming a tiny numerical surplus. This suggests localized, face-sensitive loss estimates. Whether crude projection bounds actually fail for the final trial is unreported.
+
+### 7. What numerical accuracy is worth pursuing?
+**Object:** The normalized total support-restoration loss.
+
+**Attempt:** Work backward from the reported pre-restoration surplus \(103/500000\).
+
+**Result:** A sufficient loss budget is
+\[
+L/I<\frac{103}{500000\,\rho_*}.
+\]
+This gives a checkable stopping rule for optimization and interval refinement. Its arithmetic is checkable; establishing the underlying integral enclosures remains a separate obligation.

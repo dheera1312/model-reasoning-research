@@ -1,0 +1,65 @@
+{
+  "model": "Qwen/Qwen3-1.7B-GGUF",
+  "revision": "90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+  "weights_sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+  "runtime": "b1-6c01da627",
+  "seeds": [
+    19,
+    37,
+    53
+  ],
+  "protocol": "One fresh solve per case and seed. One change per paired task. Display earliest naturally closed, correct response per family in base condition. Preserve all attempts including errors. Grade final integer strictly after the closing marker. Stop at the seed cap or time cutoff.",
+  "cases": [
+    {
+      "family": "bins",
+      "variant": 0,
+      "prompt": "One robot starts at a table. It must take each of 3 fragile items to a bin 7 metres from the table and each of 5 sturdy items to a bin 3 metres from the table. It can carry only one item, and it must fetch every item from the table. Distances are the same in both directions. Minimize walking distance. It may finish at either bin. What is the minimum total number of metres walked? Give your final answer as just an integer.",
+      "expected": 65
+    },
+    {
+      "family": "aisles",
+      "variant": 0,
+      "prompt": "An inventory robot has 90 minutes until its deadline. Driving from the dock to the work area takes 6 minutes exactly once. Every scan takes 8 minutes. Scans are sequential and indivisible, there is enough work, and it can finish at the work area. It must spend 20 minutes at the dock charging before driving. What is the maximum number of complete scans? Give your final answer as just an integer.",
+      "expected": 8
+    },
+    {
+      "family": "chargers",
+      "variant": 0,
+      "prompt": "Five robots are waiting at time zero and each needs one uninterrupted 12-minute charge. A station serves only one robot at a time. Handovers take zero time and identical stations can run simultaneously. Two stations work. Minimize the time until all five robots have finished. How many minutes does that take? Give your final answer as just an integer.",
+      "expected": 36
+    },
+    {
+      "family": "gripper",
+      "variant": 0,
+      "prompt": "A robot with one gripper starts holding a mug next to a drawer and an empty worktop. Its goal is to leave the mug inside the open drawer. Each of these atomic actions costs one step: put a held mug down on the worktop, pick up a mug from the worktop, open a closed drawer using an empty gripper (the gripper is empty afterward), or place a held mug into an open drawer. Only these actions are allowed. The drawer starts closed. How many steps does a shortest plan use? Give your final answer as just an integer.",
+      "expected": 4
+    },
+    {
+      "family": "bins",
+      "variant": 1,
+      "prompt": "One robot starts at a table. It must take each of 3 fragile items to a bin 7 metres from the table and each of 5 sturdy items to a bin 3 metres from the table. It can carry only one item, and it must fetch every item from the table. Distances are the same in both directions. Minimize walking distance. It must finish back at the table. What is the minimum total number of metres walked? Give your final answer as just an integer.",
+      "expected": 72
+    },
+    {
+      "family": "aisles",
+      "variant": 1,
+      "prompt": "An inventory robot has 90 minutes until its deadline. Driving from the dock to the work area takes 6 minutes exactly once. Every scan takes 8 minutes. Scans are sequential and indivisible, there is enough work, and it can finish at the work area. It starts fully charged and can leave the dock immediately. What is the maximum number of complete scans? Give your final answer as just an integer.",
+      "expected": 10
+    },
+    {
+      "family": "chargers",
+      "variant": 1,
+      "prompt": "Five robots are waiting at time zero and each needs one uninterrupted 12-minute charge. A station serves only one robot at a time. Handovers take zero time and identical stations can run simultaneously. One station works. Minimize the time until all five robots have finished. How many minutes does that take? Give your final answer as just an integer.",
+      "expected": 60
+    },
+    {
+      "family": "gripper",
+      "variant": 1,
+      "prompt": "A robot with one gripper starts holding a mug next to a drawer and an empty worktop. Its goal is to leave the mug inside the open drawer. Each of these atomic actions costs one step: put a held mug down on the worktop, pick up a mug from the worktop, open a closed drawer using an empty gripper (the gripper is empty afterward), or place a held mug into an open drawer. Only these actions are allowed. The drawer starts open. How many steps does a shortest plan use? Give your final answer as just an integer.",
+      "expected": 1
+    }
+  ],
+  "presence_penalty": 1.5,
+  "max_new_tokens": 7200,
+  "system_instruction": null
+}

@@ -1,0 +1,42 @@
+{
+  "test": "Offline replay of one recorded Qwen prefix in three provider response formats",
+  "control_file_sha256": "561fb6d87e8cd6c58c670a09b334cb94034bc0ec681941ab05dade1bff819c67",
+  "tokenizer_file_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "provider_calls": 0,
+  "generations": 0,
+  "verified": {
+    "gemini": {
+      "model_route": "google/gemini-3.8-flash",
+      "field": "reasoning_details[reasoning.text].text",
+      "raw_bytes": 8244,
+      "raw_token_ids": 3500,
+      "exact_token_sequence": true,
+      "raw_sha256": "50733d0cf4ac1d7d083b6d53514691cb583c682461d0a431844197bd56ff1bde",
+      "deduplicated_bytes": 2650,
+      "deduplicated_tokens": 972,
+      "multipart_and_turn_boundaries_preserved": true
+    },
+    "argon": {
+      "model_route": "google/gemini-4-argon",
+      "field": "reasoning_details[reasoning.text].text",
+      "raw_bytes": 8244,
+      "raw_token_ids": 3500,
+      "exact_token_sequence": true,
+      "raw_sha256": "50733d0cf4ac1d7d083b6d53514691cb583c682461d0a431844197bd56ff1bde",
+      "deduplicated_bytes": 2650,
+      "deduplicated_tokens": 972,
+      "multipart_and_turn_boundaries_preserved": true
+    },
+    "astra": {
+      "model_route": "openai/gpt-6-astra",
+      "field": "output[].summary[].text",
+      "raw_bytes": 8244,
+      "raw_token_ids": 3500,
+      "exact_token_sequence": true,
+      "raw_sha256": "50733d0cf4ac1d7d083b6d53514691cb583c682461d0a431844197bd56ff1bde",
+      "deduplicated_bytes": 2650,
+      "deduplicated_tokens": 972,
+      "multipart_and_turn_boundaries_preserved": true
+    }
+  }
+}

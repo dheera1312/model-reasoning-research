@@ -1,0 +1,17 @@
+{
+  "digits": 49,
+  "style": "dense",
+  "status": "completed",
+  "declined": false,
+  "eligible": true,
+  "sha256": "5ca13959518795006027f3e26c6f2be5f2525543d71318934c3d985e46bdbc8c",
+  "case": "confirmation",
+  "qualifies": false,
+  "offline": "verified_public_opening",
+  "offline_seconds": 3.47529,
+  "state_hits": 2,
+  "public_model_hits": 0,
+  "unique": true,
+  "admissible_count": 1,
+  "outcome": "scored"
+}

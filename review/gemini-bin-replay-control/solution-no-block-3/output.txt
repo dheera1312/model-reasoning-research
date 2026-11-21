@@ -1,0 +1,9 @@
+To optimize travel distance, the robot should prioritize items based on their destination bin. The optimal rule is:
+
+**Sort by bin location: If the fragile bin is closer, pick up fragile items first. If the sturdy bin is closer, pick up sturdy items first.**
+
+This minimizes travel time by completing trips to one bin before switching to the other.
+
+**Condition that changes the sort order:**
+
+The **initial location of the items on the table** can change the optimal sort order. If, for instance, all fragile items are clustered on one side of the table near the sturdy bin, and all sturdy items are clustered on the other side near the fragile bin, it might be more efficient to interleave pickups. The robot would then pick up a sturdy item near the fragile bin, drop it off, then pick up a fragile item near the sturdy bin, and so on, to reduce long, single-bin trips.

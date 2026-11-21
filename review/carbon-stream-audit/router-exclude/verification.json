@@ -1,0 +1,139 @@
+{
+  "sdk_check": {
+    "sdk_version": "3.46.0",
+    "input_sha256": "c4d1e6cdccae7da084f3339083481214dc9c6501a0891c689e8d9bda5e8125ea",
+    "decoded_chunks": 72,
+    "terminal_event": true,
+    "finish_reasons": [
+      "stop",
+      "stop"
+    ],
+    "usage": {
+      "completion_tokens": 6009,
+      "prompt_tokens": 534,
+      "total_tokens": 6543,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "reasoning_tokens": 4212,
+        "image_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost": 0.061158,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.061158,
+        "upstream_inference_prompt_cost": 0.001068,
+        "upstream_inference_completions_cost": 0.06009
+      }
+    },
+    "content": {
+      "characters": 6823,
+      "utf8_bytes": 6827,
+      "sha256_utf8": "ad55a8228113fefff0016e1a5f98814e0eafa4e88d9001c6950bd4a9ad059f45"
+    },
+    "reasoning_alias": {
+      "characters": 0,
+      "utf8_bytes": 0,
+      "sha256_utf8": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "typed_text": {
+      "characters": 0,
+      "utf8_bytes": 0,
+      "sha256_utf8": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "typed_detail_kinds": [
+      "reasoning.encrypted"
+    ],
+    "opaque_parts": [
+      {
+        "characters": 23452,
+        "utf8_bytes": 23452,
+        "sha256_utf8": "3b5a91144844d99d6d97b3529a223f530de8362d29806f5669c319ace48e6def"
+      }
+    ],
+    "raw_typed_parts": [],
+    "adapter_summary_parts": [],
+    "typed_reading_copy": {
+      "characters": 0,
+      "utf8_bytes": 0,
+      "sha256_utf8": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "summary_reading_copy": {
+      "characters": 0,
+      "utf8_bytes": 0,
+      "sha256_utf8": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "structured_pair": {
+      "scratchpad": {
+        "characters": 575,
+        "utf8_bytes": 575,
+        "sha256_utf8": "44cea0a73209152e8cf2d4e1d34dae208a017162c6f69a940c3452f314da56af"
+      },
+      "answer": {
+        "characters": 6219,
+        "utf8_bytes": 6223,
+        "sha256_utf8": "4b45a122aa34ad55020b664b8030bc556cbb4b732f662719f63289d39952d293"
+      }
+    }
+  },
+  "typed_delta_counts": {
+    "reasoning.encrypted": 1
+  },
+  "field_event_range": {
+    "content": [
+      0,
+      68
+    ]
+  },
+  "provider_text_chars": 0,
+  "alias_matches_typed": true,
+  "reasoning_tokens": 4212,
+  "cost": 0.061158,
+  "events": 72,
+  "wire_paths": [
+    "choices",
+    "choices[].delta",
+    "choices[].delta.content",
+    "choices[].delta.reasoning",
+    "choices[].delta.reasoning_details",
+    "choices[].delta.reasoning_details[].data",
+    "choices[].delta.reasoning_details[].format",
+    "choices[].delta.reasoning_details[].index",
+    "choices[].delta.reasoning_details[].type",
+    "choices[].delta.role",
+    "choices[].finish_reason",
+    "choices[].index",
+    "choices[].native_finish_reason",
+    "created",
+    "id",
+    "model",
+    "object",
+    "provider",
+    "service_tier",
+    "usage",
+    "usage.completion_tokens",
+    "usage.completion_tokens_details",
+    "usage.completion_tokens_details.audio_tokens",
+    "usage.completion_tokens_details.image_tokens",
+    "usage.completion_tokens_details.reasoning_tokens",
+    "usage.cost",
+    "usage.cost_details",
+    "usage.cost_details.upstream_inference_completions_cost",
+    "usage.cost_details.upstream_inference_cost",
+    "usage.cost_details.upstream_inference_prompt_cost",
+    "usage.is_byok",
+    "usage.prompt_tokens",
+    "usage.prompt_tokens_details",
+    "usage.prompt_tokens_details.audio_tokens",
+    "usage.prompt_tokens_details.cache_write_tokens",
+    "usage.prompt_tokens_details.cached_tokens",
+    "usage.prompt_tokens_details.video_tokens",
+    "usage.total_tokens"
+  ],
+  "done_marker": true
+}

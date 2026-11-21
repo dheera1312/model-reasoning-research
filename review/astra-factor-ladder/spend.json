@@ -1,0 +1,111 @@
+{
+  "receipts": {
+    "d041-a": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.07226"
+    },
+    "d041-a-open-1": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.01362"
+    },
+    "d041-a-open-2": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.0311925"
+    },
+    "d041-a-open-3": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.012089"
+    },
+    "d041-a-open-4": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.02067"
+    },
+    "d041-confirm": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.08616"
+    },
+    "d041-confirm-open-1": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.009717"
+    },
+    "d041-confirm-open-2": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.02392"
+    },
+    "d041-confirm-open-3": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.02567"
+    },
+    "d041-confirm-open-4": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.0346175"
+    },
+    "d045-a": {
+      "status": "incomplete",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.30151"
+    },
+    "d045-replacement": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.13281"
+    },
+    "d045-replacement-open-1": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.04648"
+    },
+    "d045-replacement-open-2": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.035"
+    },
+    "d045-replacement-open-3": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.0113"
+    },
+    "d045-replacement-open-4": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.0292"
+    },
+    "d049-a": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.13896"
+    },
+    "d049-a-open-1": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.00893"
+    },
+    "d049-a-open-2": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.015823"
+    },
+    "d049-a-open-3": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.0492175"
+    },
+    "d049-a-open-4": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.01758"
+    }
+  },
+  "total_usd": "1.1167265",
+  "scope": "Costs reported by unique retained responses only. Earlier interrupted requests without generation IDs have unknown billing."
+}

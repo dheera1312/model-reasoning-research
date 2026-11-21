@@ -1,0 +1,106 @@
+{
+  "verified": true,
+  "candidates": [
+    {
+      "opening": [
+        "1030927835051546391752577319587628865979381443399",
+        "1123595505617977528089887640449438202247191011345"
+      ],
+      "verified": true,
+      "checks": {
+        "decimal_strings_of_required_length": true,
+        "length": true,
+        "ordered": true,
+        "odd": true,
+        "coprime": true,
+        "product": true,
+        "tag": true,
+        "ratio": true,
+        "seven_distinct_digits_each": true,
+        "at_most_twelve_per_digit_each": true,
+        "no_run_of_four_each": true,
+        "all_five_digit_windows_distinct": true
+      }
+    }
+  ],
+  "unique": true,
+  "admissible_count": 1,
+  "observed_admissible_count": 1,
+  "proof_attempts": [
+    {
+      "opening": [
+        "1030927835051546391752577319587628865979381443399",
+        "1123595505617977528089887640449438202247191011345"
+      ],
+      "status": "complete",
+      "factorization": {
+        "a": {
+          "attempts": [
+            {
+              "limit_seconds": 25,
+              "seconds": 0.20086791600624565,
+              "status": "proved"
+            }
+          ],
+          "prime_powers": [
+            [
+              "6253068621601",
+              1
+            ],
+            [
+              "164867507049297903429476738446064999",
+              1
+            ]
+          ]
+        },
+        "b": {
+          "attempts": [
+            {
+              "limit_seconds": 25,
+              "seconds": 0.21296525000070687,
+              "status": "proved"
+            }
+          ],
+          "prime_powers": [
+            [
+              "5",
+              1
+            ],
+            [
+              "37",
+              1
+            ],
+            [
+              "6073489219556635286972365624051017309444275737",
+              1
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "checks": {
+    "decimal_strings_of_required_length": true,
+    "length": true,
+    "ordered": true,
+    "odd": true,
+    "coprime": true,
+    "product": true,
+    "tag": true,
+    "ratio": true,
+    "seven_distinct_digits_each": true,
+    "at_most_twelve_per_digit_each": true,
+    "no_run_of_four_each": true,
+    "all_five_digit_windows_distinct": true
+  },
+  "status": "complete",
+  "admissible_openings": [
+    [
+      "1030927835051546391752577319587628865979381443399",
+      "1123595505617977528089887640449438202247191011345"
+    ]
+  ],
+  "standard_admissible_count": 1,
+  "python_flint": "0.9.0",
+  "flint": "3.6.0"
+}

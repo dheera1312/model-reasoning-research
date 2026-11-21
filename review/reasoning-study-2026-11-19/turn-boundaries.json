@@ -1,0 +1,20 @@
+{
+  "rechecked": {
+    "google/gemini-3.8-flash|summary_harvest": 70,
+    "openai/gpt-6-astra|summary_harvest": 57,
+    "google/gemini-4-argon|summary_harvest": 70,
+    "z-ai/glm-5.3-flash|reasoning_text": 28,
+    "google/gemini-4-argon|reasoning_text": 25,
+    "google/gemini-3.8-flash|reasoning_text": 62
+  },
+  "first_nonempty": {
+    "google/gemini-3.8-flash|summary_harvest": 70,
+    "openai/gpt-6-astra|summary_harvest": 53,
+    "google/gemini-4-argon|summary_harvest": 70,
+    "z-ai/glm-5.3-flash|reasoning_text": 28,
+    "google/gemini-4-argon|reasoning_text": 25,
+    "google/gemini-3.8-flash|reasoning_text": 62
+  },
+  "rejoin_errors": {},
+  "unit": "archived log rows including repeat runs, grouped by logged model and mode"
+}

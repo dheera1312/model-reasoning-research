@@ -1,0 +1,10 @@
+{
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "started": "2026-11-19T14:34:28.536857+00:00",
+  "status": 200,
+  "media_type": "text/event-stream",
+  "encoding": "identity",
+  "body_sha256": "c4d1e6cdccae7da084f3339083481214dc9c6501a0891c689e8d9bda5e8125ea",
+  "body_bytes": 58328,
+  "finished": "2026-11-19T14:36:36.507677+00:00"
+}

@@ -1,0 +1,12 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "SHA-256 of the frozen prime-gap scoring key and the published Qwen tokenizer recorded by offline verification"
+regexTarget = "secret"
+regexes = ['''^(e44a31b9111b121ee213c357ff5fed7258dccad84fad60a412b8107e7628a80a|aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4)$''']
+
+[[allowlists]]
+description = "Verified file checksums of the two token-study JSON artifacts inside the sample ZIP"
+regexTarget = "secret"
+regexes = ['''^(809a7b136ea94d7407b1f7aef9a6ad4d2c705edaaa59bce6e7fb28e8a392ea50|09206bbf97648f0d472fb34c5b071877f7eec1c416222ae5133d50480d593c11)$''']

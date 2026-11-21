@@ -1,0 +1,1 @@
+{"model": "gemini-4-carbon", "input": "A robot must clear a table of 8 items into two bins (fragile vs sturdy) when it can only carry one item at a time and the bins are on opposite sides of the room. Optimize the sort order.", "stream": true, "store": false, "generation_config": {"thinking_summaries": "auto", "max_output_tokens": 8000}}

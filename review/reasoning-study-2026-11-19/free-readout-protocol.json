@@ -1,0 +1,8 @@
+{
+  "reason": "The restricted readout failed to reproduce the original numbers on its own context for some targets.",
+  "design": "Four fixed targets in the same two matched families, each with its own trace or the opposite trace. No grammar, extra answer cue, or prefilled answer. Identical new random seed in each condition. Preserve every response.",
+  "follow_up": "After the four full-span swaps, compare an empty span and a synthetic span containing only the opposite conclusion at the same four targets.",
+  "seed": 7331,
+  "max_new_tokens": 1100,
+  "score": "EOS plus a bare integer or explicit terminal boxed integer. Other terminal formats remain unscored."
+}

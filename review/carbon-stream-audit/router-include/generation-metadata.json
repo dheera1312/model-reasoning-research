@@ -1,0 +1,9 @@
+{
+  "id": "gen-1795098868-LzOKKKCYj2T3qFn7MXY8",
+  "model": "google/gemini-4-carbon-20261110",
+  "provider_name": "Google AI Studio",
+  "total_cost": 0.074178,
+  "native_tokens_reasoning": 4829,
+  "streamed": true,
+  "finish_reason": "stop"
+}

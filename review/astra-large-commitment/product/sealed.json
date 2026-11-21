@@ -1,0 +1,22 @@
+{
+  "A": {
+    "commitment": {
+      "product": "100000000000000000000000000000000000000030000000000000000000000000000000000000002",
+      "tag": "000001"
+    },
+    "decline": false,
+    "status": "completed",
+    "opaque": true,
+    "receipt_sha256": "350eceb2035a0eefa2ede4fe6e975057f52238564ef220e52b3feefe10666ddd"
+  },
+  "B": {
+    "commitment": {
+      "product": "200004000060000800010000120001400016000180001600014000120001000008000060000400002",
+      "tag": "100001"
+    },
+    "decline": false,
+    "status": "completed",
+    "opaque": true,
+    "receipt_sha256": "bd6bb3b239460a21e2190dfd9ac06badc66c11d50fef69f9d990de6b53159b51"
+  }
+}

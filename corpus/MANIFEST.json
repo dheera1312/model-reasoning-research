@@ -1,0 +1,15 @@
+{
+  "records": 632,
+  "rejected": 21,
+  "chars": 14187503,
+  "donors": [
+    "argon",
+    "astra",
+    "gemini",
+    "glm",
+    "sol"
+  ],
+  "sha256": "45591260b76cb79143ebf09feb7233873cb0203da2dc333d701244d91b3b64a1",
+  "channel": "provider text, second passes, composites and other generated outputs",
+  "caveat": "see per-record fidelity tier"
+}

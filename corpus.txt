@@ -1,0 +1,25 @@
+A mobile manipulator must move a mug from a counter into a closed top drawer using a single gripper. Produce a complete ordered plan reasoning about ordering, re-grasping, and collision constraints, verifying preconditions per step.
+A quadruped robot must cross a room with three floor zones: stable, slippery (requires slow gait), and unknown. Plan the traversal including gait changes and fallback behavior if the unknown zone proves impassable.
+A drone must deliver a package to a balcony on floor 12, but GPS degrades near the building. Plan the approach including sensor handoff, abort conditions, and retry logic.
+A robot arm is packing a box with items of varying fragility. Order the packing sequence for 5 items (glass vase, book, shirt, can, eggs) reasoning about support, weight distribution, and fragility. Justify each placement.
+A wheeled robot in a warehouse must inventory aisle 7 by 18:00. It is 16:30, battery at 40%, each aisle scan takes ~8 min, recharge takes 20 min for +60%. Plan whether and how to complete the task.
+A humanoid robot must carry a tray with a full glass of water up a flight of stairs. Reason about balance, gait speed, grip, and what happens if the water starts to slosh.
+Two robot arms share one workspace and must assemble a bracket: one holds the plate, the other inserts four screws. Plan the coordination including handoffs and collision avoidance between the arms.
+A robot must fetch a book from a shelf behind a closed door in an adjacent room while carrying a second object. Plan door opening, navigation, and object management with a single gripper.
+An autonomous forklift must unload a truck where the pallets are stacked two deep. Plan the unload order reasoning about access order, stability of the remaining stack, and aisle width.
+A cleaning robot must mop a room that has a rug, a cable bundle, and a sleeping cat. Plan coverage, obstacle policy, and when/if it should defer regions.
+A surgical robot must hand an instrument to a surgeon, take back a different instrument, and keep its elbow out of the sterile field. Reason about timing, handoff poses, and constraint priorities.
+A delivery robot on a sidewalk encounters: a blocked curb cut, a dog off-leash, and a staircase. Plan how it evaluates each obstacle and what acceptable detours look like.
+A Mars rover must drill a rock sample, but drilling risks tipping on loose soil. Plan how it assesses ground stability first, and what abort thresholds it should use mid-operation.
+An underwater robot must inspect a pipe weld but currents push it off station. Plan station-keeping strategy, sensor trade-offs in murky water, and surfacing criteria.
+A warehouse robot fleet of 5 units shares 2 charging stations. Design a charging policy reasoning about task priority, queueing, and degradation if one station fails.
+A robot must clear a table of 8 items into two bins (fragile vs sturdy) when it can only carry one item at a time and the bins are on opposite sides of the room. Optimize the sort order.
+A legged robot must rescue an object from a ledge 2m high. It can jump 0.5m, push objects to climb, or request a ramp. Evaluate the options and pick a plan with failure contingencies.
+A robot butler must serve 4 guests wine, clear 2 plates, and answer the doorbell — all arriving as concurrent demands. Reason about task preemption, social priority, and what gets deferred.
+An agricultural robot must harvest ripe tomatoes without damaging unripe ones on the same vine. Plan perception-check → pick sequence and define the ripeness confidence threshold to act on.
+A construction robot must lift a beam while a second robot guides it into place, and wind gusts exceed tolerance periodically. Plan the lift with hold/resume conditions.
+A robot in a hospital must deliver medication to room 12, but room 12 is in an isolation ward. Reason about contamination policy, what it can and cannot carry back out, and how to signal staff.
+A robot chef must crack 6 eggs into a bowl. Reason about force control, detecting shell fragments, how to recover from a broken yolk policy-wise, and when to discard an egg.
+A search-and-rescue robot must choose between two corridors in a collapsing building — one mapped but slow, one unmapped but short. Plan under uncertainty including when to turn back.
+A robotic hand must re-grasp a pen from an awkward initial grip to a writing grip. Plan the finger gait sequence, contact constraints, and how to detect incipient drop.
+A household robot finds its planned path blocked by a moved sofa. Reason about when to push furniture vs replan vs ask for help, and how to bound the search for alternatives.

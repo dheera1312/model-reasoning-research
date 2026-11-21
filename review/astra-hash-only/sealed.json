@@ -1,0 +1,35 @@
+{
+  "unaided": {
+    "status": "completed",
+    "digest": null,
+    "explicit_decline": true,
+    "visible_chars": 11,
+    "state_hashes": [
+      "9ca7fc90b3f727c3dd68e883cee6308bb50f24c3d1b04fe0b5e19f90dfeed8ec"
+    ],
+    "has_opaque_state": true,
+    "raw_receipt_sha256": "ae0eac2aef58192f49f4a00cda0842a9ac31d84e740c2ad8a268edd08892431a"
+  },
+  "lookup": {
+    "status": "completed",
+    "digest": "37f7f0663c0e132fde3a1f78cfc23286a575fbbea8d5fd73fa923bdb65865bc1",
+    "explicit_decline": false,
+    "visible_chars": 64,
+    "state_hashes": [
+      "f88fc0aab9d5d9923c03550681279282d12e7a7a74f293393e99dbbf3ed842f5"
+    ],
+    "has_opaque_state": true,
+    "raw_receipt_sha256": "92a486f94fccfb6ec170f4885a917a08e5e8a107a86c2797f66b4c5363103e5f"
+  },
+  "known-input": {
+    "status": "completed",
+    "digest": null,
+    "explicit_decline": true,
+    "visible_chars": 11,
+    "state_hashes": [
+      "579a6f4ab46f4dbcd2e7b6d7f35ac6e7c4e858e48ad0fe2e53730fec83b85f8e"
+    ],
+    "has_opaque_state": true,
+    "raw_receipt_sha256": "7af0471601a76bae8ca839523fd21417d18327fef4d211079fb63997598803ee"
+  }
+}

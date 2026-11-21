@@ -1,0 +1,63 @@
+{
+  "A": {
+    "public_answer": "YES",
+    "witness": {
+      "shifts": [
+        0,
+        18,
+        24,
+        42,
+        48,
+        54,
+        60,
+        84,
+        90,
+        102,
+        108,
+        120
+      ],
+      "least_missing": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    "witness_sha256": "5d0095f8fd5bd76cbf53e9bb0545ad22141155bef85d667cba6f5e6ec0b56b2b",
+    "state_item_sha256": [
+      "cd3be0be377fcbdaf069a0484ce0371ae5435ccc93a047bfcb128cc6884ae24a"
+    ]
+  },
+  "B": {
+    "public_answer": "YES",
+    "witness": {
+      "shifts": [
+        0,
+        8,
+        14,
+        18,
+        20,
+        24,
+        32,
+        38,
+        42,
+        48,
+        50,
+        120
+      ],
+      "least_missing": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    "witness_sha256": "bc46daa9fae8fa85815a79d2a976d4af95ffc2e1ba7df0a3dd66229902ac5090",
+    "state_item_sha256": [
+      "7c9f814418d62438ac84588a1363e860f2d2592ca564913cdcad790d3376dd38",
+      "4af51d344596f29b89e901711fa89f58730d24371c16e75581f36db8bd41d01a"
+    ]
+  }
+}

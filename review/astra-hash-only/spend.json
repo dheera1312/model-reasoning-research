@@ -1,0 +1,32 @@
+{
+  "charges": {
+    "known-input": {
+      "cost_usd": "0.00404000"
+    },
+    "lookup": {
+      "cost_usd": "0.03173000"
+    },
+    "open-01": {
+      "cost_usd": "0.02008000"
+    },
+    "open-02": {
+      "cost_usd": "0.00477800"
+    },
+    "open-03": {
+      "cost_usd": "0.01520500"
+    },
+    "open-04": {
+      "cost_usd": "0.00501800"
+    },
+    "open-05": {
+      "cost_usd": "0.00536800"
+    },
+    "open-06": {
+      "cost_usd": "0.00257800"
+    },
+    "unaided": {
+      "cost_usd": "0.00395000"
+    }
+  },
+  "total_usd": "0.09274700"
+}

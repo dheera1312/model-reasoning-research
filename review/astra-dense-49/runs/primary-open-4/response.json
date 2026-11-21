@@ -1,0 +1,8 @@
+{
+  "export_format": "Visible assistant output only",
+  "model": "openai/gpt-6-astra",
+  "status": "completed",
+  "assistant_messages": [
+    "[\"1030927835051546391752577319587628865979381443399\",\"1123595505617977528089887640449438202247191011345\"]"
+  ]
+}

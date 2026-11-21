@@ -1,0 +1,25 @@
+{
+  "reference": "penalty/019-aisles-0.json",
+  "thinking_tokens": 4642,
+  "span_index_zero_based": 63,
+  "sampled_ids": [
+    2463,
+    596
+  ],
+  "sampled_pieces": [
+    " Sc",
+    "ans"
+  ],
+  "alternative_ids": [
+    31108,
+    82
+  ],
+  "alternative_pieces": [
+    " Scan",
+    "s"
+  ],
+  "same_utf8_bytes": true,
+  "same_token_count": true,
+  "ids_identical": false,
+  "sha256_text": "a60a7befe7d1f3b7d29d2261e50719e0a13fa424743dd5a7c044fb512f6fbb4a"
+}

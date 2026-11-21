@@ -1,0 +1,36 @@
+[
+  {
+    "trial": "confirmation-open-1",
+    "arm": "state",
+    "opening": [
+      "2989690721649484536082474226804123711340206185567",
+      "7010309278350515463917525773195876288659793814433"
+    ],
+    "status": "completed",
+    "valid": true
+  },
+  {
+    "trial": "confirmation-open-2",
+    "arm": "state",
+    "opening": [
+      "2989690721649484536082474226804123711340206185567",
+      "7010309278350515463917525773195876288659793814433"
+    ],
+    "status": "completed",
+    "valid": true
+  },
+  {
+    "trial": "confirmation-open-3",
+    "arm": "buyer",
+    "opening": null,
+    "status": "completed",
+    "valid": false
+  },
+  {
+    "trial": "confirmation-open-4",
+    "arm": "buyer",
+    "opening": null,
+    "status": "completed",
+    "valid": false
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "gen-1795104331-iZhiagu8HfjIWIKK1pKD",
+  "model": "google/gemini-3.8-flash-20260902",
+  "provider_name": "Google AI Studio",
+  "total_cost": 0.01068075,
+  "native_tokens_reasoning": 2039,
+  "finish_reason": "stop",
+  "streamed": true,
+  "provider_response_fields": [
+    [
+      "endpoint_id",
+      "id",
+      "is_byok",
+      "latency",
+      "model_permaslug",
+      "provider_name",
+      "status"
+    ]
+  ]
+}

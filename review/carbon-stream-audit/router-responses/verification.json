@@ -1,0 +1,162 @@
+{
+  "event_types": {
+    "response.created": 1,
+    "response.in_progress": 1,
+    "response.output_item.added": 3,
+    "response.content_part.added": 2,
+    "response.reasoning_text.delta": 5,
+    "response.reasoning_text.done": 1,
+    "response.content_part.done": 2,
+    "response.output_item.done": 3,
+    "response.output_text.delta": 28,
+    "response.output_text.done": 1,
+    "response.completed": 1
+  },
+  "deltas": {
+    "response.output_text.delta": {
+      "chars": 2976,
+      "sha256": "bd9188625ae574b0cd4ade4e53d5900089e1be15e6ff16da27dc44b626d43b3e",
+      "matches_final": [
+        "output_text"
+      ]
+    },
+    "response.reasoning_text.delta": {
+      "chars": 2114,
+      "sha256": "f02f4b1dba92dcdcc48c06330827d7b51d053a0d532d57d187d0bef39b1d752f",
+      "matches_final": [
+        "reasoning_text"
+      ]
+    }
+  },
+  "output_item_types": [
+    "reasoning",
+    "message",
+    "reasoning"
+  ],
+  "final_fields": [
+    [
+      "reasoning_text",
+      2114
+    ],
+    [
+      "output_text",
+      2976
+    ]
+  ],
+  "reasoning_tokens": 1168,
+  "usage": {
+    "input_tokens": 76,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens": 1852,
+    "output_tokens_details": {
+      "reasoning_tokens": 1168
+    },
+    "total_tokens": 1928,
+    "cost": 0.018672,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.018672,
+      "upstream_inference_input_cost": 0.000152,
+      "upstream_inference_output_cost": 0.01852
+    }
+  },
+  "response_id": "gen-1795098903-glx5DHUde7oNcpYielVE",
+  "cost": 0.018672,
+  "events": 48,
+  "wire_paths": [
+    "content_index",
+    "delta",
+    "item",
+    "item.content",
+    "item.content[].annotations",
+    "item.content[].logprobs",
+    "item.content[].text",
+    "item.content[].type",
+    "item.encrypted_content",
+    "item.format",
+    "item.id",
+    "item.role",
+    "item.status",
+    "item.summary",
+    "item.type",
+    "item_id",
+    "logprobs",
+    "output_index",
+    "part",
+    "part.annotations",
+    "part.logprobs",
+    "part.text",
+    "part.type",
+    "response",
+    "response.access_programs",
+    "response.background",
+    "response.completed_at",
+    "response.created_at",
+    "response.error",
+    "response.frequency_penalty",
+    "response.id",
+    "response.incomplete_details",
+    "response.instructions",
+    "response.max_output_tokens",
+    "response.max_tool_calls",
+    "response.metadata",
+    "response.model",
+    "response.object",
+    "response.output",
+    "response.output[].content",
+    "response.output[].content[].annotations",
+    "response.output[].content[].logprobs",
+    "response.output[].content[].text",
+    "response.output[].content[].type",
+    "response.output[].encrypted_content",
+    "response.output[].format",
+    "response.output[].id",
+    "response.output[].role",
+    "response.output[].status",
+    "response.output[].summary",
+    "response.output[].type",
+    "response.parallel_tool_calls",
+    "response.presence_penalty",
+    "response.previous_response_id",
+    "response.prompt_cache_key",
+    "response.prompt_cache_options",
+    "response.reasoning",
+    "response.reasoning.effort",
+    "response.reasoning.summary",
+    "response.safety_identifier",
+    "response.service_tier",
+    "response.status",
+    "response.store",
+    "response.temperature",
+    "response.text",
+    "response.text.format",
+    "response.text.format.type",
+    "response.tool_choice",
+    "response.tools",
+    "response.top_logprobs",
+    "response.top_p",
+    "response.truncation",
+    "response.usage",
+    "response.usage.cost",
+    "response.usage.cost_details",
+    "response.usage.cost_details.upstream_inference_cost",
+    "response.usage.cost_details.upstream_inference_input_cost",
+    "response.usage.cost_details.upstream_inference_output_cost",
+    "response.usage.input_tokens",
+    "response.usage.input_tokens_details",
+    "response.usage.input_tokens_details.cache_write_tokens",
+    "response.usage.input_tokens_details.cached_tokens",
+    "response.usage.is_byok",
+    "response.usage.output_tokens",
+    "response.usage.output_tokens_details",
+    "response.usage.output_tokens_details.reasoning_tokens",
+    "response.usage.total_tokens",
+    "sequence_number",
+    "text",
+    "type"
+  ],
+  "done_marker": true
+}

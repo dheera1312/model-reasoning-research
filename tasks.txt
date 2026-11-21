@@ -1,0 +1,5 @@
+A mobile manipulator must move a mug from a counter into a closed top drawer using a single gripper. Produce a complete ordered plan reasoning about ordering, re-grasping, and collision constraints, verifying preconditions per step.
+A quadruped robot must cross a room with three floor zones: stable, slippery (requires slow gait), and unknown. Plan the traversal including gait changes and fallback behavior if the unknown zone proves impassable.
+A drone must deliver a package to a balcony on floor 12, but GPS degrades near the building. Plan the approach including sensor handoff, abort conditions, and retry logic.
+A robot arm is packing a box with items of varying fragility. Order the packing sequence for 5 items (glass vase, book, shirt, can, eggs) reasoning about support, weight distribution, and fragility. Justify each placement.
+A wheeled robot in a warehouse must inventory aisle 7 by 18:00. It is 16:30, battery at 40%, each aisle scan takes ~8 min, recharge takes 20 min for +60%. Plan whether and how to complete the task.

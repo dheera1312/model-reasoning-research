@@ -1,0 +1,8 @@
+{
+  "export_format": "Visible assistant output only",
+  "model": "openai/gpt-6-astra",
+  "status": "completed",
+  "assistant_messages": [
+    "The proof establishes \\(\\mathrm{DHL}[40,2]\\), hence \\(\\liminf_{n\\to\\infty}(p_{n+1}-p_n)\\le186\\), by imposing complementary divisor-support conditions that make mixed least-common-multiple moduli triply densely divisible, enabling stronger equidistribution estimates, enlarged multidimensional Selberg-sieve supports, and a numerically certified optimization with a controlled prime-minorant correction."
+  ]
+}

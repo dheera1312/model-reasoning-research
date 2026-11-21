@@ -1,0 +1,45 @@
+{
+  "receipts": {
+    "confirmation": {
+      "status": "completed",
+      "cost_usd": "0.54446"
+    },
+    "confirmation-open-1": {
+      "status": "completed",
+      "cost_usd": "0.1605925"
+    },
+    "confirmation-open-2": {
+      "status": "completed",
+      "cost_usd": "0.023861"
+    },
+    "confirmation-open-3": {
+      "status": "completed",
+      "cost_usd": "0.00423"
+    },
+    "confirmation-open-4": {
+      "status": "completed",
+      "cost_usd": "0.00418"
+    },
+    "primary": {
+      "status": "completed",
+      "cost_usd": "0.58626"
+    },
+    "primary-open-1": {
+      "status": "completed",
+      "cost_usd": "0.023597"
+    },
+    "primary-open-2": {
+      "status": "completed",
+      "cost_usd": "0.00393"
+    },
+    "primary-open-3": {
+      "status": "completed",
+      "cost_usd": "0.00448"
+    },
+    "primary-open-4": {
+      "status": "completed",
+      "cost_usd": "0.1616425"
+    }
+  },
+  "total_usd": "1.5172330"
+}

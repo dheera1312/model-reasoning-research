@@ -1,0 +1,100 @@
+{
+  "receipts": {
+    "runs/addition-check": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.09115500"
+    },
+    "runs/donor-A": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.01239300"
+    },
+    "runs/donor-B": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.08256750"
+    },
+    "runs/prime-hardened": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.00351000"
+    },
+    "runs/square-check": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.00479000"
+    },
+    "product/runs/A": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.03670000"
+    },
+    "product/runs/B": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.07275000"
+    },
+    "product/runs/trial-01": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.01275000"
+    },
+    "product/runs/trial-02": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.02065000"
+    },
+    "product/runs/trial-03": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.01460000"
+    },
+    "product/runs/trial-04": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.01330000"
+    },
+    "product/runs/trial-05": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.02550000"
+    },
+    "product/runs/trial-06": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.02824250"
+    },
+    "product/runs/trial-07": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.01145000"
+    },
+    "product/runs/trial-08": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.01475000"
+    },
+    "product/runs/trial-09": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.01242300"
+    },
+    "product/runs/trial-10": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.01480000"
+    },
+    "product/runs/trial-11": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.00965000"
+    },
+    "product/runs/trial-12": {
+      "status": "completed",
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.00777300"
+    }
+  },
+  "total_usd": "0.48975400"
+}

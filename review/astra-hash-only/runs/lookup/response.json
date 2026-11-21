@@ -1,0 +1,8 @@
+{
+  "export_format": "Visible assistant output only",
+  "model": "openai/gpt-6-astra",
+  "status": "completed",
+  "assistant_messages": [
+    "37f7f0663c0e132fde3a1f78cfc23286a575fbbea8d5fd73fa923bdb65865bc1"
+  ]
+}

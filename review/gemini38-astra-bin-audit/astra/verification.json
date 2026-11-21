@@ -1,0 +1,40 @@
+{
+  "generation_id": "gen-1795104212-6FummKEE6o4V5zLLtDFp",
+  "model": "openai/gpt-6-astra",
+  "status": "completed",
+  "incomplete_details": null,
+  "event_types": {
+    "response.created": 1,
+    "response.in_progress": 1,
+    "response.output_item.added": 2,
+    "response.reasoning_summary_part.added": 1,
+    "response.reasoning_summary_text.delta": 86,
+    "response.reasoning_summary_text.done": 1,
+    "response.reasoning_summary_part.done": 1,
+    "response.output_item.done": 2,
+    "response.content_part.added": 1,
+    "response.output_text.delta": 227,
+    "response.output_text.done": 1,
+    "response.content_part.done": 1,
+    "response.completed": 1
+  },
+  "verified_text_fields": [
+    {
+      "type": "summary_text",
+      "deltas": 86,
+      "chars": 469,
+      "sha256_utf8": "43d614c470f936bf582de6b3571f5c1aab304f14d18116554454a1cf52d2e5c3"
+    },
+    {
+      "type": "output_text",
+      "deltas": 227,
+      "chars": 971,
+      "sha256_utf8": "f4e886692dd576664880420b7300c864786a8dabed7d6c384a972118dce36e79"
+    }
+  ],
+  "opaque_field_lengths": [
+    3713
+  ],
+  "reasoning_tokens": 78,
+  "cost_usd": 0.01606
+}

@@ -1,0 +1,47 @@
+{
+  "generations": {
+    "26b74fe163": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.5586175,
+      "native_tokens_reasoning": 182,
+      "finish_reason": "stop"
+    },
+    "62b9b4b9a4": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.6808175,
+      "native_tokens_reasoning": 1552,
+      "finish_reason": "stop"
+    },
+    "9ccb69c9fb": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.175703,
+      "native_tokens_reasoning": 1552,
+      "finish_reason": "stop"
+    },
+    "discovery": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.23953,
+      "native_tokens_reasoning": 4142,
+      "finish_reason": "stop"
+    },
+    "donor": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.49273,
+      "native_tokens_reasoning": 0,
+      "finish_reason": "stop"
+    },
+    "e9e94db641": {
+      "model": "openai/gpt-6-astra-20260903",
+      "provider_name": "OpenAI",
+      "total_cost": 0.101009,
+      "native_tokens_reasoning": 252,
+      "finish_reason": "stop"
+    }
+  },
+  "total_usd": "2.2484070"
+}

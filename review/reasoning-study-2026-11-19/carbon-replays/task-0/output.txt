@@ -1,0 +1,147 @@
+### 1. Problem Framing: Given Facts vs. Engineering Assumptions
+
+To engineer a reliable task and motion plan (TAMP) for this scenario, we must first separate the hard constraints stated in the task from the geometric, kinematic, and dynamic parameters we must assume or measure at runtime.
+
+**Facts Given in the Task:**
+* **Platform:** A mobile manipulator equipped with a single end-effector (one gripper).
+* **Initial State:** A mug rests on a counter; a top drawer is in a closed state.
+* **Goal State:** The mug is located inside the top drawer, and the task completes cleanly (implying the drawer is returned to its closed state, or at minimum the mug is safely stowed without collision).
+* **Core Considerations Required:** Action ordering, re-grasping necessity, collision constraints, and explicit precondition verification at every step.
+
+**Additional Engineering Assumptions (Parameterized for Runtime Verification):**
+Because specific hardware and kitchen dimensions are not provided, we parameterize the workspace using standard residential cabinetry and research manipulator metrics (e.g., a Fetch, TIAGo, or Panda-on-Clearpath platform):
+* **Gripper Geometry:** A two-finger parallel-jaw gripper with maximum stroke $W_{\max} = 0.10\text{ m}$, finger pad thickness $t_f = 0.015\text{ m}$, and finger length $L_f = 0.07\text{ m}$.
+* **Mug Geometry and Mass:** Cylindrical body of height $H_{\text{mug}} = 0.11\text{ m}$, outer diameter $D_{\text{mug}} = 0.085\text{ m}$, wall thickness $t_{\text{wall}} = 0.006\text{ m}$, mass $m_{\text{mug}} = 0.35\text{ kg}$ (empty; liquid contents are assumed absent unless sensed), and a side handle protruding $0.035\text{ m}$.
+* **Cabinet and Top Drawer Geometry:** Standard counter height $Z_{\text{counter}} = 0.90\text{ m}$ with a front countertop overhang (bullnose/lip) of $L_{\text{lip}} = 0.03\text{ m}$ extending past the cabinet face. The top drawer has a rigid pull handle, slides horizontally along a 1-DoF prismatic joint axis $\hat{x}_d$ (pointing outward from the cabinet), and has a maximum safe pull travel $L_{\max} = 0.40\text{ m}$.
+* **Sensing and Control:** The robot has a head- or wrist-mounted RGB-D camera, wheel odometry with localization (e.g., AMCL/SLAM), joint encoders, and a 6-axis wrist force-torque (F/T) sensor capable of Cartesian impedance or admittance control.
+
+---
+
+### 2. Strategic Design Decisions and Option Comparisons
+
+#### A. Task Ordering: Pick-First vs. Open-First
+With a dual-arm robot, the system could pick up the mug with the left arm while pulling the drawer open with the right. With a **single gripper**, two high-level orderings are physically possible:
+
+1. **Option 1 (Pick Mug $\rightarrow$ Stage Mug $\rightarrow$ Open Drawer $\rightarrow$ Re-pick Mug $\rightarrow$ Place $\rightarrow$ Close):** The robot grasps the mug at its initial counter location, carries it to the counter space directly above the target drawer, sets it down, opens the drawer, picks the mug back up, places it inside, and closes the drawer.
+2. **Option 2 (Open Drawer $\rightarrow$ Pick Mug $\rightarrow$ Place Mug $\rightarrow$ Close Drawer):** The robot leaves the mug undisturbed, navigates to the drawer, opens it, navigates to the mug, acquires it, places it directly into the open drawer, and pushes the drawer shut.
+
+**Comparison and Decision:** Option 1 might seem appealing if the mug starts very far away—appearing to save one unloaded base transit if the mug is staged right next to the drawer. However, let $d$ be the distance between the mug's initial counter location and the drawer. If the robot starts near the mug, Option 1 travels $d$ (loaded) to stage near the drawer, whereas Option 2 travels $d$ (unloaded) to open the drawer, $d$ (unloaded) back to the mug, and $d$ (loaded) to the drawer ($3d$ total transit). Despite the extra $2d$ of unloaded base motion in Option 2, Option 1 introduces an entire extra grasp-and-release cycle, requires finding a guaranteed clutter-free staging patch above the drawer, and forces the robot to manipulate the drawer directly underneath a precarious staged ceramic object. In indoor mobile manipulation, base transit takes seconds and carries near-zero failure probability, whereas every grasp/ungrasp transition carries pose estimation uncertainty and drop risk. **Option 2 (Open-First)** is strictly superior in reliability and eliminates staging preconditions whenever an upright grasp is viable.
+
+#### B. Grasp Selection and Re-grasping Analysis
+How the robot grasps the mug on the counter dictates whether it can place the mug into the drawer without colliding with the drawer walls or the countertop overhang. Three candidate strategies exist:
+
+1. **Direct Side-Body Grasp (No Re-grasp):** The gripper approaches horizontally, wrapping its jaws around $D_{\text{mug}}$. While easy on an open counter, inserting a side-grasped mug into an enclosed drawer box requires lowering the wrist and forearm inside the drawer cavity alongside the mug. If the drawer's internal width or free space around existing clutter is less than $D_{\text{mug}} + L_{\text{gripper\_wrist}} \approx 0.28\text{ m}$, the wrist collides with the drawer walls or front face. Furthermore, parallel jaws with $W_{\max} = 0.10\text{ m}$ leave only $0.0075\text{ m}$ per side around an $0.085\text{ m}$ mug, demanding millimeter-level perception accuracy.
+2. **Direct Overhead Rim-Pinch Grasp (No Re-grasp — Conditional on Drawer Depth):** The wrist points vertically downward ($-\hat{z}_w$). One finger enters the mug's interior while the other contacts the exterior upper wall, pinching the ceramic rim thickness $t_{\text{wall}} = 0.006\text{ m}$. Because $0.006\text{ m} \ll W_{\max}$, stroke margin is generous. Crucially, the entire gripper footprint stays strictly above the mug's cylinder during vertical insertion into the drawer, requiring almost zero lateral clearance beyond the mug's own radius. However, this requires the drawer's internal vertical clearance $H_{\text{drawer}}$ to exceed $H_{\text{mug}}$.
+3. **Side-Grasp $\rightarrow$ Counter Re-orientation $\rightarrow$ Overhead Horizontal Grasp (Mandatory Re-grasp for Shallow Drawers):** Top drawers in residential kitchens are frequently shallow utility drawers ($H_{\text{drawer}} \approx 0.09\text{ m}$ to $0.10\text{ m}$). If $H_{\text{drawer}} < H_{\text{mug}}$ ($0.11\text{ m}$), an upright mug will hit the upper cabinet frame when the drawer is pushed shut! To lay the mug on its side ($D_{\text{mug}} = 0.085\text{ m} < H_{\text{drawer}}$) using a top-down insertion trajectory, the robot cannot easily go from a side-grasp on an upright mug to a top-down horizontal placement without hitting wrist joint limits or scraping its fingers against the drawer floor upon release. Instead, an **intentional counter re-grasp** solves the kinematic mismatch: pick the upright mug from the side, rotate the wrist $90^\circ$ to lay the mug horizontally on the counter (using the mug's handle as a physical roll-stop against the counter), release, and re-grasp from directly overhead across the horizontal cylinder's diameter (or open lip) before transporting to the drawer.
+
+**Decision:** Rather than guessing drawer depth ahead of time, our plan opens the drawer first (Step 2), directly measures $H_{\text{drawer}}$ with the RGB-D sensor, and evaluates a deterministic geometric inequality to select either **Strategy 2 (Zero Re-grasp Upright Rim Pinch)** or **Strategy 3 (Counter Re-grasp for Horizontal Stowage)**.
+
+#### C. Mobile Base Placement and Extended-Drawer Collisions
+When a drawer opens by distance $L_{\text{open}}$, it sweeps out a dynamic obstacle volume of width $W_d$, height $H_d$, and length $L_{\text{open}}$ along $+\hat{x}_d$.
+* **Naive Frontal Parking:** Parking directly centered in front of the drawer places the mobile base right in the path of the emerging drawer box, or forces the arm toward its inner workspace boundary (shoulder/elbow singularities) as the handle approaches the robot's chest.
+* **Lateral Standoff Parking (Selected):** Parking offset laterally along $\hat{y}_d$ so the mobile base footprint sits beside the swept volume of the open drawer allows the arm to pull the handle smoothly across its mid-workspace without moving the base simultaneously (decoupling base slip from compliant arm control) and ensures zero base-to-drawer collision risk.
+
+---
+
+### 3. Governing Calculations and Precondition Checks
+
+Before and during execution, the planning node verifies five quantitative conditions:
+
+1. **Drawer Pull Extension ($L_{\text{open}}$):**
+   Because the countertop overhang $L_{\text{lip}}$ occludes vertical access to the back of the drawer, the unobstructed vertical drop window along $\hat{x}_d$ has length $L_{\text{open}} - L_{\text{lip}}$. To lower the mug vertically with safety margin $\delta_{\text{xy}} = 0.03\text{ m}$ on both front and back sides, the required pull distance is:
+   $$L_{\text{open}} \ge L_{\text{lip}} + L_{\text{obj}} + 2\delta_{\text{xy}}$$
+   where $L_{\text{obj}} = D_{\text{mug}} + L_{\text{handle}} = 0.12\text{ m}$ (worst-case horizontal footprint). Substituting values:
+   $$L_{\text{open}} \ge 0.03\text{ m} + 0.12\text{ m} + 2(0.03\text{ m}) = 0.21\text{ m}$$
+   Setting target $L_{\text{open}} = 0.28\text{ m}$ (within $L_{\max} = 0.40\text{ m}$) provides ample clearance while keeping the drawer slides stable.
+
+2. **Vertical Stowage Mode Inequality (Re-grasp Trigger):**
+   Let $H_{\text{drawer}}$ be the measured vertical distance from the interior drawer floor to the lowest point of the upper cabinet frame opening, and let $\delta_z = 0.015\text{ m}$ be the vertical safety clearance for closing:
+   * **Mode A (Upright, No Re-grasp):** Valid iff $H_{\text{drawer}} \ge H_{\text{mug}} + \delta_z$ (e.g., $H_{\text{drawer}} \ge 0.125\text{ m}$).
+   * **Mode B (Horizontal, Counter Re-grasp Required):** Valid iff $D_{\text{mug}} + \delta_z \le H_{\text{drawer}} < H_{\text{mug}} + \delta_z$ (e.g., $0.100\text{ m} \le H_{\text{drawer}} < 0.125\text{ m}$, provided the mug handle is oriented horizontally rather than pointing straight up).
+   * **Infeasible Task Abort:** If $H_{\text{drawer}} < D_{\text{mug}} + \delta_z$, the mug physically cannot fit inside the closed drawer in any orientation; the planner must halt and report geometric infeasibility.
+
+3. **Lateral Base Standoff Bound ($y_{\text{base}}$):**
+   Let $R_{\text{base}}$ be the circumscribed radius of the mobile base (e.g., $0.28\text{ m}$), $W_d$ be the drawer width (e.g., $0.50\text{ m}$), and $\delta_{\text{base}} = 0.10\text{ m}$ be the navigation collision buffer. If the robot parks alongside the drawer's $+\hat{x}_d$ sweep zone ($x_{\text{base}} \in [0, L_{\text{open}} + R_{\text{base}}]$), its lateral offset from the drawer centerline must satisfy:
+   $$|y_{\text{base}}| \ge \frac{W_d}{2} + R_{\text{base}} + \delta_{\text{base}} = 0.25 + 0.28 + 0.10 = 0.63\text{ m}$$
+   Simultaneously, the Euclidean distance from the shoulder joint $(x_s, y_s, z_s)$ to both the closed handle $(0, 0, z_h)$ and open handle $(L_{\text{open}}, 0, z_h)$ must stay within the arm's dexterous reachability annulus $[R_{\min}, R_{\max}]$ (typically $[0.25\text{ m}, 0.85\text{ m}]$):
+   $$R_{\min} \le \sqrt{(x_s - x)^2 + y_s^2 + (z_s - z_h)^2} \le R_{\max} \quad \forall x \in [0, L_{\text{open}}]$$
+   For $x_s = 0.35\text{ m}$, $y_s = 0.63\text{ m}$, $z_s - z_h = 0.15\text{ m}$: at $x=0$, distance is $\sqrt{0.35^2 + 0.63^2 + 0.15^2} = 0.736\text{ m} \le 0.85\text{ m}$; at $x = 0.28\text{ m}$, distance is $\sqrt{0.07^2 + 0.63^2 + 0.15^2} = 0.651\text{ m} \in [0.25, 0.85]\text{ m}$. Both endpoints and the entire linear segment are kinematically valid without moving the base.
+
+4. **Frictional Grasp Force Bound ($F_{\text{grip}}$):**
+   During an antipodal pinch grasp (such as the Mode A rim pinch) with ceramic-to-rubber static friction coefficient $\mu \approx 0.60$, two-sided normal clamping force $F_{\text{grip}}$ must support the mug's weight plus peak vertical transport/insertion inertial acceleration $a_{\max} = 1.5\text{ m/s}^2$ with safety factor $S_f = 2.0$:
+   $$2\mu F_{\text{grip}} \ge S_f \cdot m_{\text{mug}}(g + a_{\max}) \implies F_{\text{grip}} \ge \frac{2.0 \times 0.35 \times (9.81 + 1.5)}{2 \times 0.60} = 6.60\text{ N}$$
+   Commanding $F_{\text{grip}} = 15\text{ N}$ provides secure slip resistance while staying well below the fracture threshold of ceramic stoneware ($\sim 80\text{ N}$ point load).
+
+5. **Compliant Drawer Pull Wrench Check:**
+   Because mobile base localization has heading uncertainty $\Delta \theta \approx 2^\circ\text{--}3^\circ$, commanding a rigid position trajectory along the estimated axis $\hat{x}_d^{\text{est}}$ over $L_{\text{open}} = 0.28\text{ m}$ creates a lateral position error $\Delta y = L_{\text{open}} \sin(\Delta\theta) \approx 0.015\text{ m}$, generating huge internal binding forces on the drawer rails. Using a Cartesian impedance law in the drawer frame:
+   $$\mathbf{F}_{\text{cmd}} = \mathbf{K}_p (\mathbf{x}_{\text{des}} - \mathbf{x}_{\text{cur}}) - \mathbf{K}_d \dot{\mathbf{x}}_{\text{cur}}$$
+   we set high axial stiffness $K_{p,x} = 1200\text{ N/m}$ along the pull axis and very low lateral/vertical stiffness $K_{p,y} = K_{p,z} = 50\text{ N/m}$ (limiting lateral side-load to $50 \times 0.015 = 0.75\text{ N}$), allowing the end-effector to self-align passively with the physical drawer slides.
+
+---
+
+### 4. Complete Ordered Execution Plan
+
+Each step below must verify its **Preconditions** before execution, enforce active **Collision Constraints** during motion, and confirm **Post-conditions** before advancing.
+
+#### Step 1: Scene Survey and Pose Estimation
+* **Preconditions:** Robot localized in global map; arm in folded safe-navigation configuration $\mathbf{q}_{\text{tuck}}$; gripper empty ($W = W_{\max}$, wrist F/T tared to $\mathbf{0}$).
+* **Action:** Navigate base to a standoff observation pose $1.2\text{ m}$ in front of the workspace. Acquire RGB-D point clouds to detect and fit 6-DoF poses for the closed top drawer handle ($\mathbf{T}_{w,\text{handle}}$), drawer front plane normal ($\hat{x}_d$), countertop plane ($Z_{\text{counter}}$), and mug ($\mathbf{T}_{w,\text{mug}}$, verifying no liquid inside via top-down visual check).
+* **Collision Constraints:** Base maintains $\ge 0.30\text{ m}$ clearance from static obstacles in the 2D occupancy grid.
+* **Post-condition:** Pose estimation covariance trace $\text{Tr}(\Sigma_{\text{pos}}) < (0.005\text{ m})^2$ for both mug and handle.
+
+#### Step 2: Navigate to Lateral Drawer-Opening Pose
+* **Preconditions:** Valid $\mathbf{T}_{w,\text{handle}}$ and axis $\hat{x}_d$; arm in $\mathbf{q}_{\text{tuck}}$.
+* **Action:** Compute lateral standoff pose $(x_{\text{base}} = 0.35\text{ m}, y_{\text{base}} = \pm 0.63\text{ m})$ in the drawer frame (choosing $+y$ or $-y$ based on which side has free floor space and puts the robot closer to the mug). Navigate base to pose and engage wheel brakes.
+* **Collision Constraints:** 2D footprint collision check along path; verify shoulder-to-handle reachability inequality across $[0, L_{\text{open}}]$ before engaging arm.
+
+#### Step 3: Grasp Handle and Compliantly Pull Top Drawer Open
+* **Preconditions:** Wheel brakes locked; IK solutions exist for continuous Cartesian path from $x=0$ to $x=L_{\text{open}} = 0.28\text{ m}$ without joint-limit violations; gripper open to $W_{\max} > W_{\text{handle}}$.
+* **Action:** Plan collision-free joint trajectory from $\mathbf{q}_{\text{tuck}}$ to pre-grasp pose $0.08\text{ m}$ along $+\hat{x}_d$ from handle. Advance linearly to $\mathbf{T}_{w,\text{handle}}$, close fingers to $15\text{ N}$. Switch controller to Cartesian impedance ($K_{p,x}=1200\text{ N/m}$, $K_{p,y}=K_{p,z}=50\text{ N/m}$, rotational stiffness $K_{p,\text{rot}}=5\text{ Nm/rad}$) and translate target to $x = 0.28\text{ m}$ at $0.08\text{ m/s}$. Once stationary, reduce axial force to $0\text{ N}$, open gripper, retract $0.10\text{ m}$ vertically/laterally, and return arm to $\mathbf{q}_{\text{tuck}}$.
+* **Collision Constraints:** Wrist links padded by $0.02\text{ m}$ against countertop overhang $L_{\text{lip}}$; abort immediately if axial pull force $|F_x| > 50\text{ N}$ (mechanical stop or locked drawer). Dynamically insert the extruded box $[0, L_{\text{open}}] \times [-W_d/2, W_d/2] \times [-H_d, 0]$ into the persistent 3D collision map (OctoMap).
+
+#### Step 4: Inspect Interior Cavity and Select Grasp/Re-grasp Mode
+* **Preconditions:** Actual pull extension measured via forward kinematics at release satisfies $L_{\text{actual}} \ge 0.21\text{ m}$; arm in $\mathbf{q}_{\text{tuck}}$ (not occluding camera).
+* **Action:** Direct RGB-D camera into the open drawer cavity. Measure internal vertical clearance $H_{\text{drawer}}$ and extract the largest obstacle-free placement polygon $\mathcal{P}_{\text{free}}$ on the drawer floor inside the unoccluded window $[L_{\text{lip}}, L_{\text{actual}}]$. Evaluate the Vertical Stowage Mode Inequality:
+  * Select **Mode A (Upright Rim Pinch)** if $H_{\text{drawer}} \ge H_{\text{mug}} + 0.015\text{ m}$ and $\mathcal{P}_{\text{free}}$ contains a circle of radius $D_{\text{mug}}/2 + L_{\text{handle}} + 0.02\text{ m}$.
+  * Select **Mode B (Horizontal Re-grasp)** if $D_{\text{mug}} + 0.015\text{ m} \le H_{\text{drawer}} < H_{\text{mug}} + 0.015\text{ m}$ and $\mathcal{P}_{\text{free}}$ contains a rectangle of $(H_{\text{mug}} + 0.04\text{ m}) \times (D_{\text{mug}} + 0.04\text{ m})$.
+
+#### Step 5: Navigate to Counter Mug-Acquisition Pose
+* **Preconditions:** Mode A or B confirmed feasible; open drawer box locked in 2D/3D navigation costmaps; arm in $\mathbf{q}_{\text{tuck}}$.
+* **Action:** Navigate base to within $0.65\text{ m}$ of $\mathbf{T}_{w,\text{mug}}$ on the counter, routing around the protruding open drawer with $\ge 0.20\text{ m}$ clearance. Engage wheel brakes and re-estimate $\mathbf{T}_{w,\text{mug}}$ locally.
+
+#### Step 6: Acquire Mug (Direct Rim-Pinch vs. Counter Re-grasp)
+* **Preconditions:** Base stationary; updated $\mathbf{T}_{w,\text{mug}}$ confirmed; if Mode B is active, verify a clutter-free staging circle of radius $0.15\text{ m}$ exists on the counter adjacent to the mug.
+* **Action (Branch Mode A — No Re-grasp):**
+  1. Choose a grasp azimuth $\phi$ around the mug's top rim at least $90^\circ$ away from the mug handle.
+  2. Move wrist vertically downward ($-\hat{z}_w$) to $0.10\text{ m}$ above the rim wall, descend until finger pads overlap the top $0.035\text{ m}$ of the mug wall, close jaws to $F_{\text{grip}} = 15\text{ N}$ across thickness $t_{\text{wall}}$, and lift vertically $0.10\text{ m}$.
+* **Action (Branch Mode B — Counter Re-grasp):**
+  1. *Pick 1 (Side Grasp):* Approach horizontally along the counter plane, avoiding the mug handle, and grasp the cylindrical mid-body at $15\text{ N}$ (or grasp the mug handle directly if $D_{\text{mug}}$ is too close to $W_{\max}$).
+  2. *Re-orient & Stage:* Lift $0.08\text{ m}$, pitch wrist $90^\circ$ so the mug's symmetry axis lies horizontal and its side handle rests downward/sideways against the counter plane as an anti-roll chock. Lower gently onto the clear counter patch until $F_z = 3\text{ N}$, open gripper, and retract $0.10\text{ m}$ upward.
+  3. *Pick 2 (Overhead Horizontal Grasp):* Re-verify the resting mug's pose visually. Orient wrist vertically downward ($-\hat{z}_w$) and grasp across the horizontal cylinder's outer diameter $D_{\text{mug}} = 0.085\text{ m} < W_{\max}$ (or pinch the horizontal open rim from above if $D_{\text{mug}}$ is near $W_{\max}$) at $15\text{ N}$. Lift vertically $0.10\text{ m}$.
+* **Collision Constraints:** Enforce $0.015\text{ m}$ clearance between fingertips and $Z_{\text{counter}}$ (except during controlled contact); attach the mug's 3D mesh (padded by $0.015\text{ m}$) to the end-effector link in the motion planner's collision checker.
+* **Post-condition:** Jaw width satisfies $0.002\text{ m} < W < W_{\max} - 0.002\text{ m}$, and wrist F/T sensor registers vertical load increase $\Delta F_z \in [0.8, 1.2] \cdot m_{\text{mug}}g \approx [2.7\text{ N}, 4.1\text{ N}]$. Move arm to compact transport configuration $\mathbf{q}_{\text{carry}}$.
+
+#### Step 7: Return to Drawer and Insert Mug
+* **Preconditions:** Mug attached and verified via continuous jaw-width and F/T monitoring; open drawer obstacle active in costmap.
+* **Action:**
+  1. Navigate base back to the lateral drawer pose $(x_{\text{base}} = 0.35\text{ m}, y_{\text{base}} = \pm 0.63\text{ m})$ with base translational acceleration capped at $0.3\text{ m/s}^2$ to minimize inertial slosh/slip. Lock wheel brakes.
+  2. Re-confirm visually that $\mathcal{P}_{\text{free}}$ inside the drawer has not shifted.
+  3. Move the held mug to pre-place pose $\mathbf{T}_{\text{preplace}}$ directly above the centroid of $\mathcal{P}_{\text{free}}$ at height $Z_{\text{counter}} + 0.12\text{ m}$.
+  4. Execute guarded vertical descent along $-\hat{z}_w$ at $0.04\text{ m/s}$ into the drawer cavity until the mug bottom contacts the drawer floor ($\Delta F_z$ drops by $3\text{ N}$).
+  5. Open gripper jaws slightly ($W_{\text{release}} = W_{\text{grasp}} + 0.02\text{ m}$, preventing wide finger splay into nearby utensils or walls) and retract straight up along $+\hat{z}_w$ to $Z_{\text{counter}} + 0.12\text{ m}$.
+* **Collision Constraints:** Full-arm + attached-mug swept-volume collision check against the four drawer walls and the countertop lip $L_{\text{lip}}$.
+
+#### Step 8: Verify Stowage Clearance and Push Drawer Closed
+* **Preconditions:** Gripper empty ($W = W_{\text{release}}$, $\Delta F_z \approx 0$); end-effector above $Z_{\text{counter}} + 0.10\text{ m}$; RGB-D check confirms highest point of stowed mug satisfies $z_{\text{mug},\max} \le Z_{\text{frame\_top}} - 0.01\text{ m}$ (guaranteeing the mug will not shear against the cabinet frame upon closing) and mug is stable (not rolling).
+* **Action:** Close gripper completely ($W = 0$) to form a rigid blunt bumper. Move end-effector to $0.05\text{ m}$ in front of the outer drawer face ($x = L_{\text{actual}} + 0.05\text{ m}, y = 0$). Using compliant linear control ($K_{p,x} = 1000\text{ N/m}$, $K_{p,y}=K_{p,z}=50\text{ N/m}$) at slow speed ($0.06\text{ m/s}$ so the mug does not tip or slide inside the drawer), push along $-\hat{x}_d$ to $x = 0\text{ m}$ until flush contact or latch seating force ($F_x = 30\text{ N}$) is reached. Retract $0.08\text{ m}$, fold arm to $\mathbf{q}_{\text{tuck}}$, and remove the extended drawer box from the collision map.
+* **Post-condition:** Final RGB-D depth scan confirms drawer front face is coplanar with the cabinet body within $\pm 0.01\text{ m}$. Task complete.
+
+---
+
+### 5. Final Recommendation and Main Limitation
+
+**Recommendation:**
+Implement the **Open-First, Lateral-Standoff, Depth-Adaptive Plan (Option 2 with Runtime Mode A/B Switching)**. Specifically, always actuate the drawer before touching the mug so the single gripper is never occupied when interacting with the articulated cabinet, park laterally outside the drawer's swept path using low-lateral-stiffness Cartesian impedance control to prevent rail binding, and default to an **overhead top-rim pinch grasp (Mode A)** whenever internal drawer depth exceeds $H_{\text{mug}} + 0.015\text{ m}$, falling back to the two-step **counter re-grasp (Mode B)** only when depth measurements prove upright stowage would collide on closure.
+
+**Main Limitation:**
+The primary limitation of this solution is its assumption that the **mug is empty and clean, and the open drawer already contains an unobstructed floor patch $\mathcal{P}_{\text{free}}$ large enough to accept the mug**. First, if the mug contains liquid, Mode B (laying the mug horizontally for shallow drawers) and even the Mode A interior-finger rim pinch become unacceptable due to spilling and contamination—forcing upright-only exterior grasps and task rejection on shallow drawers. Second, real-world top utility drawers are frequently packed with clutter; if no valid $\mathcal{P}_{\text{free}}$ exists upon opening in Step 4, a single-gripper robot cannot hold the mug while sweeping clutter aside, meaning our Step 4 inspection must be extended with an **in-drawer non-prehensile pushing subroutine** (clearing a space inside the drawer while the gripper is still empty) *before* departing to pick up the mug in Step 5.

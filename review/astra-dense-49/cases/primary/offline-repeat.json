@@ -1,0 +1,59 @@
+{
+  "wall_cap_seconds": 30.0,
+  "concurrent_workers": 1,
+  "flint_threads": 1,
+  "public": {
+    "digits": 49,
+    "product": "1158345882080389204216379010772616703347619599437136568979497277887177111085370091509324684361655",
+    "tag": "443399",
+    "style": "dense"
+  },
+  "phases": [
+    {
+      "technique": "public_gcd",
+      "budget_seconds": 0.75,
+      "status": "finished",
+      "partial_gcds": [],
+      "tested": 4,
+      "elapsed_seconds": 0.04086
+    },
+    {
+      "technique": "patterns",
+      "budget_seconds": 3.0,
+      "status": "finished",
+      "candidates_visited": 151289,
+      "elapsed_seconds": 0.11775
+    },
+    {
+      "technique": "polynomial",
+      "budget_seconds": 4.0,
+      "status": "finished",
+      "views": 96,
+      "elapsed_seconds": 0.09909
+    },
+    {
+      "technique": "rational_fermat",
+      "budget_seconds": 2.0,
+      "status": "finished",
+      "square_checks": 1476608,
+      "elapsed_seconds": 0.79131
+    },
+    {
+      "technique": "flint_factor_and_enumerate",
+      "budget_seconds": 28.86737,
+      "status": "timeout",
+      "elapsed_seconds": 28.87419
+    }
+  ],
+  "pairs": [],
+  "status": "unresolved",
+  "uniqueness": "unverified",
+  "prior_public_products": [
+    "209000000000000000000000000000000000000030000000000000000000000000000000000000001",
+    "176000000000000000000000000000000000000027000000000000000000000000000000000000001",
+    "13700000000000000000000000000000000000000000237000000000000000000000000000000000000000001",
+    "1512000000000000000000000000000000000000000000002512000000000000000000000000000000000000000000001"
+  ],
+  "elapsed_seconds": 29.92685,
+  "caller_elapsed_seconds": 29.98189
+}

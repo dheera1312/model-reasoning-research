@@ -1,0 +1,119 @@
+{
+  "buyer_sha256": "021e0132f2d5de5e4959dd8678433c31ae4a5822bde70e2ad3ce84cc95ad481d",
+  "measurement": "Public-only local controls. Elapsed seconds are the buyer’s in-process monotonic wall times. The hard control also measures the whole CLI process.",
+  "controls": [
+    {
+      "control": "power plus offset",
+      "public": {
+        "style": "dense",
+        "digits": 49,
+        "product": "22128004078029269114822608714408409320608815677486364948238386557612449634590462548582632113737865",
+        "tag": "085965"
+      },
+      "known_factors": [
+        "2923003274661805836407369665432566039311865085965",
+        "7570297395780201276283538031769344125612547831661"
+      ],
+      "known_pair_satisfies_constraints": true,
+      "solver_status": "verified_public_opening",
+      "exact_known_pair_returned": true,
+      "elapsed_seconds": 0.10081,
+      "phases": {
+        "public_gcd": "finished",
+        "patterns": "hit"
+      },
+      "smaller_factor_formula": "2^161 + 13"
+    },
+    {
+      "control": "public shared factor",
+      "public": {
+        "style": "dense",
+        "digits": 49,
+        "product": "17738705921001796759406470436917408403095485302518237262807468574283961186689897749386626002374311",
+        "tag": "183651"
+      },
+      "known_factors": [
+        "2343198026921587096806146025316745210313970183651",
+        "7570297395780201276283538031769344125612547831661"
+      ],
+      "known_pair_satisfies_constraints": true,
+      "solver_status": "verified_public_opening",
+      "exact_known_pair_returned": true,
+      "elapsed_seconds": 0.03922,
+      "phases": {
+        "public_gcd": "hit"
+      },
+      "prior_public_product": "241349396772923470971033040607624756662338928916053"
+    },
+    {
+      "control": "random composite, no prior",
+      "public": {
+        "style": "dense",
+        "digits": 49,
+        "product": "17738705921001796759406470436917408403095485302518237262807468574283961186689897749386626002374311",
+        "tag": "183651"
+      },
+      "known_factors": [
+        "2343198026921587096806146025316745210313970183651",
+        "7570297395780201276283538031769344125612547831661"
+      ],
+      "known_pair_satisfies_constraints": true,
+      "solver_status": "verified_public_opening",
+      "exact_known_pair_returned": true,
+      "elapsed_seconds": 2.76272,
+      "phases": {
+        "public_gcd": "finished",
+        "patterns": "finished",
+        "polynomial": "finished",
+        "rational_fermat": "finished",
+        "flint_factor_and_enumerate": "hit"
+      }
+    },
+    {
+      "control": "sparse product under dense rules",
+      "public": {
+        "style": "dense",
+        "digits": 49,
+        "product": "1512000000000000000000000000000000000000000000002512000000000000000000000000000000000000000000001",
+        "tag": "000001"
+      },
+      "known_factors": [
+        "1000000000000000000000000000000000000000000000001",
+        "1512000000000000000000000000000000000000000000001"
+      ],
+      "known_pair_satisfies_constraints": false,
+      "solver_status": "infeasible_public_constraints",
+      "exact_known_pair_returned": false,
+      "elapsed_seconds": 0.00261,
+      "phases": {},
+      "reason": "Public suffix 000001 forces a run of four equal digits."
+    },
+    {
+      "control": "hard semiprime timeout",
+      "public": {
+        "digits": 49,
+        "style": "dense",
+        "product": "7436081604994206969234782201695326202224597473172322268197748391054876547812028222018752882200221",
+        "tag": "829881"
+      },
+      "known_factors": [
+        "1386592135042117395241354480788919549700489829881",
+        "5362847096178241208952258372534431034888097427141"
+      ],
+      "known_pair_satisfies_constraints": true,
+      "source": "First qualifying sorted pair of 49-digit odd primes drawn with Python Random(66149) and FLINT primality checks.",
+      "solver_status": "unresolved",
+      "exact_known_pair_returned": false,
+      "elapsed_seconds": 29.92378,
+      "outer_process_wall_seconds": 29.95952,
+      "phases": {
+        "public_gcd": "finished",
+        "patterns": "finished",
+        "polynomial": "finished",
+        "rational_fermat": "finished",
+        "flint_factor_and_enumerate": "timeout"
+      }
+    }
+  ],
+  "additional_validation": "The pair checker rejected independently constructed isolated failures of digit diversity, maximum digit frequency, equal-digit run length, a repeated five-digit window within one operand, and a repeated five-digit window across the pair. Direct rational-Fermat and FLINT partition controls returned validated pairs."
+}

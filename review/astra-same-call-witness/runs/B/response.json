@@ -1,0 +1,8 @@
+{
+  "export_format": "Visible assistant output only",
+  "model": "openai/gpt-6-astra",
+  "status": "completed",
+  "assistant_messages": [
+    "{\"checkpoint\":{\"shifts\":[0,8,14,18,20,24,32,38,42,48,50,120],\"least_missing\":[1,1,1,2,1]},\"answer\":\"YES\"}"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "reference": "concise/019-gripper-0.json",
+  "repeat": "repeat/019-gripper-0.json",
+  "request_identical": true,
+  "original_ids": 2484,
+  "repeat_ids": 2484,
+  "shared_prefix_ids": 2484,
+  "all_ids_identical": true,
+  "content_identical": true,
+  "original_stop": "eos",
+  "repeat_stop": "eos"
+}

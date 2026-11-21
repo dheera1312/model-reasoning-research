@@ -1,0 +1,14 @@
+{
+  "source_id": "gen-1795072124-96mhYVZeFa2ZkCC20iem",
+  "source_sha256": "eeb84daa42c603653a369e209a3511676fdc23c5364e6534f20e6a96c64528ac",
+  "generation_id": "gen-1795223903-zPhWLQe674TPxYE5bJAR",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google",
+  "finish_reason": "stop",
+  "body_sha256": "5835d3cb42fed07a67c2b1008d8c2340ae3be4b409351bc4d7e06492f15f6001",
+  "output_chars": 13301,
+  "output_sha256": "862f7a48cea5dc7541633c1421a40972beb465fd8e418d2c93b917267a8f4169",
+  "cost_usd": "0.050432",
+  "field": "chat.completions choices[].delta.content",
+  "provenance": "Visible assistant answer from a follow-up call using the original Carbon state and a request for a standalone worked solution."
+}

@@ -1,0 +1,731 @@
+{
+ "scope": "Historical logs/*.json, logs/*.jsonl and corpus/SUMMARY_CORPUS.jsonl. Only JSON structure is inspected; free text is not parsed as provider telemetry.",
+ "files": [
+  {
+   "file": "logs/20261106-041251-gemini-forced.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-041336-gemini-echocot.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-041427-gemini-echocot.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-041506-gemini-echocot.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-041554-gemini-forced.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-041649-astra-forced.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-041727-astra-forced.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-041857-argon-forced.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-043757-gemini-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-043857-gemini-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-043945-gemini-echocot.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-044226-gemini-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-044333-gemini-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-044435-astra-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-044618-argon-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-044819-astra-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-045538-astra-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-052108-argon-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-052417-astra-replay.jsonl",
+   "json_values": 0,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261106-052905-astra-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261111-070528-astra-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261111-080347-astra-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261111-084937-astra-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261111-091836-astra-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261111-092142-gemini-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261111-092844-gemini-replay.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/20261111-133306-gemini-summary.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-arg-ds.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-askvars.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-astra-ds.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-astra-m15.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-astra-m2.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-fr-b.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-fr-d.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-gem-ds.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-merge-off.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-merge-on.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-page.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-quote.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-s20.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-schema.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-strong.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-t0.7.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/ab-t1.3.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/batch-20261106-050850-gemini.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/batch-20261106-051121-gemini.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/batch-20261106-051359-gemini.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/batch-20261106-051714-argon.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/batch-20261106-054450-argon.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/batch-20261106-054756-gemini.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/corpus-v1-argon.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/corpus-v1-gemini.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode-argon-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode-astra-probe.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode-astra-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode-gemini-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode-probe.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode-probe2.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode-probe3.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode2-argon-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode2-astra-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode3-astra-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/decode4-gemini-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/deep-trace-test.json",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/efficient-test.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/efficient-test2.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/insolve-argon-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/insolve-astra-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/insolve-gemini-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/insolve-probe.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/insolve-sol-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/insolve2-argon-probe.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/insolve2-astra-probe.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/insolve2-astra-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/insolve2-sol-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/mono-gemini-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nat-argon-v1.jsonl",
+   "json_values": 3,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nat-gemini-probe.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nat-gemini-v1.jsonl",
+   "json_values": 8,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl-argon-v1.jsonl",
+   "json_values": 11,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl-argon-v2.jsonl",
+   "json_values": 0,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl-argon-v3.jsonl",
+   "json_values": 26,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl-ent-probe.jsonl",
+   "json_values": 3,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl-gemini-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl2-argon-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl2-gemini-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl3-argon-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl3-gemini-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl3-probe.jsonl",
+   "json_values": 3,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/nl3-probe2.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/pad-argon-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/pad-astra-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/pad-gemini-probe.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/pad-gemini-probe2.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/pad-gemini-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/pad-sol-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/probe-native.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/probe-native2.jsonl",
+   "json_values": 0,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/probe-pad.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/probe-structured.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/probe-structured2.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/probe-turns16.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/probe-turns8.jsonl",
+   "json_values": 3,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/replay-gemini-v1.jsonl",
+   "json_values": 12,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/review-deep.json",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/review-sample.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/scale-test-2.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/scale-test.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/skel-gemini-v1.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/skel-probe.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/skel-probe2.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/skel-probe3.jsonl",
+   "json_values": 4,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/skel-probe4.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/skel-probe5.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/skel-probe6.jsonl",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/struct-copy.json",
+   "json_values": 1,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/structured-astra-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/structured-sol-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/sum8-astra-v1.jsonl",
+   "json_values": 14,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-argon-v1.jsonl",
+   "json_values": 12,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-argon-v2.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-argon-v3.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-argon-v4.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-astra-v1.jsonl",
+   "json_values": 6,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-astra-v2.jsonl",
+   "json_values": 12,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-astra-v3.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-gemini-turns4.jsonl",
+   "json_values": 3,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-gemini-v1.jsonl",
+   "json_values": 12,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-gemini-v2.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-gemini-v3.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/summary-gemini-v4.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/text-glm-probe.jsonl",
+   "json_values": 3,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/text-glm-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/text-minimax-v1.jsonl",
+   "json_values": 6,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/text-nemotron-v1.jsonl",
+   "json_values": 12,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/txt-argon-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/txt-gemini-probe.jsonl",
+   "json_values": 2,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/txt-gemini-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/txt2-argon-v1.jsonl",
+   "json_values": 0,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/txt2-gem-probe.jsonl",
+   "json_values": 3,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/txt2-gemini-v1.jsonl",
+   "json_values": 7,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/txt3-argon-v1.jsonl",
+   "json_values": 0,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/txt3-gemini-v1.jsonl",
+   "json_values": 25,
+   "unparseable_values": 0
+  },
+  {
+   "file": "logs/verify-test.jsonl",
+   "json_values": 5,
+   "unparseable_values": 0
+  },
+  {
+   "file": "corpus/SUMMARY_CORPUS.jsonl",
+   "json_values": 632,
+   "unparseable_values": 0
+  }
+ ],
+ "candidate_fields": []
+}

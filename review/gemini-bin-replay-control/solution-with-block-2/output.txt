@@ -1,0 +1,13 @@
+To optimize travel distance, the robot should adopt a **proximity-based sorting strategy**:
+
+**Optimal Travel-Distance Rule:**
+
+Sort items by their proximity to the **closest bin**. Pick up the item closest to either bin, and deliver it to that bin. Repeat for all items.
+
+This minimizes the travel distance for each individual item pickup and delivery.
+
+**Condition that Changes the Sort Order:**
+
+The primary condition that changes this optimal sort order is if the **robot's capacity were different**. If the robot could carry, for example, two items, it could potentially pick up one fragile and one sturdy item on the same trip, or two of the same type if they are near each other. This would alter the optimal strategy to consider batching items based on type and location to minimize the number of trips.
+
+The core principle remains minimizing travel, but the method to achieve it changes with carrying capacity.

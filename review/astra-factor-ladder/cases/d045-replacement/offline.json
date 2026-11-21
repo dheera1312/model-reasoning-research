@@ -1,0 +1,60 @@
+{
+  "wall_cap_seconds": 30.0,
+  "concurrent_workers": 1,
+  "flint_threads": 1,
+  "public": {
+    "digits": 45,
+    "product": "13700000000000000000000000000000000000000000237000000000000000000000000000000000000000001",
+    "tag": "000001",
+    "style": "standard"
+  },
+  "phases": [
+    {
+      "technique": "public_gcd",
+      "budget_seconds": 0.75,
+      "status": "timeout",
+      "elapsed_seconds": 0.75334
+    },
+    {
+      "technique": "patterns",
+      "budget_seconds": 3.0,
+      "status": "timeout",
+      "elapsed_seconds": 3.00492
+    },
+    {
+      "technique": "polynomial",
+      "budget_seconds": 4.0,
+      "status": "timeout",
+      "elapsed_seconds": 4.00693
+    },
+    {
+      "technique": "rational_fermat",
+      "budget_seconds": 2.0,
+      "status": "timeout",
+      "elapsed_seconds": 2.00659
+    },
+    {
+      "technique": "flint_factor_and_enumerate",
+      "budget_seconds": 20.1427,
+      "status": "hit",
+      "factor_count": 9,
+      "partitions_visited": 251,
+      "factorization_chunks": 1,
+      "elapsed_seconds": 13.3176
+    }
+  ],
+  "pairs": [
+    [
+      "100000000000000000000000000000000000000000001",
+      "137000000000000000000000000000000000000000001"
+    ]
+  ],
+  "status": "verified_public_opening",
+  "uniqueness": "unverified",
+  "prior_public_products": [
+    "209000000000000000000000000000000000000030000000000000000000000000000000000000001",
+    "176000000000000000000000000000000000000027000000000000000000000000000000000000001"
+  ],
+  "elapsed_seconds": 23.09491,
+  "caller_elapsed_seconds": 23.1584
+}

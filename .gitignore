@@ -1,0 +1,22 @@
+# Local credentials and environments
+.env
+.env.*
+!.env.example
+*.env
+GKEY_INPUT.txt
+auth.json
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+
+# Original wire captures and incomplete sessions stay in the research workspace.
+*.sse
+*.partial
+*.partial.*
+raw-captures/

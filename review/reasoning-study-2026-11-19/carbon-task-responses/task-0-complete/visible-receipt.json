@@ -1,0 +1,14 @@
+{
+  "original_stream_sha256": "9ca2862f9166ffb3653c79a31d36867a7dbe8f683f0119c8f20485d000da3081",
+  "visible_stream_sha256": "a88f704627d7ad3634a218af880062956f3f489525a83908a05693d11af59ab4",
+  "model": "google/gemini-4-carbon",
+  "status": "completed",
+  "verified_text_fields": [
+    {
+      "type": "output_text",
+      "deltas": 121,
+      "chars": 12955,
+      "sha256_utf8": "cb12b820ae1813edcd699f6a3f8bb98eaed7ba496fe9f5b338e98db30ba80f7b"
+    }
+  ]
+}

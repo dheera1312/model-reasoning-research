@@ -1,0 +1,9 @@
+{
+  "references": [
+    "originals/019-task-15.json",
+    "captures/019-bins-0.json",
+    "captures/019-chargers-0.json"
+  ],
+  "new_cap": 8000,
+  "comparison": "Fresh call with exactly the stored prompt IDs, seed and sampler settings. Check the overlapping token prefix separately."
+}

@@ -1,0 +1,8 @@
+{
+  "export_format": "Visible assistant output only",
+  "model": "openai/gpt-6-astra",
+  "status": "completed",
+  "assistant_messages": [
+    "[\"10000000000000000000000000000000000000001\",\"10000000000000000000000000000000000000002\"]"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "endpoint": "https://openrouter.ai/api/v1/responses",
+  "started": "2026-11-19T16:03:57.639950+00:00",
+  "status": 200,
+  "media_type": "text/event-stream",
+  "encoding": "identity",
+  "ended": "2026-11-19T16:04:29.729112+00:00",
+  "body_bytes": 69221,
+  "body_sha256": "08586dc601fcaac126111c0396bcea2e440061288f337a44280a40648cc66ba8"
+}

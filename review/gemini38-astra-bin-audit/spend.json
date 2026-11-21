@@ -1,0 +1,11 @@
+{
+  "generation_costs_usd": {
+    "astra": "0.01606",
+    "gemini38": "0.00276825",
+    "gemini38-high": "0.0112695",
+    "gemini38-high-complete": "0.01068075"
+  },
+  "total_usd": "0.04077850",
+  "ledger_before": "69.8408",
+  "ledger_after": "69.8816"
+}

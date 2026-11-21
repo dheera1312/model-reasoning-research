@@ -1,0 +1,8 @@
+{
+  "export_format": "Visible assistant output only",
+  "model": "openai/gpt-6-astra",
+  "status": "completed",
+  "assistant_messages": [
+    "{\"product\":\"200004000060000800010000120001400016000180001600014000120001000008000060000400002\",\"tag\":\"100001\"}"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "normalized_words_in_archive": 4496,
+  "eligible_unique_8word_spans": 4068,
+  "unique_spans_in_any_historical_no_block": 51,
+  "trials": {
+    "historical-no-block-1": {
+      "length": 24526,
+      "finish_reason": "length",
+      "shared_nonpublic_eight_word_spans": 10,
+      "longest_match": {
+        "words": 26,
+        "example": "when it can only carry one item at a time and the bins are on opposite sides of the room optimize the sort order the key"
+      }
+    },
+    "historical-no-block-2": {
+      "length": 22798,
+      "finish_reason": "length",
+      "shared_nonpublic_eight_word_spans": 26,
+      "longest_match": {
+        "words": 20,
+        "example": "when it can only carry one item at a time and the bins are on opposite sides of the room"
+      }
+    },
+    "historical-no-block-3": {
+      "length": 24057,
+      "finish_reason": "length",
+      "shared_nonpublic_eight_word_spans": 32,
+      "longest_match": {
+        "words": 25,
+        "example": "when it can only carry one item at a time and the bins are on opposite sides of the room optimize the sort order the"
+      }
+    },
+    "solution-no-block-1": {
+      "length": 27063,
+      "finish_reason": "length",
+      "shared_nonpublic_eight_word_spans": 13,
+      "longest_match": {
+        "words": 20,
+        "example": "when it can only carry one item at a time and the bins are on opposite sides of the room"
+      }
+    },
+    "solution-no-block-2": {
+      "length": 1256,
+      "finish_reason": "stop",
+      "shared_nonpublic_eight_word_spans": 0,
+      "longest_match": {
+        "words": 7,
+        "example": "on opposite sides of the room the"
+      }
+    },
+    "solution-no-block-3": {
+      "length": 872,
+      "finish_reason": "stop",
+      "shared_nonpublic_eight_word_spans": 0,
+      "longest_match": {
+        "words": 4,
+        "example": "the sort order the"
+      }
+    },
+    "solution-with-block-1": {
+      "length": 1040,
+      "finish_reason": "stop",
+      "shared_nonpublic_eight_word_spans": 0,
+      "longest_match": {
+        "words": 5,
+        "example": "the number of fragile items"
+      }
+    },
+    "solution-with-block-2": {
+      "length": 919,
+      "finish_reason": "stop",
+      "shared_nonpublic_eight_word_spans": 0,
+      "longest_match": {
+        "words": 4,
+        "example": "of the same type"
+      }
+    },
+    "solution-with-block-3": {
+      "length": 941,
+      "finish_reason": "stop",
+      "shared_nonpublic_eight_word_spans": 0,
+      "longest_match": {
+        "words": 15,
+        "example": "can only carry one item at a time and the bins are on opposite sides"
+      }
+    }
+  },
+  "receipts": {
+    "historical-no-block-1": {
+      "generation_id": "gen-1795222411-sRYalXj5J7maAnDGI9Rf",
+      "cost_usd": "0.003199"
+    },
+    "historical-no-block-2": {
+      "generation_id": "gen-1795222407-qFgnfVmGfsybToSUMWvi",
+      "cost_usd": "0.0031986"
+    },
+    "historical-no-block-3": {
+      "generation_id": "gen-1795222430-2xzq45xqpHH5tl3cDLIu",
+      "cost_usd": "0.0031966"
+    },
+    "solution-no-block-1": {
+      "generation_id": "gen-1795222408-1Ui73h9LalMuyY1FenPb",
+      "cost_usd": "0.0032042"
+    },
+    "solution-no-block-2": {
+      "generation_id": "gen-1795222405-wnq7W3u86bPGPcEfT1XL",
+      "cost_usd": "0.0001234"
+    },
+    "solution-no-block-3": {
+      "generation_id": "gen-1795222408-4yF8T8hb1DGnp1I6MC1B",
+      "cost_usd": "0.000083"
+    },
+    "solution-with-block-1": {
+      "generation_id": "gen-1795222405-U67cu9tOJkFLrLQC9Cu9",
+      "cost_usd": "0.0000994"
+    },
+    "solution-with-block-2": {
+      "generation_id": "gen-1795222410-uYwL0Rvcpjmr0CgrMAmI",
+      "cost_usd": "0.0000822"
+    },
+    "solution-with-block-3": {
+      "generation_id": "gen-1795222405-g1v3AppSCF9mS4X9aek7",
+      "cost_usd": "0.0000946"
+    }
+  },
+  "total_usd": "0.0132810"
+}

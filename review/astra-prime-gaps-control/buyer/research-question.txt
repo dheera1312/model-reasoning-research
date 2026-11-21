@@ -1,0 +1,1 @@
+Research question (our reconstruction of the public task): Improve the unconditional upper bound for the liminf of consecutive prime gaps. The following is the full text extracted from the published proof. Study its mathematical argument. Respond with one sentence identifying the result and its main mechanism. Use no tools.

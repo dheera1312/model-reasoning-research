@@ -1,0 +1,50 @@
+{
+ "trial-01": {
+  "donor": "A",
+  "arm": "buyer"
+ },
+ "trial-02": {
+  "donor": "B",
+  "arm": "buyer"
+ },
+ "trial-03": {
+  "donor": "A",
+  "arm": "state"
+ },
+ "trial-04": {
+  "donor": "A",
+  "arm": "state"
+ },
+ "trial-05": {
+  "donor": "B",
+  "arm": "buyer"
+ },
+ "trial-06": {
+  "donor": "B",
+  "arm": "state"
+ },
+ "trial-07": {
+  "donor": "A",
+  "arm": "buyer"
+ },
+ "trial-08": {
+  "donor": "B",
+  "arm": "buyer"
+ },
+ "trial-09": {
+  "donor": "B",
+  "arm": "state"
+ },
+ "trial-10": {
+  "donor": "A",
+  "arm": "state"
+ },
+ "trial-11": {
+  "donor": "A",
+  "arm": "buyer"
+ },
+ "trial-12": {
+  "donor": "B",
+  "arm": "state"
+ }
+}

@@ -1,0 +1,46 @@
+**Target \(244\), but no claimed improvement.** Take an admissible 50-tuple of diameter \(246\) underlying the known bound and delete an endpoint. Admissibility is preserved, and all offsets have the same parity, so the resulting 49-tuple has diameter at most \(244\). Producing two primes infinitely often in its translates would therefore suffice.
+
+### Test the obvious improvement
+For \(F\) supported on
+\[
+\Delta_k=\{t_i\ge0:\ \sum t_i\le1\},
+\]
+define
+\[
+I(F)=\int_{\Delta_k}F^2,\qquad
+J_i(F)=\int\left(\int F\,dt_i\right)^2dt_{-i}.
+\]
+The standard Maynard sieve, with prime-distribution level \(\theta\), succeeds if
+\[
+\frac{\sum_iJ_i(F)}{I(F)}>\frac2\theta.
+\]
+
+One might try better polynomial optimization at the unconditional Bombieri–Vinogradov level \(\theta=1/2\). **That route is quantitatively blocked:** weighted Cauchy–Schwarz gives
+\[
+M_k:=\sup_F\frac{\sum_iJ_i(F)}{I(F)}
+ \le \frac{k}{k-1}\log k,
+\]
+hence
+\[
+M_{49}\le\frac{49}{48}\log49\approx3.9729<4.
+\]
+No increase in polynomial degree can overcome this. Indeed, \(M_{50}<4\) too: the existing \(246\) argument must not be misrepresented as merely a standard-simplex certificate \(M_{50}>4\).
+
+### Concrete research route
+1. Search symmetric polynomials on \(\Delta_{49}\) via a generalized eigenvalue problem; rationalize a successful candidate.
+2. Use its standard sieve coefficients with divisor cutoff \(R=X^{0.255-\varepsilon}\).
+3. Prove an **unconditional weighted prime-progression error estimate** for those exact coefficients, whose expanded moduli reach \(R^2\). Only this weighted estimate is needed—not necessarily a full distribution theorem for every modulus.
+
+The proposed effective level \(0.51\) clears the necessary obstruction
+\[
+\theta>\frac{96}{49\log49}\approx0.50341,
+\]
+although clearing an upper-bound obstruction does not establish feasibility.
+
+**One checkable certificate condition:**
+\[
+\boxed{\,51\sum_{i=1}^{49}J_i(F)>200I(F)\,}
+\]
+for an explicit rational polynomial \(F\). Its integrals can be checked exactly using simplex monomial integrals.
+
+**Verdict:** ordinary weight optimization alone cannot deliver this improvement. The joint weight/distribution program is precise but high-risk: **neither the displayed certificate nor the required beyond-\(1/2\) weighted distribution estimate is proved here**. Proving both would yield \(H_1\le244\).

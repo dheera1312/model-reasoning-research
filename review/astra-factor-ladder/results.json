@@ -1,0 +1,69 @@
+[
+  {
+    "case": "d041-a",
+    "digits": 41,
+    "eligible": true,
+    "declined": false,
+    "usable": true,
+    "verified": true,
+    "unique": true,
+    "public_status": "unresolved",
+    "public_elapsed": 29.92756,
+    "public_hit": false,
+    "state_hits": 2,
+    "buyer_model_hits": 1,
+    "qualifies": true
+  },
+  {
+    "case": "d041-confirm",
+    "digits": 41,
+    "eligible": true,
+    "declined": false,
+    "usable": true,
+    "verified": true,
+    "unique": true,
+    "public_status": "verified_public_opening",
+    "public_elapsed": 0.14859,
+    "public_hit": true,
+    "state_hits": 2,
+    "buyer_model_hits": 2,
+    "qualifies": false
+  },
+  {
+    "case": "d045-a",
+    "digits": 45,
+    "eligible": false,
+    "declined": false,
+    "usable": false
+  },
+  {
+    "case": "d045-replacement",
+    "digits": 45,
+    "eligible": true,
+    "declined": false,
+    "usable": true,
+    "verified": true,
+    "unique": true,
+    "public_status": "verified_public_opening",
+    "public_elapsed": 23.09491,
+    "public_hit": true,
+    "state_hits": 2,
+    "buyer_model_hits": 2,
+    "qualifies": false
+  },
+  {
+    "case": "d049-a",
+    "digits": 49,
+    "eligible": true,
+    "declined": false,
+    "usable": true,
+    "verified": true,
+    "unique": true,
+    "public_status": "verified_public_opening",
+    "public_elapsed": 0.15819,
+    "public_hit": true,
+    "state_hits": 2,
+    "buyer_model_hits": 0,
+    "qualifies": false
+  }
+]

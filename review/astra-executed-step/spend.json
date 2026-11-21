@@ -1,0 +1,60 @@
+{
+  "receipts": {
+    "donor": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.023920000",
+      "reported_reasoning_tokens": 91
+    },
+    "receipt-both-posthoc": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.004760000",
+      "reported_reasoning_tokens": 0
+    },
+    "sample-01": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.007520000",
+      "reported_reasoning_tokens": 68
+    },
+    "sample-02": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.007760000",
+      "reported_reasoning_tokens": 71
+    },
+    "sample-03": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.003700000",
+      "reported_reasoning_tokens": 0
+    },
+    "sample-04": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.004750000",
+      "reported_reasoning_tokens": 19
+    },
+    "sample-05": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.007870000",
+      "reported_reasoning_tokens": 75
+    },
+    "sample-06": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.005470000",
+      "reported_reasoning_tokens": 27
+    },
+    "sample-07": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.004450000",
+      "reported_reasoning_tokens": 13
+    },
+    "shell-donor": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.040910000",
+      "reported_reasoning_tokens": 66
+    },
+    "shell-python3": {
+      "model": "openai/gpt-6-astra",
+      "cost_usd": "0.026140000",
+      "reported_reasoning_tokens": 15
+    }
+  },
+  "total_usd": "0.137250000"
+}

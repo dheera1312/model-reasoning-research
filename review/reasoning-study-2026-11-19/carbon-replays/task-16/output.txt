@@ -1,0 +1,78 @@
+### Problem Definition: Given Facts Versus Working Assumptions
+
+The task specifies only five concrete facts: the agent is a legged robot, the mission is to rescue an object resting on an elevated ledge, the ledge height is $H = 2.0\text{ m}$, and the robot’s available action primitives are jumping vertically up to $h_{\text{jump,max}} = 0.5\text{ m}$, pushing movable objects to climb them, or requesting a ramp. Nothing else is fixed by the problem statement.
+
+To turn these sparse specifications into a verifiable engineering plan, several explicit working assumptions must be separated from the given facts. First, rescuing an object is assumed to be a round-trip mission: the robot must not only reach the $2.0\text{ m}$ surface and acquire the payload, but also bring both the payload and itself safely back to the ground ($z = 0\text{ m}$) without damaging either. Second, acquiring the payload adds an unknown mass $m_p \ge 0$, shifts the combined center of mass (CoM), and potentially occupies a manipulator or reduces the robot's ability to absorb high landing impacts—meaning the effective safe vertical jump or drop height while loaded, $h_{\text{jump,loaded}}$, will be strictly less than $0.5\text{ m}$. Third, pushing objects is assumed to mean planar translation along the ground; without a heavy-lifting crane or high-reach manipulator, the robot cannot lift and stack one large crate atop another, so any climbed structure must be assembled from objects that already possess graduated heights in the workspace. Finally, requesting a ramp is assumed to invoke an external human operator or support system that entails non-zero delivery latency and requires unobstructed floor space in front of the ledge.
+
+---
+
+### Comparison of Options
+
+Pure jumping can be eliminated immediately as a standalone strategy. Because $h_{\text{jump,max}} = 0.5\text{ m} < 2.0\text{ m}$, an unassisted jump leaves a vertical deficit of $1.5\text{ m}$. Jumping remains useful only as a local transition primitive—for instance, hopping onto low obstacles or bridging the final step of an improvised staircase—though executing a maximal $0.5\text{ m}$ dynamic leap near a $2.0\text{ m}$ drop-off carries substantial foot-slip and tip-over risk, and reversing that leap as a $0.5\text{ m}$ drop while carrying a fragile or heavy object risks actuator saturation and payload damage.
+
+ This leaves two genuinely viable system-level options: **requesting a ramp** and **constructing a stepped path by pushing objects** (potentially combined with jumps up to $0.5\text{ m}$).
+
+Comparing the two, **pushing objects to climb** offers full autonomy without waiting on external support, which is advantageous in communications-denied or time-critical environments. However, it suffers from severe environmental and mechanical preconditions. Because the robot cannot stack objects vertically by pushing alone, the room must happen to contain rigid, flat-topped, non-rolling objects of graduated heights up to at least $1.5\text{ m}$. Furthermore, tall movable objects (such as a $1.5\text{ m}$ crate) tend to have high aspect ratios that tip easily when pushed or jumped onto, and dynamic takeoff shear forces on unanchored boxes can cause intermediate steps to kick out from under the robot, creating a catastrophic fall hazard from up to $2.0\text{ m}$.
+
+By contrast, **requesting a ramp** converts a hazardous, discontinuous 3D climbing and jumping problem into continuous, quasi-static sloped walking. A properly anchored ramp allows the robot to keep three or more feet in contact with the walking surface (or use a conservative, low-impact trot), readily accommodates shifts in mass and CoM once the object is picked up, and makes the $2.0\text{ m}$ descent just as controlled as the ascent. Its drawbacks are external dependency, deployment latency, and spatial footprint. Between the two viable approaches, requesting a ramp dominates on safety, repeatability, and payload preservation, while pushing objects to form steps is best retained as a structured fallback if a ramp cannot be supplied in time.
+
+---
+
+### Calculations and Preconditions to Verify the Plan
+
+Before executing either the primary ramp strategy or the stepped-object contingency, the robotics team must verify specific geometric and mechanical inequalities using onboard perception and robot specifications.
+
+#### 1. Ramp Preconditions (Primary Plan)
+
+Let the robot have unloaded mass $m_r$ and let the rescued object have estimated mass $m_p$. For a straight ramp reaching height $H = 2.0\text{ m}$ at incline angle $\theta$ above the horizontal, the required unobstructed horizontal floor run $L_x$ and total ramp surface length $L_s$ are:
+
+$$L_x = \frac{H}{\tan\theta}, \qquad L_s = \frac{H}{\sin\theta}$$
+
+Most legged robots safely traverse continuous slopes with a loaded payload at angles around $\theta \in [15^\circ, 20^\circ]$. Substituting $H = 2.0\text{ m}$ gives concrete spatial preconditions: at $\theta = 15^\circ$, the workspace must provide $L_x = 2.0 / \tan(15^\circ) \approx 7.46\text{ m}$ of clear horizontal run and a ramp length of $L_s = 2.0 / \sin(15^\circ) \approx 7.73\text{ m}$. At $\theta = 20^\circ$, the required horizontal clearance shrinks to $L_x = 2.0 / \tan(20^\circ) \approx 5.49\text{ m}$ with $L_s \approx 5.85\text{ m}$. If the room offers less than $5.5\text{ m}$ of straight run, a two-segment switchback ramp with a flat mid-height turning landing at $z = 1.0\text{ m}$ must be requested instead, cutting the horizontal footprint roughly in half (to $\sim 2.75\text{ m}$–$3.75\text{ m}$ plus landing depth).
+
+Mechanically, three conditions must hold on the ramp:
+
+1. **Foot traction (no-slip condition):** With static friction coefficient $\mu_s$ between the robot’s feet and the ramp tread, and a dynamic gait safety factor $\eta > 1$ (typically $\eta \approx 1.3$ to account for tangential ground reaction spikes during stepping), the slope must satisfy:
+   $$\tan\theta \le \frac{\mu_s}{\eta}$$
+   For example, at $\theta = 20^\circ$ ($\tan 20^\circ \approx 0.364$) and $\eta = 1.3$, the ramp surface needs $\mu_s \ge 0.48$, which standard grit-coated aluminum or rubberized treads easily exceed.
+2. **Propulsive and braking capacity:** Total continuous propulsive force along the incline during loaded ascent (or regenerative braking during descent) must satisfy:
+   $$F_{\text{leg,max}} \ge (m_r + m_p) g \sin\theta$$
+3. **Static stability and ramp anchoring:** The projection of the combined robot-plus-payload CoM must stay inside the support polygon, requiring the distance from the CoM to the downhill stance feet along the slope to exceed $h_{\text{CoM}} \tan\theta$, where $h_{\text{CoM}}$ is CoM height normal to the ramp. Additionally, the ramp itself must be lip-hooked at $z = 2.0\text{ m}$ or chocked at $z = 0\text{ m}$ so horizontal foot push-off forces cannot slide the ramp backward.
+
+#### 2. Stepped-Object Preconditions (Contingency Plan)
+
+If no ramp is available and the robot must push objects to build a staircase, let the maximum safe loaded step/jump increment be $\Delta h_{\text{safe}} = \alpha \, h_{\text{jump,max}}$ with safety factor $\alpha = 0.8$, giving $\Delta h_{\text{safe}} = 0.40\text{ m}$ (or at absolute capability limit without margin, $0.50\text{ m}$). The minimum number of vertical transitions $N$ to reach $H = 2.0\text{ m}$ is:
+
+$$N = \left\lceil \frac{H}{\Delta h_{\text{safe}}} \right\rceil$$
+
+With $\Delta h_{\text{safe}} = 0.40\text{ m}$, $N = 5$ transitions are needed, requiring **four** distinct rigid, flat-topped objects of heights near $0.4\text{ m}, 0.8\text{ m}, 1.2\text{ m},$ and $1.6\text{ m}$ (or at the zero-margin $0.50\text{ m}$ limit, $N = 4$ transitions requiring **three** objects at $0.5\text{ m}, 1.0\text{ m},$ and $1.5\text{ m}$). Each object $i$ of mass $m_i$, base width $w_i$ along the push direction, height $h_i$, and floor kinetic/static friction $\mu_{\text{obj}}$ must satisfy three checks:
+
+1. **Pushability without robot foot slip:** If the robot pushes horizontally with normal weight $m_r g$ on floor friction $\mu_{\text{robot}}$, the robot can move object $i$ only if:
+   $$\mu_{\text{robot}} m_r g > \mu_{\text{obj,static}} m_i g \implies m_i < \frac{\mu_{\text{robot}}}{\mu_{\text{obj,static}}} m_r$$
+2. **No tipping during pushing:** Applying horizontal push force $F_{\text{push}} \approx \mu_{\text{obj,kinetic}} m_i g$ at contact height $z_p$ creates an overturning moment $F_{\text{push}} z_p$. To prevent a tall object (such as the $1.5\text{ m}$ tier) from toppling over its leading bottom edge before sliding, contact height must satisfy:
+   $$z_p < \frac{w_i}{2 \mu_{\text{obj,kinetic}}}$$
+   Pushing low near the base minimizes $z_p$ and protects against tipping.
+3. **Landing footprint and buttressing:** Every object's top surface must exceed the robot's stance length and width plus landing dispersion margin, and objects must be pushed flush in descending height order starting squarely against the vertical wall beneath the $2.0\text{ m}$ ledge so the wall and adjacent steps buttress against horizontal shear during jumping.
+
+---
+
+### Operational Plan and Failure Contingencies
+
+Upon arrival, the robot executes an immediate LiDAR and camera scan to measure exact ledge geometry, floor friction clues, available floor run $L_x$, and the target object's visual dimensions, while simultaneously cataloging surrounding movable objects. Immediately thereafter, the robot issues a structured ramp request specifying $H = 2.0\text{ m}$, $\theta \le 18^\circ$ (straight ramp if $L_x \ge 6.2\text{ m}$, or a mid-landing switchback ramp if $L_x < 6.2\text{ m}$), minimum width exceeding robot track width plus $0.3\text{ m}$, high-traction surfacing ($\mu_s \ge 0.5$), and positive mechanical anchoring at the base and lip. While waiting for ramp delivery, the robot uses idle time to perform gentle diagnostic test pushes on candidate room objects to measure whether a fallback staircase is physically viable.
+
+Once the ramp is delivered, the robot performs a low-elevation shear probe with its front legs at the base of the ramp to verify zero sliding, walks up the centerline using a conservative static or high-duty-factor gait, retrieves the object on the $2.0\text{ m}$ ledge, estimates $m_p$ and the new CoM offset from joint-torque changes, and descends slowly along the ramp centerline oriented to maximize braking joint authority.
+
+Four explicit failure contingencies govern off-nominal events:
+
+* **Space-constrained environment:** If initial mapping shows insufficient straight-line clearance ($L_x < 5.5\text{ m}$), the robot immediately requests a switchback ramp or modular stepped platform rather than a steeper ramp that would violate $\tan\theta \le \mu_s/\eta$.
+* **Ramp unavailable or delayed past mission deadline:** If communication fails or support is denied, the robot transitions to the pre-mapped stepped-object plan, pushing the tallest object flush against the ledge wall first, buttressing progressively shorter objects against it so every step height satisfies $\Delta h \le 0.40\text{ m}$ ($0.50\text{ m}$ absolute cap), load-testing each tier before committing body weight, and climbing only after verifying that the stepped geometry supports a controlled step-down descent.
+* **Ramp slip or flex mid-climb:** If proprioception or IMU slip detection senses ramp movement or foot sliding, the robot halts immediately, lowers its CoM into a crouch, backs slowly down to $z = 0\text{ m}$, and requests base chocks or top-lip fastening before retrying.
+* **Payload exceeds safe descent limits or fallback objects are missing:** If operating on the stepped-object contingency and joint torques upon lifting the object reveal that $m_p$ makes stepping down $0.4\text{ m}$–$0.5\text{ m}$ drops unsafe, the robot remains safely on the $2.0\text{ m}$ ledge and requests tether lowering or human extraction rather than risking a loaded fall. Similarly, if no ramp is available and suitable graduated objects up to $1.5\text{ m}$ do not exist in the workspace, the robot aborts physical climbing and reports exact coordinates and reach deficits for alternative tooling (such as a scissor lift or drone).
+
+---
+
+### Final Recommendation and Main Limitation
+
+**Recommendation:** Adopt a **ramp-first strategy backed by parallel reconnaissance for a buttressed stepped-object fallback**. Requesting an anchored, high-traction ramp ($\theta \approx 15^\circ\text{–}20^\circ$) is the only option that turns both the $2.0\text{ m}$ ascent and—crucially—the loaded, shifted-CoM descent into routine, low-risk sloped walking without gambling on fragile environment geometry.
+
+**Main Limitation:** The primary limitation of this recommendation is its **dependence on external logistics and workspace geometry**: requesting a ramp surrenders pure autonomy by introducing waiting time for human or support-agent intervention and requires substantial unobstructed floor area ($5.5\text{ m}$ to $7.5\text{ m}$ of straight horizontal run, or floor width for a switchback landing), meaning that in a tightly cluttered, fully isolated, or communications-blackout rescue scenario without pre-existing graduated crates up to $1.5\text{ m}$ tall, the robot cannot complete the retrieval on its own.

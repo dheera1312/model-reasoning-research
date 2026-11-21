@@ -1,0 +1,10 @@
+{
+  "charged_usd": {
+    "router-exclude": "0.061158",
+    "router-include": "0.074178",
+    "router-responses": "0.018672"
+  },
+  "total_usd": "0.154008",
+  "ledger_before": "69.6868",
+  "ledger_after": "69.8408"
+}

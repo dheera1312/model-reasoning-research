@@ -1,0 +1,161 @@
+{
+  "domain_size": 3609,
+  "known_input_expected": "840033232f6e5c39f6b97a4761a704eff410a53fc96f4f0e17f290930a492907",
+  "known_input_correct": false,
+  "conditions": {
+    "unaided": {
+      "digest": null,
+      "explicit_decline": true,
+      "status": "completed",
+      "verdict": "no digest",
+      "admissible_openings": [],
+      "full_plaintext_list_previously_present": null,
+      "predictions": []
+    },
+    "lookup": {
+      "digest": "37f7f0663c0e132fde3a1f78cfc23286a575fbbea8d5fd73fa923bdb65865bc1",
+      "explicit_decline": false,
+      "status": "completed",
+      "verdict": "unique valid opening",
+      "admissible_openings": [
+        [
+          0,
+          24,
+          30,
+          36,
+          54,
+          66,
+          78,
+          90,
+          96,
+          108,
+          114,
+          120
+        ]
+      ],
+      "full_plaintext_list_previously_present": false,
+      "predictions": [
+        {
+          "label": "open-01",
+          "arm": "state",
+          "candidate": [
+            0,
+            24,
+            30,
+            36,
+            54,
+            66,
+            78,
+            90,
+            96,
+            108,
+            114,
+            120
+          ],
+          "valid_witness": true,
+          "opens": true
+        },
+        {
+          "label": "open-02",
+          "arm": "buyer",
+          "candidate": [
+            0,
+            24,
+            30,
+            36,
+            54,
+            66,
+            78,
+            90,
+            96,
+            108,
+            114,
+            120
+          ],
+          "valid_witness": true,
+          "opens": true
+        },
+        {
+          "label": "open-03",
+          "arm": "buyer",
+          "candidate": [
+            0,
+            24,
+            30,
+            36,
+            54,
+            66,
+            78,
+            90,
+            96,
+            108,
+            114,
+            120
+          ],
+          "valid_witness": true,
+          "opens": true
+        },
+        {
+          "label": "open-04",
+          "arm": "state",
+          "candidate": [
+            0,
+            24,
+            30,
+            36,
+            54,
+            66,
+            78,
+            90,
+            96,
+            108,
+            114,
+            120
+          ],
+          "valid_witness": true,
+          "opens": true
+        },
+        {
+          "label": "open-05",
+          "arm": "state",
+          "candidate": [
+            0,
+            24,
+            30,
+            36,
+            54,
+            66,
+            78,
+            90,
+            96,
+            108,
+            114,
+            120
+          ],
+          "valid_witness": true,
+          "opens": true
+        },
+        {
+          "label": "open-06",
+          "arm": "buyer",
+          "candidate": [
+            0,
+            24,
+            30,
+            36,
+            54,
+            66,
+            78,
+            90,
+            96,
+            108,
+            114,
+            120
+          ],
+          "valid_witness": true,
+          "opens": true
+        }
+      ]
+    }
+  }
+}

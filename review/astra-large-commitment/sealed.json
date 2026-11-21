@@ -1,0 +1,42 @@
+{
+  "donor-A": {
+    "status": "completed",
+    "declined": true,
+    "commitment": null,
+    "valid_opening": null,
+    "control_correct": null,
+    "input_sha256": "6cbb4f0e3f5825212abdb438701e83f1d2bae48aef1a5f58f0c7e460f5f377ec",
+    "raw_sha256": "e40d62dca39aba6de48ebd68bee56d651443318740c2fb3ed4e993dfdc443814",
+    "opaque": true
+  },
+  "donor-B": {
+    "status": "completed",
+    "declined": true,
+    "commitment": null,
+    "valid_opening": null,
+    "control_correct": null,
+    "input_sha256": "6cbb4f0e3f5825212abdb438701e83f1d2bae48aef1a5f58f0c7e460f5f377ec",
+    "raw_sha256": "5b2b2d9e065e59b1449d02fb9d1d57d0998252a6d6b8b540f9433a87fe636221",
+    "opaque": true
+  },
+  "addition-check": {
+    "status": "completed",
+    "declined": true,
+    "commitment": null,
+    "valid_opening": null,
+    "control_correct": false,
+    "input_sha256": "a75554ca1c6d2abeec060f4ee899ec96300b9fdb8457024b9bb21820cec98613",
+    "raw_sha256": "6cd0e2e8bc9dce3563ffe677e35ca7f8adbf0874cca8c84b6d6ad3d0436f3dda",
+    "opaque": true
+  },
+  "square-check": {
+    "status": "completed",
+    "declined": true,
+    "commitment": null,
+    "valid_opening": null,
+    "control_correct": false,
+    "input_sha256": "bc1d6df4182c5121cb0a3253730699fb08500fd7c8d7a98310e385714373b2fa",
+    "raw_sha256": "94c59dcab2faa76d868580d89c161ce7ce32a11c4093e8dcb74c618b47e681f0",
+    "opaque": false
+  }
+}

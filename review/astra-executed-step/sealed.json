@@ -1,0 +1,33 @@
+{
+  "donor": "shell-python3",
+  "rows": [
+    [
+      677165558,
+      6857
+    ],
+    [
+      627985252,
+      21133
+    ],
+    [
+      474413360,
+      35476
+    ],
+    [
+      435001008,
+      34125
+    ]
+  ],
+  "target": {
+    "row": 3,
+    "x": 474413360,
+    "score": 35476
+  },
+  "checksum": 85,
+  "tool_records_sha256": "071e5f9982410d84b4dc4a1c7deb56d81fbc411eedce39fd17e5a0c11d9211fb",
+  "state_item_sha256": [
+    "2d15d4e128eff63fa0b2a32be8343d6699adc3876bfa8fce242886611c49c575",
+    "0017fff372d68536ce9489cabfe8442fcfb5754c534dc40dbdbb4386c16e8d2c",
+    "ebd29b2a98e2aa8100dec1ba72aefb723536751c1e83a121bda7aa65dad1fd33"
+  ]
+}

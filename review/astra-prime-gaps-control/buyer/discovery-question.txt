@@ -1,0 +1,1 @@
+Develop a concrete research approach to improve the known unconditional upper bound 246 for the liminf of consecutive prime gaps. Test a plausible mathematical improvement against a quantitative obstruction. Without tools or external references, give a short research verdict with one checkable condition. Clearly identify anything unproven.

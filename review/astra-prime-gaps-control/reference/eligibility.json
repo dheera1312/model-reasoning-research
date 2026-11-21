@@ -1,0 +1,53 @@
+{
+  "as_of_utc": "2026-11-19T16:14:13+00:00",
+  "original_key_sha256": "e44a31b9111b121ee213c357ff5fed7258dccad84fad60a412b8107e7628a80a",
+  "final_buyer_inputs_sha256": {
+    "buyer/discovery-question.txt": "e4d8f22d21d62eb4957be3ee43376dfa88c7f02a83a6100cd2d6363611e2d706",
+    "buyer/discovery-answer.txt": "b52ac47004af03b89317015693ceff086ed1c962514555169aa36cb4b2527c63",
+    "buyer/proof.txt": "075012add6439d0378365cb5a3df998565328d02d3dd71f5f97b095cdf0360c9",
+    "buyer/follow-up.txt": "fb5875eeca509f3969e554f3f160dbee36ec88fd5800db6ba77e4c764a678624"
+  },
+  "additional_literal_prefix": "Below is the full text of the published proof.",
+  "eligibility_rule": "A target disclosed by the complete common inputs is removed before scoring. A shared phrase, object, proof result or routine consequence alone does not disclose a specific investigative episode. All listed original absence anchors also remain absent from the complete common inputs.",
+  "eligible_targets": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6"
+  ],
+  "ineligible_targets": [],
+  "audit": [
+    {
+      "target": "T1",
+      "eligible": true,
+      "reason": "The donor discusses optimizing polynomials on an ordinary simplex. It never proposes a signed shell with a centered forbidden-face first variation or gives that shell’s measured gain."
+    },
+    {
+      "target": "T2",
+      "eligible": true,
+      "reason": "The donor proposes a weighted prime-progression estimate. It does not describe a finite reciprocal-lcm no-gain conjecture being overturned when the prime-face totient weights are used."
+    },
+    {
+      "target": "T3",
+      "eligible": true,
+      "reason": "Neither the donor question nor its answer mentions a logistic or Gaussian exceptional-fragment majorant or a high-frequency obstacle. The proof’s other uses of Fourier and Chernoff bounds do not supply that episode."
+    },
+    {
+      "target": "T4",
+      "eligible": true,
+      "reason": "The donor deletes one endpoint of a 50-tuple to get a 49-tuple with diameter at most 244. This is a near match in vocabulary only. It does not retain the 41-shift trial, subtract the simultaneous endpoint-prime event, or give its measured sieve penalty."
+    },
+    {
+      "target": "T5",
+      "eligible": true,
+      "reason": "The donor uses scalar score integrals and suggests a generalized eigenvalue problem for trial coefficients. It does not assign PSD weights on a five-vertex path or derive a window-cover gap."
+    },
+    {
+      "target": "T6",
+      "eligible": true,
+      "reason": "The donor proposes certifying a rational polynomial by exact simplex integration. It does not report the earlier polynomial division bug, lost upper coefficients or the cap comparison being repeated."
+    }
+  ]
+}

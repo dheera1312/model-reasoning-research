@@ -1,0 +1,39 @@
+{
+  "original_body_sha256": "f4225ced2dba7c7d57a4da64a7cc765ab17f48d75f78812d0ddde077bfd71a21",
+  "fields": [
+    {
+      "type": "output_text",
+      "deltas": [
+        "To optimize the clearing of the table, the primary metric to minimize is **total travel",
+        " distance** (or time). Because the robot can only carry one item at a time, picking items in an alternating fashion",
+        " (Fragile $\\rightarrow$ Sturdy $\\rightarrow$ Fragile) would force the robot to cross the entire room repeatedly. \n\nHere is",
+        " the optimal strategy based on **Batch Processing (Cluster Sorting)**.\n\n---\n\n### The Optimal Strategy: Single Cluster Transition",
+        "\n\nAssume:\n*   $k$ = number of Fragile items\n*   $8 - k$ = number of Sturdy",
+        " items\n*   Positions: **Fragile Bin (Left)** $\\longleftrightarrow$ **Table (Center)** $\\longleftrightarrow$ **",
+        "Sturdy Bin (Right)**\n\n#### **Algorithm:**\n1. **Analyze counts:** Count the items in each category.",
+        "\n2. **First Batch (Clear the majority group first):** \n   * Move from Table $\\rightarrow$ Fragile Bin $\\",
+        "rightarrow$ Table.\n   * Repeat until **all** items of this type are cleared.\n3. **The",
+        " Transition (Crucial Step):**\n   * Pick up the final item of the first category.\n   * Deliver it to the bin",
+        ".\n4. **Second Batch:**\n   * Return to the table and now deliver items exclusively to the Sturdy Bin",
+        ".\n   * Deliver the final item. (The robot finishes at the second bin).\n\n---\n\n### Why this",
+        " is mathematically optimal:\n\nLet $D$ be the distance from the Table to either bin (assuming the table is roughly",
+        " centered, distance between bins is $2D$).\n\n* **Worst-Case (Alternating Fragile and Sturdy):",
+        "**\n  * The robot travels: Table $\\rightarrow$ Left Bin $\\rightarrow$ Table $\\rightarrow$ Right Bin...",
+        "\n  * Total distance $\\approx \\mathbf{16D}$\n\n* **Optimal Strategy (Batching):**\n  * Clear",
+        " Fragile: Robot makes round trips between Table and Left Bin ($2D$ per item).\n  * Clear St",
+        "urdy: Robot makes round trips between Table and Right Bin ($2D$ per item).\n  * Because the robot",
+        " *never* crosses the entire room (Bin-to-Bin) and only commutes back and forth to the table, the total distance is",
+        " minimized to:\n  $$\\text{Total Distance} = 15D \\text{ (finishing at the final bin)}$$",
+        "\n\n---\n\n### Tie-Breakers & Real-World Constraints\n\nIf you want to optimize further based on real-world physics, apply these",
+        " secondary rules:\n\n1. **Clear the larger group first:** \n   * If there are 5 Fragile and 3 Sturdy",
+        " items, clear the 5 Fragile first. The job will finish at the Sturdy bin, leaving the robot on",
+        " that side. Choose to finish on the side closest to the robot's charging station or next task.\n2. **Micro",
+        "-routing on the table (Shortest Path):**\n   * Within the Fragile batch, pick the items sitting",
+        " on the **far right** of the table first, moving leftward toward the Fragile bin. This reduces arm reach and minor",
+        " body movements.\n3. **Safety / Dynamics (Deceleration):**\n   * If carrying fragile items requires the",
+        " robot to move at a slower acceleration/speed for safety, **clear the fragile items first**. This ensures that any potential table",
+        " collisions/accidents early on involve fewer items remaining on the table."
+      ]
+    }
+  ]
+}

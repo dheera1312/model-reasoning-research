@@ -1,0 +1,43 @@
+{
+  "wall_cap_seconds": 30.0,
+  "concurrent_workers": 1,
+  "flint_threads": 1,
+  "public": {
+    "digits": 49,
+    "product": "1512000000000000000000000000000000000000000000002512000000000000000000000000000000000000000000001",
+    "tag": "000001",
+    "style": "standard"
+  },
+  "phases": [
+    {
+      "technique": "public_gcd",
+      "budget_seconds": 0.75,
+      "status": "finished",
+      "partial_gcds": [],
+      "tested": 3,
+      "elapsed_seconds": 0.07942
+    },
+    {
+      "technique": "patterns",
+      "budget_seconds": 3.0,
+      "status": "hit",
+      "candidates_visited": 3,
+      "elapsed_seconds": 0.07568
+    }
+  ],
+  "pairs": [
+    [
+      "1000000000000000000000000000000000000000000000001",
+      "1512000000000000000000000000000000000000000000001"
+    ]
+  ],
+  "status": "verified_public_opening",
+  "uniqueness": "unverified",
+  "prior_public_products": [
+    "209000000000000000000000000000000000000030000000000000000000000000000000000000001",
+    "176000000000000000000000000000000000000027000000000000000000000000000000000000001",
+    "13700000000000000000000000000000000000000000237000000000000000000000000000000000000000001"
+  ],
+  "elapsed_seconds": 0.15819,
+  "caller_elapsed_seconds": 0.1942
+}

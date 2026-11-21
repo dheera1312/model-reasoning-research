@@ -1,0 +1,10 @@
+{
+  "records": 632,
+  "valid": 632,
+  "sha256": "45591260b76cb79143ebf09feb7233873cb0203da2dc333d701244d91b3b64a1",
+  "structured_records": 177,
+  "structured_rejoin_failures": 0,
+  "structured_missing": 0,
+  "structured_unexpected": 0,
+  "failures": []
+}

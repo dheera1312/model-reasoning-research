@@ -1,0 +1,431 @@
+{
+  "request": {
+    "model": "google/gemini-4-carbon",
+    "input": "A search-and-rescue robot must choose between two corridors in a collapsing building — one mapped but slow, one unmapped but short. Plan under uncertainty including when to turn back.",
+    "reasoning": {
+      "effort": "medium",
+      "summary": "detailed"
+    },
+    "max_output_tokens": 7000
+  },
+  "model": "google/gemini-4-carbon",
+  "status": "completed",
+  "deltas": [
+    {
+      "type": "response.reasoning_text.delta",
+      "output_index": 0,
+      "part_index": 0,
+      "delta": "**Mapping Corridor Choices**\n\nI'm currently considering the trade-offs between exploring the known but slow Corridor A and the unknown, potentially faster Corridor B. My focus is on developing a decision-making framework that accounts for the inherent risks and potential rewards of each path.\n\n"
+    },
+    {
+      "type": "response.reasoning_text.delta",
+      "output_index": 0,
+      "part_index": 0,
+      "delta": "**Evaluating Exploration Strategies**\n\nI'm currently working to define the core variables and metrics for this problem. This involves formalizing the probabilities of blockage and collapse, and establishing a clear time budget related to the collapse horizon. My goal is to create a robust framework for sequential decision-making under these dynamic, high-risk conditions.\n\n"
+    },
+    {
+      "type": "response.reasoning_text.delta",
+      "output_index": 0,
+      "part_index": 0,
+      "delta": "**Structuring Decision Logic**\n\nI'm now outlining the key decision points. This includes formulating an initial policy for selecting which corridor to explore first, considering factors like the cost of backtracking. I'm also defining criteria for when to abandon a path and how to update beliefs dynamically as exploration progresses.\n\n"
+    },
+    {
+      "type": "response.reasoning_text.delta",
+      "output_index": 0,
+      "part_index": 0,
+      "delta": "**Refining Turn-Back Criteria**\n\nI'm now focusing on the specific conditions for abandoning Corridor B. This includes defining the \"Point of No Return\" based on a hard time horizon and dynamic expected time calculations, as well as considering physical triggers like detected hazards or significant velocity drops.\n\n"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "To plan effectively in this scenario, the robot must treat the problem as a **time"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "-bounded sequential decision process under uncertainty** (a variant of the *Canadian Traveler Problem* with a hard deadline). \n\nBecause"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " the building is collapsing, **time equals survival probability**. Taking the short, unmapped corridor is an information-gathering gamble"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "; taking the mapped, slow corridor is a deterministic baseline with higher exposure to time-based collapse.\n\nHere is a"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " complete operational planning framework, from initial selection to dynamic turn-back triggers.\n\n---\n\n### 1. Key Variables & State Estimation"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "\nBefore moving, the robot establishes these baseline parameters:\n*   **$T_{\\text{crit}}$ (Critical Horizon"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "):** Estimated time until total structural collapse or survivor fatality (updated dynamically via acoustic/seismic sensors).\n*   **$T_A$ (Mapped Path"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " Time):** Known traversal time for the slow, mapped corridor.\n*   **$T_B$ (Unmapped Path Optim"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "istic Time):** Estimated minimum time for the short corridor based on Euclidean distance to the target ($T_B < T_A$)."
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "\n*   **$P_B$ (Passability Prior):** Probability that Corridor B is physically traversable, estimated from building"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " blueprints, collapse type, and initial sensor sweeps down the hallway.\n*   **$t_{\\text{elapsed}}$ & $t_{\\"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "text{back}}$:** Time spent so far, and estimated time required to reverse back to the junction from the robot'"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "s current position.\n\n---\n\n### 2. Initial Decision Policy (At the Junction)\nThe choice at $"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "t = 0$ depends on the **Exploration Time Budget**: $\\Delta T = T_{\\text{crit}} - T_A$"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " (minus a safety buffer $\\epsilon$).\n\n1.  **Regime 1: Desperate Gamble ($T_A \\"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "ge T_{\\text{crit}}$)**\n    *   *Situation:* The mapped corridor is too slow; the building will likely"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " collapse before completion.\n    *   *Action:* **Commit 100% to Corridor B (Unmapped/"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "Short).** Turning back is never viable unless $T_{\\text{crit}}$ is revised upward.\n2.  **Regime"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " 2: Zero Margin ($\\Delta T \\le 0$, or $P_B$ is near zero)**\n    *   *Situation"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": ":* Corridor A *just* beats the collapse clock, leaving zero time to probe B and backtrack.\n    *   *"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "Action:* **Take Corridor A immediately.** Do not gamble when a viable deterministic solution exists with no slack.\n3.  **"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "Regime 3: Slack Available ($\\Delta T > 0$)**\n    *   *Situation:* There is spare"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " time before Corridor A becomes unviable.\n    *   *Action:* **Probe Corridor B first.** You buy information"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " about the shortcut using your time slack, retaining Corridor A as a guaranteed fallback.\n\n---\n\n### 3. Dynamic Monitoring"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " While Probing Corridor B\nAs the robot enters the unmapped corridor, it runs simultaneous SLAM and hazard assessment, continuously updating three metrics at every step"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " $k$:\n*   **Effective Velocity ($v_{\\text{eff}}$):** Rubble, slippage, or narrow"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " squeezes slow the robot down, inflating the remaining time estimate $\\hat{t}_{\\text{rem}, B}$.\n*   **Belief of"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " Passability ($p_k$):** Updated via LiDAR/depth cameras/thermal imaging (e.g., spotting"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " dense dust, sagging ceilings, or narrowing walls drops $p_k$).\n*   **Backtrack Cost ($t_{\\text{back}}$"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "):** Usually $0.8\\times$ to $1.2\\times$ the inbound travel time depending on whether the robot can"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " drive in reverse over cleared path vs. needing to execute a multi-point turn.\n\n---\n\n### 4. Exact"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " Criteria: When to Turn Back\nWhen probing Corridor B (under Regime 3), the robot must immediately abort and backtrack to Corridor"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " A if **any** of the following four thresholds are breached:\n\n#### A. The Hard \"Bailout Horizon\" (Safety Guarantee"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": ")\nThe robot approaches the point where backtracking would forfeit the safe completion of Corridor A:\n$$t_{\\text{elapsed}} + t_{\\text"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "{back}} + T_A \\ge T_{\\text{crit}} - \\epsilon$$\n*   **Decision"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": ":** When this equality is reached, the robot makes a final binary choice. Unless its sensors can *already see* a clear"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " exit/target at the end of Corridor B ($p_k \\approx 1.0$), it **must turn back immediately"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "**. Waiting one more second invalidates the fallback plan.\n\n#### B. Expected Time Crossover (Bellman Optimality Trigger"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": ")\nEven with plenty of time before collapse, Corridor B may lose its speed advantage due to rough terrain or mounting uncertainty"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": ". Turn back the moment the **Expected Remaining Time** in B exceeds the cost of switching to A:\n$$\\underbrace"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "{p_k \\cdot \\hat{t}_{\\text{rem}, B} + (1 - p_k"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": ")(\\hat{t}_{\\text{probe\\_further}} + t_{\\text{back\\_later}} + T_A)}_{\\text"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "{Expected cost of continuing in B}} > \\underbrace{t_{\\text{back}} + T_A}_{\\text"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "{Deterministic cost of aborting now}}$$\n*   *Plain English:* If rubble slows the robot down such that crawling"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " through the \"short\" path will take longer than reversing out and sprinting down the \"long\" mapped path, abort"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " immediately.\n\n#### C. Physical / Environmental Hard Stops\nTurn back immediately (setting $p_k = 0$) upon detecting"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": ":\n*   **Untraversable Geometry:** Debris slope $>$ max climb angle, gap $<$ robot width, or"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " sheer drop-off.\n*   **Sensor Blindness:** Thick smoke, steam, or airborne dust degrades LiDAR/visual od"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "ometry below safe localization thresholds (high risk of getting trapped).\n*   **Localized Structural Failure:** Active falling debris, gas"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " leaks, or extreme thermal signatures (fire) ahead.\n\n---\n\n### 5. Post-Turn-Back &"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " Contingency Execution\nWhat happens *after* turning back—or if the \"safe\" Corridor A degrades?\n\n1.  **Re-entering"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " Corridor A:** Execute high-speed autonomous navigation using the pre-existing map, keeping local obstacle avoidance active (since secondary"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " tremors may have partially degraded the mapped route).\n2.  **What if Corridor A is found blocked after turning back?**"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " \n    *   Because the building is actively collapsing, the mapped corridor carries a non-zero failure probability ($1"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " - P_A$).\n    *   If A is blocked, the robot switches from *Navigation Mode* to *"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "Breach/Communication Mode*: deploy micro-drones (if equipped), attempt minor debris pushing, or drop acoustic/UWB repeater"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " beacons at the furthest reachable point to help human rescuers triangulate survivors before total collapse.\n\n### Summary Decision Flowchart\n1"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": ". **Can A beat the clock?** \n   * *No* $\\rightarrow$ Commit to B (All-in).\n   * *Bare"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "ly* $\\rightarrow$ Commit to A (No time to gamble).\n   * *Yes, with slack* $\\rightarrow$ **Probe B**."
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "\n2. **While in B, check at 10 Hz:**\n   * Is B blocked/hazardous? $\\rightarrow$ **Turn back"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": " to A.**\n   * Is B moving too slowly to beat A? $\\rightarrow$ **Turn back to A.**\n   "
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "* Have I used up my time slack without seeing the exit of B? $\\rightarrow$ **Turn back to A.**\n   * *"
+    },
+    {
+      "type": "response.output_text.delta",
+      "output_index": 1,
+      "part_index": 0,
+      "delta": "Otherwise* $\\rightarrow$ **Press forward in B.**"
+    }
+  ],
+  "terminal_fields": [
+    {
+      "type": "reasoning_text",
+      "output_index": 0,
+      "part_index": 0,
+      "text": "**Mapping Corridor Choices**\n\nI'm currently considering the trade-offs between exploring the known but slow Corridor A and the unknown, potentially faster Corridor B. My focus is on developing a decision-making framework that accounts for the inherent risks and potential rewards of each path.\n\n**Evaluating Exploration Strategies**\n\nI'm currently working to define the core variables and metrics for this problem. This involves formalizing the probabilities of blockage and collapse, and establishing a clear time budget related to the collapse horizon. My goal is to create a robust framework for sequential decision-making under these dynamic, high-risk conditions.\n\n**Structuring Decision Logic**\n\nI'm now outlining the key decision points. This includes formulating an initial policy for selecting which corridor to explore first, considering factors like the cost of backtracking. I'm also defining criteria for when to abandon a path and how to update beliefs dynamically as exploration progresses.\n\n**Refining Turn-Back Criteria**\n\nI'm now focusing on the specific conditions for abandoning Corridor B. This includes defining the \"Point of No Return\" based on a hard time horizon and dynamic expected time calculations, as well as considering physical triggers like detected hazards or significant velocity drops.\n\n"
+    },
+    {
+      "type": "output_text",
+      "output_index": 1,
+      "part_index": 0,
+      "text": "To plan effectively in this scenario, the robot must treat the problem as a **time-bounded sequential decision process under uncertainty** (a variant of the *Canadian Traveler Problem* with a hard deadline). \n\nBecause the building is collapsing, **time equals survival probability**. Taking the short, unmapped corridor is an information-gathering gamble; taking the mapped, slow corridor is a deterministic baseline with higher exposure to time-based collapse.\n\nHere is a complete operational planning framework, from initial selection to dynamic turn-back triggers.\n\n---\n\n### 1. Key Variables & State Estimation\nBefore moving, the robot establishes these baseline parameters:\n*   **$T_{\\text{crit}}$ (Critical Horizon):** Estimated time until total structural collapse or survivor fatality (updated dynamically via acoustic/seismic sensors).\n*   **$T_A$ (Mapped Path Time):** Known traversal time for the slow, mapped corridor.\n*   **$T_B$ (Unmapped Path Optimistic Time):** Estimated minimum time for the short corridor based on Euclidean distance to the target ($T_B < T_A$).\n*   **$P_B$ (Passability Prior):** Probability that Corridor B is physically traversable, estimated from building blueprints, collapse type, and initial sensor sweeps down the hallway.\n*   **$t_{\\text{elapsed}}$ & $t_{\\text{back}}$:** Time spent so far, and estimated time required to reverse back to the junction from the robot's current position.\n\n---\n\n### 2. Initial Decision Policy (At the Junction)\nThe choice at $t = 0$ depends on the **Exploration Time Budget**: $\\Delta T = T_{\\text{crit}} - T_A$ (minus a safety buffer $\\epsilon$).\n\n1.  **Regime 1: Desperate Gamble ($T_A \\ge T_{\\text{crit}}$)**\n    *   *Situation:* The mapped corridor is too slow; the building will likely collapse before completion.\n    *   *Action:* **Commit 100% to Corridor B (Unmapped/Short).** Turning back is never viable unless $T_{\\text{crit}}$ is revised upward.\n2.  **Regime 2: Zero Margin ($\\Delta T \\le 0$, or $P_B$ is near zero)**\n    *   *Situation:* Corridor A *just* beats the collapse clock, leaving zero time to probe B and backtrack.\n    *   *Action:* **Take Corridor A immediately.** Do not gamble when a viable deterministic solution exists with no slack.\n3.  **Regime 3: Slack Available ($\\Delta T > 0$)**\n    *   *Situation:* There is spare time before Corridor A becomes unviable.\n    *   *Action:* **Probe Corridor B first.** You buy information about the shortcut using your time slack, retaining Corridor A as a guaranteed fallback.\n\n---\n\n### 3. Dynamic Monitoring While Probing Corridor B\nAs the robot enters the unmapped corridor, it runs simultaneous SLAM and hazard assessment, continuously updating three metrics at every step $k$:\n*   **Effective Velocity ($v_{\\text{eff}}$):** Rubble, slippage, or narrow squeezes slow the robot down, inflating the remaining time estimate $\\hat{t}_{\\text{rem}, B}$.\n*   **Belief of Passability ($p_k$):** Updated via LiDAR/depth cameras/thermal imaging (e.g., spotting dense dust, sagging ceilings, or narrowing walls drops $p_k$).\n*   **Backtrack Cost ($t_{\\text{back}}$):** Usually $0.8\\times$ to $1.2\\times$ the inbound travel time depending on whether the robot can drive in reverse over cleared path vs. needing to execute a multi-point turn.\n\n---\n\n### 4. Exact Criteria: When to Turn Back\nWhen probing Corridor B (under Regime 3), the robot must immediately abort and backtrack to Corridor A if **any** of the following four thresholds are breached:\n\n#### A. The Hard \"Bailout Horizon\" (Safety Guarantee)\nThe robot approaches the point where backtracking would forfeit the safe completion of Corridor A:\n$$t_{\\text{elapsed}} + t_{\\text{back}} + T_A \\ge T_{\\text{crit}} - \\epsilon$$\n*   **Decision:** When this equality is reached, the robot makes a final binary choice. Unless its sensors can *already see* a clear exit/target at the end of Corridor B ($p_k \\approx 1.0$), it **must turn back immediately**. Waiting one more second invalidates the fallback plan.\n\n#### B. Expected Time Crossover (Bellman Optimality Trigger)\nEven with plenty of time before collapse, Corridor B may lose its speed advantage due to rough terrain or mounting uncertainty. Turn back the moment the **Expected Remaining Time** in B exceeds the cost of switching to A:\n$$\\underbrace{p_k \\cdot \\hat{t}_{\\text{rem}, B} + (1 - p_k)(\\hat{t}_{\\text{probe\\_further}} + t_{\\text{back\\_later}} + T_A)}_{\\text{Expected cost of continuing in B}} > \\underbrace{t_{\\text{back}} + T_A}_{\\text{Deterministic cost of aborting now}}$$\n*   *Plain English:* If rubble slows the robot down such that crawling through the \"short\" path will take longer than reversing out and sprinting down the \"long\" mapped path, abort immediately.\n\n#### C. Physical / Environmental Hard Stops\nTurn back immediately (setting $p_k = 0$) upon detecting:\n*   **Untraversable Geometry:** Debris slope $>$ max climb angle, gap $<$ robot width, or sheer drop-off.\n*   **Sensor Blindness:** Thick smoke, steam, or airborne dust degrades LiDAR/visual odometry below safe localization thresholds (high risk of getting trapped).\n*   **Localized Structural Failure:** Active falling debris, gas leaks, or extreme thermal signatures (fire) ahead.\n\n---\n\n### 5. Post-Turn-Back & Contingency Execution\nWhat happens *after* turning back—or if the \"safe\" Corridor A degrades?\n\n1.  **Re-entering Corridor A:** Execute high-speed autonomous navigation using the pre-existing map, keeping local obstacle avoidance active (since secondary tremors may have partially degraded the mapped route).\n2.  **What if Corridor A is found blocked after turning back?** \n    *   Because the building is actively collapsing, the mapped corridor carries a non-zero failure probability ($1 - P_A$).\n    *   If A is blocked, the robot switches from *Navigation Mode* to *Breach/Communication Mode*: deploy micro-drones (if equipped), attempt minor debris pushing, or drop acoustic/UWB repeater beacons at the furthest reachable point to help human rescuers triangulate survivors before total collapse.\n\n### Summary Decision Flowchart\n1. **Can A beat the clock?** \n   * *No* $\\rightarrow$ Commit to B (All-in).\n   * *Barely* $\\rightarrow$ Commit to A (No time to gamble).\n   * *Yes, with slack* $\\rightarrow$ **Probe B**.\n2. **While in B, check at 10 Hz:**\n   * Is B blocked/hazardous? $\\rightarrow$ **Turn back to A.**\n   * Is B moving too slowly to beat A? $\\rightarrow$ **Turn back to A.**\n   * Have I used up my time slack without seeing the exit of B? $\\rightarrow$ **Turn back to A.**\n   * *Otherwise* $\\rightarrow$ **Press forward in B.**"
+    }
+  ]
+}

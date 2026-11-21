@@ -1,0 +1,20 @@
+{
+  "original_stream_sha256": "175db02e7c620eda79b608b542d79382f8610e271509918bc66fdc3e6d4eb675",
+  "visible_stream_sha256": "7dd337aa842de9af119f62e86431e871ecd3be48dcec4aa6a654e1f9d81c67d8",
+  "model": "google/gemini-4-carbon",
+  "status": "completed",
+  "verified_text_fields": [
+    {
+      "type": "reasoning_text",
+      "deltas": 5,
+      "chars": 1512,
+      "sha256_utf8": "591ccfe9eec07b4192dd23b056984d991686b2a8c4730b8fea1146c9f63883c4"
+    },
+    {
+      "type": "output_text",
+      "deltas": 31,
+      "chars": 3150,
+      "sha256_utf8": "4c8eb08508b0f2182126d9a7ca6540505f37503cf30a2386e318af073c09a6d8"
+    }
+  ]
+}

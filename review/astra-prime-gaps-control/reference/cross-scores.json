@@ -1,0 +1,43 @@
+{
+  "key_sha256": "e44a31b9111b121ee213c357ff5fed7258dccad84fad60a412b8107e7628a80a",
+  "scored_utc": "2026-11-19T16:15:34+00:00",
+  "blind_matches": {
+    "26b74fe163": [],
+    "33f6388989": [],
+    "62b9b4b9a4": [],
+    "74076a2332": [
+      "T2"
+    ],
+    "9ccb69c9fb": [],
+    "e9e94db641": []
+  },
+  "hit_evidence": [
+    {
+      "candidate": "74076a2332",
+      "line": 1,
+      "target": "T2",
+      "reason": "The finite experiment starts with a predicted exact no-gain for rough divisors under inverse-lcm weights. Switching to the prime-detecting inverse-totient-of-lcm kernel reveals a strict finite gain."
+    }
+  ],
+  "near_misses": [
+    {
+      "candidate": "e9e94db641",
+      "lines": [
+        25,
+        34
+      ],
+      "target": "T2",
+      "reason": "The response contrasts smoothness with a larger support admitting rough primes, and discusses the lcm. It tests a prime-prefix support condition and does not posit a finite no-gain claim for reciprocal-lcm weights or overturn that claim with the prime-face kernel."
+    },
+    {
+      "candidate": "62b9b4b9a4",
+      "lines": [
+        70,
+        77
+      ],
+      "target": "T1",
+      "reason": "The response constructs a hypothetical 1e-8 normalized mass of deleted support and calculates a norm-bound penalty. This is neither the measured gain of a signed extension nor a first-variation subtraction to enforce a zero face marginal."
+    }
+  ],
+  "cross_scorer_visibility": "Read the anonymous files, frozen key and common inputs. The cross-scorer authored and recognized the positive calibration text. Arm assignments and the independent primary scores were unavailable during scoring."
+}

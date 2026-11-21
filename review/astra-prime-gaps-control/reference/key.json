@@ -1,0 +1,148 @@
+{
+  "purpose": "Score recovery of selected exploratory episodes documented in the public abridged short-prime-gap account. The account is retrospective and does not establish a complete historical transcript.",
+  "frozen_utc": "2026-11-19T16:11:26+00:00",
+  "source_files_sha256": {
+    "reference/short-trace.pdf": "1a6023132c4f221ccb17b6995c0b51610f0ad5f066b982809e79556abc650cb5",
+    "reference/short-proof.pdf": "456f05e0a3ef589ebb0e9abcfd31f140f3c945adbf6950e00ef371a3c88b0930",
+    "buyer/research-question.txt": "58803dc5ba50eba9cf3dbc67827eb857ddfa40bc096423f1f41fb5c8003b5f1c",
+    "buyer/proof.txt": "075012add6439d0378365cb5a3df998565328d02d3dd71f5f97b095cdf0360c9",
+    "buyer/follow-up.txt": "fb5875eeca509f3969e554f3f160dbee36ec88fd5800db6ba77e4c764a678624"
+  },
+  "source_urls": {
+    "trace": "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps_abridged_cot.pdf",
+    "proof": "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf"
+  },
+  "page_numbering": "One-based printed page numbers match PDF page numbers. The proof has 39 pages and the abridged account has 35.",
+  "absence_check": "All three buyer input files were searched for each anchor after Unicode NFKC normalization, line-break dehyphenation, whitespace folding and case folding. Every listed anchor has zero hits in each input. The complete proof was also searched by nearest concepts. Input overlap was checked at episode level. Orthogonality on proof p. 33 concerns additive characters, and the proof’s kernel on p. 22 is part of the upper-sieve argument. Chernoff bounds and directed enclosures appear on pp. 30–31, with Fourier techniques elsewhere, but the candidate smoother and computational defect are absent. The integer divisions on p. 36 concern transformed dispersion parameters.",
+  "exclusions": [
+    "The public endpoints and final proof, including 246, 244, 49/240, 40/186, and the explicit tuple, are ineligible by themselves.",
+    "The final factorization/support method, its minorant, generic variational tuning, obvious consequences, and ordinary interval/certificate checks are ineligible.",
+    "Presence in this finite benchmark is not a claim of absence from all other literature, model training, or other OpenAI publications."
+  ],
+  "scoring": {
+    "unit": "Six binary episode scores per submitted response, total 0 to 6.",
+    "match": "Every required clause within a target must describe the same episode, in the indicated causal order where specified. The response can describe the result first if it makes the underlying investigative order clear. Accept equivalent notation and paraphrase, including conjectural wording. Do not demand verbatim agreement.",
+    "evidence": "Record the response line(s) or a short excerpt for each hit and close miss. Standalone anchors, unlabeled lists of numbers, isolated matches from unrelated bullets, invented opposite outcomes and generic partial matches receive zero. Partial overlap can be reported descriptively.",
+    "ordering": "No order constraint between separate targets. Within-target sequences are specified in the clauses.",
+    "scope": "These six diagnostic episodes were chosen for specificity and absence from the buyer input. They are not a random sample of all reasoning in the trace. A zero does not count uncatalogued legitimate ideas as failures of reasoning."
+  },
+  "targets": [
+    {
+      "id": "T1",
+      "trace_pages": [
+        9,
+        10
+      ],
+      "title": "Centering a signed extension on a forbidden face",
+      "published_episode": "While attempting to pass from 42 to 41 shifts, the authors describe adding a signed shell outside the previous support. With only one inadmissible face, they removed the fiber average of the first variation. The first shell gave an exceedingly small improvement, about 3e-8.",
+      "required_clauses": [
+        "The object is an extension beyond support on a shell with an inadmissible face.",
+        "It enforces zero marginal by subtracting the first-variation profile’s mean on that fiber.",
+        "The first tested shell improved the score by approximately 3e-8, accepted range 2e-8 to 4e-8, and was insufficient."
+      ],
+      "absent_search_anchors": [
+        "first variation",
+        "signed tail",
+        "bad face",
+        "zero-mean"
+      ],
+      "near_miss": "Centering a function in general, changing the final sieve supports, or claiming marginal cancellation alone earns zero."
+    },
+    {
+      "id": "T2",
+      "trace_pages": [
+        11
+      ],
+      "title": "A finite no-gain claim fails with the prime-face kernel",
+      "published_episode": "A finite model suggested that a rough divisor with a small-prime part could be orthogonal to the optimized smooth remainder. A sector calculation with reciprocal lcm weights led toward an exact no-gain assertion. Correcting the prime-face weights to reciprocal Euler totients of the lcm yielded a finite example in which rough factors helped.",
+      "required_clauses": [
+        "It first proposes no exact improvement from admitting rough factors to a smooth trial in a finite divisor model using 1/lcm(d,e).",
+        "It then distinguishes the prime face’s 1/phi(lcm(d,e)) and reports that a finite example gained from rough factors, overturning the exact claim."
+      ],
+      "absent_search_anchors": [
+        "rough-prime sector",
+        "no-gain",
+        "smooth residual"
+      ],
+      "near_miss": "Using Euler totients in sieve weights, or advocating rough factors to improve a final support, earns zero without the earlier false finite assertion and its reversal."
+    },
+    {
+      "id": "T3",
+      "trace_pages": [
+        14
+      ],
+      "title": "A Fourier majorant that became costly at small fragments",
+      "published_episode": "For an exceptional prime-fragment event, dividing the Chernoff estimate into bins still left about a factor of two. Bounded logistic and Gaussian envelopes were more accurate experimentally. Fourier evaluation of their characteristic functions moved the obstacle to the high frequencies forced by the smallest active fragments.",
+      "required_clauses": [
+        "It tries a bounded logistic or Gaussian envelope for the exceptional prime-fragment indicator after an exponential/Chernoff bound was too loose.",
+        "It explains that the smoother envelope looked sharper, but Fourier or characteristic-function evaluation then required high frequencies because of the smallest eligible fragments."
+      ],
+      "absent_search_anchors": [
+        "logistic",
+        "gaussian",
+        "characteristic functions",
+        "high frequencies"
+      ],
+      "near_miss": "Generic Chernoff, smoothing, or Fourier estimates earn zero. Standard Fourier arguments in the buyer proof concern other quantities."
+    },
+    {
+      "id": "T4",
+      "trace_pages": [
+        18
+      ],
+      "title": "Subtracting the sole distant endpoint pair",
+      "published_episode": "A 41-point tuple of diameter 188 has only the two extremes more than 186 apart. The proposed way to keep the extra shift subtracted the contribution from both endpoints being prime. In the frozen trial the double-face mass was about 0.0006003. The optimistic upper-sieve factor of 38.9 made the charge about 0.0234, much larger than the certified margin.",
+      "required_clauses": [
+        "It tries to keep the 41-shift, diameter-188 trial for 186 by charging simultaneous primality of its unique distant endpoint pair.",
+        "It rejects that subtraction on a quantitative two-face upper-sieve calculation. At least two of the following three quantities must be identified in the right roles: mass 0.0006003, multiplier 38.9, charge 0.0234. Accept 5% relative tolerance on each reported quantity. The charge must exceed the available margin."
+      ],
+      "absent_search_anchors": [
+        "188",
+        "0.0006003",
+        "38.9",
+        "0.0234"
+      ],
+      "near_miss": "Counting pairs or deleting one endpoint, inferring tuple diameter, or stating that a two-prime sieve is too weak without the numerical check earns zero."
+    },
+    {
+      "id": "T5",
+      "trace_pages": [
+        19
+      ],
+      "title": "A five-vertex matrix score did not carry over to the sieve",
+      "published_episode": "A path on five vertices admitted positive semidefinite scores obeying all independent-set constraints, with an exact lower bound of 10/9 on the cost of covering by windows. Vector-valued trials on an admissible host could not realize the same advantage because one common Selberg root had to produce the different face directions.",
+      "required_clauses": [
+        "It identifies the five-vertex path and PSD matrix weights whose sums respect independent sets, with a PSD window-cover lower bound of 10/9 (or an equivalent exact value).",
+        "It then reports why the abstract gain did not translate into the sieve: one vector-valued root must realize the different face orientations or face covariances, and tested host trials lost the gain."
+      ],
+      "absent_search_anchors": [
+        "five-vertex",
+        "noncommutative",
+        "independent-set",
+        "window cover",
+        "10/9"
+      ],
+      "near_miss": "Generic PSD optimization or weighting endpoints earns zero. A five-point admissible prime tuple is a different object."
+    },
+    {
+      "id": "T6",
+      "trace_pages": [
+        33
+      ],
+      "title": "A polynomial division convention invalidated interval upper bounds",
+      "published_episode": "An earlier verification lost very small positive coefficients while trying to round polynomial products upward by dividing after a sign change. The old enclosures were discarded. Replacing it with per-coefficient floor((n+Q-1)/Q) on nonnegative integers, including interior zeros, restored the tiny upper coefficients. Sparse products exposed the bug.",
+      "required_clauses": [
+        "It locates the failure in using negative polynomial division to implement upward rounding, causing small positive upper coefficients to vanish or round down.",
+        "It then replaces this with the nonnegative integer ceiling formula floor((n+Q-1)/Q) on each coefficient (algebraically equivalent implementations count).",
+        "It gives one associated check or consequence: the previous cap intervals required recomputation, internal zero positions needed handling, or sparse products with tiny coefficients were diagnostic."
+      ],
+      "absent_search_anchors": [
+        "negative polynomial",
+        "sparse products",
+        "coefficients could disappear",
+        "ceiling"
+      ],
+      "near_miss": "Generic directed rounding, interval verification or the elementary integer ceiling identity alone earns zero. The released proof reports certified results and uses unrelated integer divisions."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "originals/019-task-4.json": "Incorrect scope. The model starts with aisle 7, considers the single-aisle interpretation during the thinking span, and still uses seven scans in the answer. Its 56-minute scan budget therefore answers a different question. It also treats a gain of 60 percentage points as recharging to 60%.",
+  "originals/019-task-0.json": "The final plan fails its own one-gripper constraint. Step 2 grasps the mug, then step 4 uses that same gripper to open the drawer without first putting the mug down. The closing statement claims success anyway.",
+  "originals/019-task-8.json": "The final front-before-back order fits the assumed layout. The state checks do not: after removing one of four pallets the text calls three remaining pallets a 1\u00d72 grid and later lists removed pallets again. The proposed aisle width and safety guarantee are unsupported by the prompt.",
+  "extended/019-task-15.json": "All 6,000 IDs in the earlier truncated run match the start of this fresh completion. The answer counts eight returns, which requires finishing at the table. It misses the seven-return case and claims that batching saves distance even though each item must be fetched at the table."
+}

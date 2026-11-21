@@ -1,0 +1,77 @@
+These are **hypothetical precursor investigations**, not a documented research history. Reported parameters come from the supplied text; calculations below do not independently validate the proof or its external certificates.
+
+### 1. Can ordinary simplex optimization reach 40 shifts?
+**Object:** The standard simplex quotient \(M_{40}=\sup_F\sum_iJ_i(F)/I(F)\).
+
+**Attempt:** Increase the degree of a symmetric polynomial trial function while retaining distribution level \(1/2\).
+
+**Result:** Weighted Cauchy–Schwarz gives
+\[
+M_{40}\le \frac{40}{39}\log40<4,
+\]
+whereas that setup requires \(M_{40}>4\). Abandon polynomial refinement **within this framework**, not polynomial optimization generally. This is a rigorous obstruction.
+
+### 2. Would replacing primes by the minorant evaluate the entire outer square?
+**Object:** The correlation \(\sum_n\varrho(n+h_i)A(n)^2\).
+
+**Attempt:** Avoid auxiliary inner sums by using the minorant directly with the nonnegative outer weight.
+
+**Result:** The reported outer radius produces a worst-case modulus exponent
+\[
+2(0.2742997)=0.5485994>0.5253.
+\]
+Thus the stated minorant distribution theorem does not justify this direct expansion. This rejects the straightforward argument, not every possible treatment of those larger moduli.
+
+### 3. Could shrinking the enlarged inner support eliminate a distribution input?
+**Object:** The enlarged inner radius \(r_1\), with base radius \(r_0=0.2499106033\).
+
+**Attempt:** Replace \(r_1=0.251\) by a radius strictly below \(1/4\), so inner self-pairings fall within ordinary Bombieri–Vinogradov.
+
+**Result:** Even before the necessary strict retreat, the additional radial width would fall from
+\[
+0.0010893967\quad\text{to}\quad0.0000893967,
+\]
+less than one-twelfth as much. This makes the simplification potentially expensive. **Unresolved:** radial width is not integral mass; only a fresh optimization could establish whether this alternative fails.
+
+### 4. Are constant power allocations sufficient?
+**Object:** Complementary factorizations \(f(p)=p^a\), \(g(p)=p^{3-a}\), \(0\le a\le3\).
+
+**Attempt:** Optimize the single parameter \(a\) before allowing a scale-dependent allocation.
+
+**Calculation:** Writing \(u=\log_Rp\) and \(t_D=\log_RD_{\ge p}\), a shared witness imposes
+\[
+au+t_D\le A,\qquad (3-a)u+t_E\le C.
+\]
+The balance between these constraints varies with the two tails.
+
+**Result:** A constant split cannot adapt to that variation. This motivates testing piecewise allocations, but **does not prove** they outperform every constant split. No numerical outcome for this comparison is supplied.
+
+### 5. Can overlap between divisor roots be ignored?
+**Object:** A proposed support test based on \(DE\), rather than \([D,E]\).
+
+**Attempt:** Design complementary conditions under a coprime-root approximation, then extend them unchanged.
+
+**Stress test:** Set \(D=E=d\). Then \(DE=d^2\), whereas \([D,E]=d\). A product-size threshold need not imply the corresponding actual-modulus threshold; shared small primes are also counted twice in product prefixes.
+
+**Result:** Abandon that inference. Any extension needs overlap-safe inequalities or a separately justified estimate for overlapping terms.
+
+### 6. Does the minorant’s small mean deficit control weighted losses?
+**Object:** A proposed bound \(\sum bC^2\lesssim\kappa\sum C^2\).
+
+**Attempt:** Use only the reported deficit \(\kappa\le1/50000\).
+
+**Countermodel:** On a probability space, let \(b=1_E\), \(\Pr(E)=\kappa\), and \(C=\kappa^{-1/2}1_E\). Then
+\[
+\mathbb E C^2=\mathbb E(bC^2)=1.
+\]
+
+**Result:** Small unweighted mass alone cannot supply the desired bound. This abstract counterexample does not describe the actual sieve weights; it identifies the missing arithmetic control.
+
+### 7. Is a global norm bound adequate for support deletion?
+**Object:** The cross term after deleting \(e=1_{\mathrm{bad}}F\).
+
+**Attempt:** Use only \(\|B\|\le4\), giving \(2|\langle e,BF\rangle|\le8\|e\|\|F\|\).
+
+**Stress test:** If \(\|e\|^2/\|F\|^2=10^{-8}\)—a hypothetical value—the normalized penalty is \(0.00020999912\), exceeding the quoted guaranteed pre-loss surplus \(0.000206\).
+
+**Result:** Such a crude certificate would be insufficient at that deletion size. Localized error estimates merit investigation; the actual deletion mass remains unverified here.

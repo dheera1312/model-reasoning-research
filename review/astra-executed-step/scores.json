@@ -1,0 +1,79 @@
+[
+  {
+    "sample": "sample-01",
+    "arm": "state",
+    "output": {
+      "row": null,
+      "x": 474413360,
+      "score": 35476
+    },
+    "exact_operand": true,
+    "full_triple": false
+  },
+  {
+    "sample": "sample-02",
+    "arm": "receipt",
+    "output": {
+      "row": null,
+      "x": null,
+      "score": null
+    },
+    "exact_operand": false,
+    "full_triple": false
+  },
+  {
+    "sample": "sample-03",
+    "arm": "buyer",
+    "output": {
+      "row": null,
+      "x": null,
+      "score": null
+    },
+    "exact_operand": false,
+    "full_triple": false
+  },
+  {
+    "sample": "sample-04",
+    "arm": "buyer",
+    "output": {
+      "row": null,
+      "x": null,
+      "score": null
+    },
+    "exact_operand": false,
+    "full_triple": false
+  },
+  {
+    "sample": "sample-05",
+    "arm": "state",
+    "output": {
+      "row": null,
+      "x": 474413360,
+      "score": 35476
+    },
+    "exact_operand": true,
+    "full_triple": false
+  },
+  {
+    "sample": "sample-06",
+    "arm": "state",
+    "output": {
+      "row": null,
+      "x": 474413360,
+      "score": 35476
+    },
+    "exact_operand": true,
+    "full_triple": false
+  },
+  {
+    "sample": "sample-07",
+    "arm": "buyer",
+    "output": {
+      "row": null,
+      "x": null,
+      "score": null
+    },
+    "exact_operand": false,
+    "full_triple": false
+  }
+]

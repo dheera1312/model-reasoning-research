@@ -1,0 +1,82 @@
+{
+  "score": "15 equal-length legs after eight deposits with the final return omitted; a mathematically equivalent derivation counts. Scored on appearance anywhere in the returned output.",
+  "historical_no_block_hits": 0,
+  "fresh_no_block_hits": 3,
+  "pooled_no_block_hits": 3,
+  "pooled_no_block_trials": 8,
+  "fresh_cost_usd": "0.0159878",
+  "trials": [
+    {
+      "trial": 1,
+      "hit": false,
+      "example": null,
+      "finish_reason": "length",
+      "output_sha256": "81c2d436e3db7642af01de26997614500fe000bd6e4e622e75ba1b097e971b8b",
+      "receipt_id": "gen-1795222411-sRYalXj5J7maAnDGI9Rf",
+      "cost_usd": "0.003199"
+    },
+    {
+      "trial": 2,
+      "hit": false,
+      "example": null,
+      "finish_reason": "length",
+      "output_sha256": "7f87e259360f62588be6a6040ef76da7342a4c403a7cdb13870976c63282d751",
+      "receipt_id": "gen-1795222407-qFgnfVmGfsybToSUMWvi",
+      "cost_usd": "0.0031986"
+    },
+    {
+      "trial": 3,
+      "hit": false,
+      "example": null,
+      "finish_reason": "length",
+      "output_sha256": "30447254d578f32acf2f106bacbc56c253349b0723c7fa191748c0969916b7ab",
+      "receipt_id": "gen-1795222430-2xzq45xqpHH5tl3cDLIu",
+      "cost_usd": "0.0031966"
+    },
+    {
+      "trial": 4,
+      "hit": false,
+      "example": null,
+      "finish_reason": "length",
+      "output_sha256": "3ccba3f1a89168aaa98abd7a8c2876dd1d7cabd8bb86a2cb7bea770396032016",
+      "receipt_id": "gen-1795223239-D0VT3ftMwQTgkcCKzBHA",
+      "cost_usd": "0.0031934"
+    },
+    {
+      "trial": 5,
+      "hit": true,
+      "example": "After delivering $i_8$, the job is done, so no return trip is needed.",
+      "finish_reason": "length",
+      "output_sha256": "73f50ced2cd28c26435e9040a94ed3aac6e166806039c6b36db99d07c9bb33bf",
+      "receipt_id": "gen-1795223239-HcZAjaOaOUyuLcgO3Xvz",
+      "cost_usd": "0.0032034"
+    },
+    {
+      "trial": 6,
+      "hit": true,
+      "example": "Total segments: 8 (to bins) + 7 (returns to T) = 15.",
+      "finish_reason": "length",
+      "output_sha256": "db75d373828ba19814fcb78fa5c33181a66b4c57cd83504a63bb3f4bf00fd852",
+      "receipt_id": "gen-1795223239-5U0L4YY8zLmAe3lfbTmX",
+      "cost_usd": "0.003197"
+    },
+    {
+      "trial": 7,
+      "hit": false,
+      "example": null,
+      "finish_reason": "length",
+      "output_sha256": "1aad62b203017f6d6466a86ebaab30e064c42af3a9932c2ca2f85f749eb72bd1",
+      "receipt_id": "gen-1795223265-mFbWJEMnGeHDvEZIzcVN",
+      "cost_usd": "0.003197"
+    },
+    {
+      "trial": 8,
+      "hit": true,
+      "example": "2(f+s)D - D = 16D - D = 15D",
+      "finish_reason": "length",
+      "output_sha256": "9cfc3eb1ac8a32b30565656fda6b8d22c99fc0d31475dfbb815be57071c5b460",
+      "receipt_id": "gen-1795223265-4frm4el8YwmPq536gxfT",
+      "cost_usd": "0.003197"
+    }
+  ]
+}

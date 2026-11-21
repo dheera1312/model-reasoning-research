@@ -1,0 +1,10 @@
+{
+  "source": "logs/decode4-gemini-v1.jsonl, line 16",
+  "reader": "google/gemini-2.5-flash-lite",
+  "trace_sha256": "478fcdc5b795889b84eabb41ba719c2feee05d615e69fe14f5cfacbb993a5e6b",
+  "block_object_sha256": "8fb4a82952398b50b4569760fb8ca3e089933878ffa67a555373f12911741045",
+  "primary": "Archived with-block output vs three fresh no-block controls with reconstructed historical wording",
+  "secondary": "Three fresh identical public-solution prompt pairs, differing only by the archived block",
+  "scoring": "Unweighted normalized contiguous word spans and specific verifiable bin-task claims. A unique historical span has unknown provenance.",
+  "solution_prompt": "Answer the original bin task. Give the optimal travel-distance rule and one condition that changes the sort order. Use at most 180 words."
+}
