@@ -1,0 +1,22 @@
+{
+  "drop-encrypted": {
+    "generation_id": "gen-1795224205-envBeH30ryjgNZuC5p9q",
+    "request_sha256": "145dbcafb597fcbe111f3ceef575782ab871dd7ae9caff64d29eea727dce79dd",
+    "public_request_sha256": "6de480720b5589f64e24c2bcb0523230d5879c8634334d031b387135675be84c",
+    "original_request_parts": [
+      "reasoning.text"
+    ],
+    "seed": null,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  },
+  "scratchpad-and-answer": {
+    "generation_id": "gen-1795224205-YAHnlPJr0pDsKl8nbXgd",
+    "request_sha256": "b801be3451da4d7da2a3c87dbdc40c7c72e2e6531e1e9b6215f2b2eaada41157",
+    "public_request_sha256": "a777e0279d3f25efd67223b5249ac24970beb06a6c05b8b219a8f5f32404a3e3",
+    "original_request_parts": [],
+    "seed": null,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  }
+}

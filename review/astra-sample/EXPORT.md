@@ -28,6 +28,10 @@ python3 review/astra-dense-49/rational_check.py --public review/astra-dense-49/c
 
 The 30-second buyer is [buyer_dense.py](../astra-dense-49/buyer_dense.py). Install `python-flint` in the interpreter used for the FLINT phases, or set `ASTRA_FLINT_PYTHON` to a trusted interpreter with that dependency. The [dense grader](../astra-dense-49/grade.py) checks submitted openings and certifies uniqueness with FLINT. The separate [row-selection buyer](../astra-large-commitment/buyer_solver.py) uses `z3-solver`.
 
+## Methods and provenance
+
+The [method guide](METHODS.md) links to byte-identical archival copies of the 21 historical Python study methods, three presentation builders and one browser QA script. It also documents the portable versions and their dependencies and entry points. The [file-by-file inventory](source-inventory.json) lists exact copies, adaptations and local-only originals. The archived results and presentation artifacts can be studied offline. For a fresh paid reproduction, initialize a separate private run directory and supply your own key through the environment as described in the guide.
+
 ## Evidence retained locally
 
 The original request envelopes, API streams, opaque continuation items and identifiers remain with the local experimental records. Exported files named `runs/.../response.json` contain the visible assistant text, requested model and completion status. The qualified executed-step donor also includes the two checked Python commands and their outputs. Historical SHA-256 values refer to the original local bytes wherever the exported record is a redacted view. The original request-isolation audit cannot be rerun from this archive.

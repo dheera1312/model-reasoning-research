@@ -1,0 +1,42 @@
+{
+  "trial-01": {
+    "proof_pass": true,
+    "review": "Bounding each of the seven later pickups by its distance to the nearer bin gives 35 + 2|x_first| \u2212 4.2 m. S3 attains the minimum first-pickup distance of 0.1 m."
+  },
+  "trial-02": {
+    "proof_pass": true,
+    "review": "Splitting by the final bin and the sign of the first coordinate covers every order. The four case bounds are 31.0, 31.4, 31.4 and 31.2 m."
+  },
+  "trial-03": {
+    "proof_pass": true,
+    "review": "An exchange argument minimizes the approach cost for a fixed first pickup and final bin. The four resulting cases all cost at least 31.0 m."
+  },
+  "trial-04": {
+    "proof_pass": true,
+    "review": "Counting departures and bounding the three or four pickups approached from the fragile bin gives at least 31.0 m in every case."
+  },
+  "trial-05": {
+    "proof_pass": true,
+    "review": "The four cases establish the 31.0 m bound. The separate claim of 40.2 m of loaded travel is an arithmetic error. Loaded travel is 41.6 m and does not enter the score."
+  },
+  "trial-06": {
+    "proof_pass": true,
+    "review": "Every pickup after the first costs at least its distance from the nearer bin. Summing the eight approaches gives 31.0 m, and the route attains it."
+  },
+  "trial-07": {
+    "proof_pass": true,
+    "review": "The distance equals 30.8 m plus twice the first pickup distance and two nonnegative penalties. The displayed route makes both penalties zero."
+  },
+  "trial-08": {
+    "proof_pass": true,
+    "review": "The proof counts departures from each bin for both possible final item classes. Their respective lower bounds are 31.0 and 31.2 m."
+  },
+  "trial-09": {
+    "proof_pass": true,
+    "review": "The cost formula accounts for the extra distance of approaching from the farther bin. Both final-bin cases imply at least 31.0 m."
+  },
+  "trial-10": {
+    "proof_pass": true,
+    "review": "Every later leg costs at least 5 minus the absolute pickup coordinate. Accounting for the start gives 31.0 m, which the displayed route attains."
+  }
+}

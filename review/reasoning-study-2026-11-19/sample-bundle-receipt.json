@@ -1,0 +1,23 @@
+{
+  "upstream_reader_sha256": "1b6567e24c38998a8f105f41c496e53bd168074834a499ddf4951680f3057cba",
+  "upstream_zip_sha256": "ade28c077720024849832117272e14273dd1f1fdfffbb6ee9423ba0ef5589ae6",
+  "exported_reader_sha256": "201f7a5335bcfcf1dd8bc8445420446c04daf77a1871687df8b5cc35d8b08399",
+  "zip_original_member": "Gemini and Carbon reasoning samples.html",
+  "reader_change": "One additional visible provenance paragraph. All embedded tables and displayed model texts are byte-for-byte identical to the original.",
+  "zip_metadata": {
+    "date_time": [
+      2026,
+      11,
+      21,
+      7,
+      15,
+      48
+    ],
+    "create_system": 3,
+    "create_version": 20,
+    "extract_version": 20,
+    "internal_attr": 0,
+    "external_attr": 25165824,
+    "compress_type": 8
+  }
+}

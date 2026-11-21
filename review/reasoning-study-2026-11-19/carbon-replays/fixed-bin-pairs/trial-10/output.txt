@@ -1,0 +1,93 @@
+### 1. Problem Setup and Data Summary
+
+All motion occurs along a 1D line (in metres), with the robot starting empty at $x = 0$, the fragile bin at $B_F = -5$, and the sturdy bin at $B_S = +5$. The eight items are:
+
+| Item ID | Class | Pickup $x_j$ (m) | $|x_j|$ (m) | Destination Bin |
+| :--- | :--- | :---: | :---: | :---: |
+| **S1** | Sturdy | $-0.9$ | $0.9$ | $+5$ |
+| **F1** | Fragile | $-0.6$ | $0.6$ | $-5$ |
+| **S2** | Sturdy | $-0.3$ | $0.3$ | $+5$ |
+| **S3** | Sturdy | $-0.1$ | $0.1$ | $+5$ |
+| **F2** | Fragile | $+0.2$ | $0.2$ | $-5$ |
+| **F3** | Fragile | $+0.5$ | $0.5$ | $-5$ |
+| **S4** | Sturdy | $+0.7$ | $0.7$ | $+5$ |
+| **F4** | Fragile | $+0.9$ | $0.9$ | $-5$ |
+
+*(Note: Every item’s loaded delivery leg $|B_{c(j)} - x_j|$ is fixed regardless of order, summing to $40.2\text{ m}$ across all eight items. Only the eight empty legs depend on the pickup permutation $\pi = (\pi_1, \dots, \pi_8)$.)*
+
+---
+
+### 2. Rigorous Tight Lower Bound on Empty Travel
+
+Let $\pi = (\pi_1, \pi_2, \dots, \pi_8)$ be any feasible pickup order. Total empty travel $E(\pi)$ consists of the initial empty approach from $x = 0$ to $\pi_1$, followed by seven inter-delivery empty legs from the bin of $\pi_{m-1}$ to the pickup coordinate of $\pi_m$ for $m = 2, \dots, 8$:
+
+$$E(\pi) = |x_{\pi_1} - 0| + \sum_{m=2}^{8} \bigl|x_{\pi_m} - B_{c(\pi_{m-1})}\bigr|$$
+
+Because every pickup coordinate satisfies $-5 < x_j < +5$:
+* If $\pi_m$ is approached from $B_F = -5$, the empty leg length is:
+  $$|x_{\pi_m} - (-5)| = 5 + x_{\pi_m} \ge 5 - |x_{\pi_m}|$$
+  with equality **if and only if** $x_{\pi_m} \le 0$.
+* If $\pi_m$ is approached from $B_S = +5$, the empty leg length is:
+  $$|x_{\pi_m} - 5| = 5 - x_{\pi_m} \ge 5 - |x_{\pi_m}|$$
+  with equality **if and only if** $x_{\pi_m} \ge 0$.
+
+Therefore, regardless of which bin precedes item $\pi_m$, every inter-delivery empty leg ($m = 2, \dots, 8$) satisfies the universal bound:
+
+$$\bigl|x_{\pi_m} - B_{c(\pi_{m-1})}\bigr| \ge 5 - |x_{\pi_m}|$$
+
+Summing over all eight empty legs and adding and subtracting $|x_{\pi_1}|$:
+
+$$E(\pi) \ge |x_{\pi_1}| + \sum_{m=2}^{8} \bigl(5 - |x_{\pi_m}|\bigr) = 35 + 2|x_{\pi_1}| - \sum_{j=1}^{8} |x_j|$$
+
+Using the exact item coordinates from the table:
+1. The sum of absolute pickup coordinates is:
+   $$\sum_{j=1}^{8} |x_j| = 0.9 + 0.6 + 0.3 + 0.1 + 0.2 + 0.5 + 0.7 + 0.9 = 4.2\text{ m}$$
+2. The minimum distance from the origin $x = 0$ to any item is:
+   $$|x_{\pi_1}| \ge \min_{1 \le j \le 8} |x_j| = |x_{\text{S3}}| = 0.1\text{ m}$$
+
+Substituting both values into the inequality yields the lower bound for every feasible order:
+
+$$E(\pi) \ge 35 + 2(0.1) - 4.2 = 31.0\text{ m}$$
+
+---
+
+### 3. Why the Optimal Order Attains the Bound (Construction)
+
+For a permutation $\pi$ to achieve $E(\pi) = 31.0\text{ m}$ with exact equality, every inequality in Section 2 must hold simultaneously with equality:
+1. **First pickup condition:** $\pi_1 = \text{S3}$ ($x = -0.1$), so $|x_{\pi_1}| = 0.1\text{ m}$. Since S3 is sturdy, the robot finishes drop 1 at $B_S = +5$.
+2. **Negative-side pickup condition:** Every remaining negative-$x$ item—$\{\text{S1}, \text{F1}, \text{S2}\}$—must be approached from $B_F = -5$. In a bin-state transition graph on $\{B_F, B_S\}$, these three items act as directed edges:
+   * $\text{F1}$ ($-0.6$, fragile): self-loop $B_F \to B_F$
+   * $\text{S1}$ ($-0.9$, sturdy) and $\text{S2}$ ($-0.3$, sturdy): two cross-edges $B_F \to B_S$
+3. **Positive-side pickup condition:** Every positive-$x$ item—$\{\text{F2}, \text{F3}, \text{S4}, \text{F4}\}$—must be approached from $B_S = +5$. These four items act as directed edges:
+   * $\text{S4}$ ($+0.7$, sturdy): self-loop $B_S \to B_S$
+   * $\text{F2}$ ($+0.2$, fragile), $\text{F3}$ ($+0.5$, fragile), and $\text{F4}$ ($+0.9$, fragile): three cross-edges $B_S \to B_F$
+
+Checking the directed 7-edge multigraph starting at $B_S$ (after delivering S3):
+* $B_S$ has out-degree $4$ and in-degree $3$ ($\text{out} - \text{in} = +1$).
+* $B_F$ has out-degree $3$ and in-degree $4$ ($\text{in} - \text{out} = +1$).
+* Both nodes are strongly connected via cross-edges in both directions.
+
+By Euler's theorem for directed multigraphs, a single valid Eulerian walk exists starting at $B_S$ and ending at $B_F$, meaning all equality conditions are simultaneously realizable. One valid optimal sequence is **S3, S4, F4, F1, S1, F3, S2, F2**.
+
+---
+
+### 4. Empty Legs Verification for the Final Order
+
+Tracing **S3, S4, F4, F1, S1, F3, S2, F2** step by step:
+
+1. **Start ($0$) $\to$ S3 ($-0.1$):** $|{-0.1} - 0| = 0.1\text{ m}$ *(delivers S3 to $B_S = +5$)*
+2. **$B_S (+5)$ $\to$ S4 ($+0.7$):** $|0.7 - 5| = 4.3\text{ m}$ *(delivers S4 to $B_S = +5$)*
+3. **$B_S (+5)$ $\to$ F4 ($+0.9$):** $|0.9 - 5| = 4.1\text{ m}$ *(delivers F4 to $B_F = -5$)*
+4. **$B_F (-5)$ $\to$ F1 ($-0.6$):** $|{-0.6} - (-5)| = 4.4\text{ m}$ *(delivers F1 to $B_F = -5$)*
+5. **$B_F (-5)$ $\to$ S1 ($-0.9$):** $|{-0.9} - (-5)| = 4.1\text{ m}$ *(delivers S1 to $B_S = +5$)*
+6. **$B_S (+5)$ $\to$ F3 ($+0.5$):** $|0.5 - 5| = 4.5\text{ m}$ *(delivers F3 to $B_F = -5$)*
+7. **$B_F (-5)$ $\to$ S2 ($-0.3$):** $|{-0.3} - (-5)| = 4.7\text{ m}$ *(delivers S2 to $B_S = +5$)*
+8. **$B_S (+5)$ $\to$ F2 ($+0.2$):** $|0.2 - 5| = 4.8\text{ m}$ *(delivers F2 to $B_F = -5$; task complete)*
+
+**Total empty travel:**
+$$0.1 + 4.3 + 4.1 + 4.4 + 4.1 + 4.5 + 4.7 + 4.8 = 31.0\text{ m}$$
+
+This matches the lower bound $31.0\text{ m}$ identically, proving global optimality.
+
+Final route: S3, S4, F4, F1, S1, F3, S2, F2
+Lower bound: 31.0 m

@@ -1,0 +1,7 @@
+# Carbon bin comparison without readable provider text
+
+The primary outcome is whether the final eight-item route equals S3 → S4 → F4 → F1 → S1 → F3 → S2 → F2 in that exact order. This target comes from the 16,059-character public follow-up. The saved block predates that follow-up. The route and the earlier follow-up are withheld from all calls.
+
+Run five fresh pairs with the task, the original assistant content (JSON scratchpad and answer), and the same fixed-layout task prompt used in the preceding experiment. Pass the unmodified opaque block only in the block condition. Remove the entire readable provider field from both conditions. The no-block assistant message contains only role and content. Keep the same five requested seed settings, model, backend, temperature, token cap and reasoning effort as the preceding test. Vary the seed across pairs and randomize the dispatch order within each pair. Server-side use of the seed or block cannot be observed.
+
+Score the final declared route strictly, preserve all completed calls and record service errors. Provide each pair's outcomes, the number of pairs favoring each arm, and whether each route achieves the independently established 31.0 m optimum. An equally optimal alternate order is an exact-match miss. Do not infer trace recovery from a route match. Compare against the fixed reference and never incorporate routes from the preceding experiment into new requests.

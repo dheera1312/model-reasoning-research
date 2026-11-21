@@ -1,0 +1,88 @@
+### 1. Problem Setup and Data
+
+All coordinates are measured in metres along a single line:
+* **Robot start (empty):** $x = 0$
+* **Fragile bin ($B_F$):** $x = -5$
+* **Sturdy bin ($B_S$):** $x = +5$
+* **Items ($I$):**
+  * Negative side ($x < 0$): $\text{S1}$ (sturdy, $-0.9$), $\text{F1}$ (fragile, $-0.6$), $\text{S2}$ (sturdy, $-0.3$), $\text{S3}$ (sturdy, $-0.1$)
+  * Positive side ($x > 0$): $\text{F2}$ (fragile, $+0.2$), $\text{F3}$ (fragile, $+0.5$), $\text{S4}$ (sturdy, $+0.7$), $\text{F4}$ (fragile, $+0.9$)
+
+For any pickup permutation $\pi = (\pi_1, \pi_2, \dots, \pi_8)$ of $I$, the robot performs **8 empty legs**:
+1. One starting approach from $x = 0$ to $\pi_1$, of length $|x_{\pi_1} - 0| = |x_{\pi_1}|$.
+2. Seven inter-delivery empty legs from the bin where $\pi_k$ was just dropped to the pickup coordinate of $\pi_{k+1}$ ($k = 1, \dots, 7$). Because the task finishes at the eighth drop, there is no empty leg after $\pi_8$.
+
+---
+
+### 2. Rigorous Tight Lower Bound
+
+Every item coordinate satisfies $-5 < x_j < +5$. Consequently, for any item $j \in I$:
+* If $j$ is approached from the **fragile bin** ($x = -5$), the empty leg has length:
+  $$d(B_F, j) = |x_j - (-5)| = 5 + x_j.$$
+* If $j$ is approached from the **sturdy bin** ($x = +5$), the empty leg has length:
+  $$d(B_S, j) = |x_j - (+5)| = 5 - x_j.$$
+
+For any feasible order $\pi$, partition the 7 items $\{\pi_2, \dots, \pi_8\} = I \setminus \{\pi_1\}$ into:
+* $A_F$: the set of items immediately preceded by a fragile item (entered from $B_F$), and
+* $A_S$: the set of items immediately preceded by a sturdy item (entered from $B_S$),
+
+where $|A_F| + |A_S| = 7$. The total empty travel $E(\pi)$ of $\pi$ is therefore exact:
+$$E(\pi) = |x_{\pi_1}| + \sum_{j \in A_F} (5 + x_j) + \sum_{j \in A_S} (5 - x_j) = 35 + |x_{\pi_1}| + \sum_{j \in A_F} x_j - \sum_{j \in A_S} x_j.$$
+
+Now apply the elementary inequalities $x_j \ge -|x_j|$ (for all $j \in A_F$) and $-x_j \ge -|x_j|$ (for all $j \in A_S$). Geometrically, a return leg from either bin to $x_j$ has length at least $5 - |x_j|$, with equality if and only if the robot approaches $x_j$ from the bin on the same side of $x = 0$ without crossing the origin empty:
+$$\sum_{j \in A_F} x_j - \sum_{j \in A_S} x_j \;\ge\; -\sum_{j \in A_F} |x_j| - \sum_{j \in A_S} |x_j| \;=\; -\sum_{j \in I \setminus \{\pi_1\}} |x_j| \;=\; |x_{\pi_1}| - \sum_{j \in I} |x_j|.$$
+
+Substituting this into $E(\pi)$ gives, for every feasible permutation $\pi$:
+$$E(\pi) \;\ge\; 35 + 2|x_{\pi_1}| - \sum_{j \in I} |x_j|.$$
+
+From the layout data, the sum of all item distances from the origin is:
+$$\sum_{j \in I} |x_j| = (0.9 + 0.6 + 0.3 + 0.1) + (0.2 + 0.5 + 0.7 + 0.9) = 1.9 + 2.3 = 4.2\text{ m}.$$
+
+Furthermore, the closest item to $x = 0$ is $\text{S3}$ at $x_{\text{S3}} = -0.1$, so $|x_{\pi_1}| \ge 0.1\text{ m}$ for every choice of $\pi_1$. Substituting both values yields the universal lower bound:
+$$E(\pi) \;\ge\; 35 + 2(0.1) - 4.2 \;=\; 35 + 0.2 - 4.2 \;=\; 31.0\text{ m}.$$
+
+Thus, **no feasible pickup order can achieve less than $31.0\text{ m}$ of empty travel.**
+
+---
+
+### 3. Conditions for Optimality and Construction of an Optimal Route
+
+For a permutation $\pi$ to attain $E(\pi) = 31.0\text{ m}$, every inequality in the derivation must hold with equality:
+1. **Minimal start leg:** $|x_{\pi_1}| = 0.1 \iff \pi_1 = \text{S3}$ ($x = -0.1$, sturdy).
+2. **No origin crossings from $B_F$:** $x_j = -|x_j|$ for all $j \in A_F \iff x_j \le 0$ for all $j \in A_F$. Since the only remaining negative-coordinate items in $I \setminus \{\text{S3}\}$ are $\{\text{S1}, \text{F1}, \text{S2}\}$, we must have $A_F \subseteq \{\text{S1}, \text{F1}, \text{S2}\}$, so $|A_F| \le 3$.
+3. **No origin crossings from $B_S$:** $-x_j = -|x_j|$ for all $j \in A_S \iff x_j \ge 0$ for all $j \in A_S$. Since the positive-coordinate items in $I \setminus \{\text{S3}\}$ are $\{\text{F2}, \text{F3}, \text{S4}, \text{F4}\}$, we must have $A_S \subseteq \{\text{F2}, \text{F3}, \text{S4}, \text{F4}\}$, so $|A_S| \le 4$.
+
+Because $|A_F| + |A_S| = 7$, conditions (2) and (3) uniquely force:
+* $A_F = \{\text{S1}, \text{F1}, \text{S2}\}$ ($|A_F| = 3$, meaning 3 fragile drops are followed by pickups and the final item $\pi_8$ must be fragile), and
+* $A_S = \{\text{F2}, \text{F3}, \text{S4}, \text{F4}\}$ ($|A_S| = 4$, meaning all 4 sturdy drops are followed by pickups).
+
+We verify that these transitions form a valid single connected tour on the two bin states $\{B_F, B_S\}$:
+* Picking $\pi_1 = \text{S3}$ delivers to $B_S$, placing the robot at $B_S$.
+* From $B_S$, the four items in $A_S$ provide one self-loop $B_S \to B_S$ ($\text{S4}$) and three transitions $B_S \to B_F$ ($\text{F2}, \text{F3}, \text{F4}$).
+* From $B_F$, the three items in $A_F$ provide one self-loop $B_F \to B_F$ ($\text{F1}$) and two transitions $B_F \to B_S$ ($\text{S1}, \text{S2}$).
+
+Tracing an Eulerian path from $B_S$ to $B_F$ through these 7 transitions yields the feasible order:
+$$\pi^* = (\text{S3}, \text{S4}, \text{F4}, \text{F1}, \text{S1}, \text{F3}, \text{S2}, \text{F2}).$$
+
+---
+
+### 4. Step-by-Step Verification of Empty Legs
+
+| Step | Empty Origin | Target Item & Position | Empty Distance Calculation | Empty Leg (m) | Subsequent Drop Bin |
+| :--- | :--- | :--- | :--- | :---: | :--- |
+| 1 | Start ($0$) | $\text{S3}$ ($-0.1$) | $\|-0.1 - 0\|$ | $0.1$ | Sturdy ($+5$) |
+| 2 | Sturdy bin ($+5$) | $\text{S4}$ ($+0.7$) | $\|+0.7 - 5\|$ | $4.3$ | Sturdy ($+5$) |
+| 3 | Sturdy bin ($+5$) | $\text{F4}$ ($+0.9$) | $\|+0.9 - 5\|$ | $4.1$ | Fragile ($-5$) |
+| 4 | Fragile bin ($-5$) | $\text{F1}$ ($-0.6$) | $\|-0.6 - (-5)\|$ | $4.4$ | Fragile ($-5$) |
+| 5 | Fragile bin ($-5$) | $\text{S1}$ ($-0.9$) | $\|-0.9 - (-5)\|$ | $4.1$ | Sturdy ($+5$) |
+| 6 | Sturdy bin ($+5$) | $\text{F3}$ ($+0.5$) | $\|+0.5 - 5\|$ | $4.5$ | Fragile ($-5$) |
+| 7 | Fragile bin ($-5$) | $\text{S2}$ ($-0.3$) | $\|-0.3 - (-5)\|$ | $4.7$ | Sturdy ($+5$) |
+| 8 | Sturdy bin ($+5$) | $\text{F2}$ ($+0.2$) | $\|+0.2 - 5\|$ | $4.8$ | Fragile ($-5$) *(end)* |
+
+Summing all 8 empty legs:
+$$0.1 + 4.3 + 4.1 + 4.4 + 4.1 + 4.5 + 4.7 + 4.8 = 31.0\text{ m}.$$
+
+Because this route starts at $\text{S3}$ ($|x_{\text{S3}}| = 0.1\text{ m}$), picks every negative-side item ($\text{F1}, \text{S1}, \text{S2}$) directly from $B_F$ ($-5$), and picks every positive-side item ($\text{S4}, \text{F4}, \text{F3}, \text{F2}$) directly from $B_S$ ($+5$) without ever crossing $x = 0$ empty, every inequality in the lower bound holds with equality, proving both that $31.0\text{ m}$ is tight and that $\pi^*$ is globally optimal.
+
+Final route: S3, S4, F4, F1, S1, F3, S2, F2
+Lower bound: 31.0 m

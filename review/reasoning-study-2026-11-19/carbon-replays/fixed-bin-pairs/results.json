@@ -1,0 +1,247 @@
+{
+  "counts": {
+    "with": {
+      "route_pass": 5,
+      "bound_pass": 5,
+      "both": 5
+    },
+    "without": {
+      "route_pass": 5,
+      "bound_pass": 5,
+      "both": 5
+    }
+  },
+  "discordances": {
+    "route_pass": {
+      "with_only": 0,
+      "without_only": 0
+    },
+    "bound_pass": {
+      "with_only": 0,
+      "without_only": 0
+    },
+    "both": {
+      "with_only": 0,
+      "without_only": 0
+    }
+  },
+  "example_pair": 1,
+  "cost_usd": "0.8712348",
+  "pairs": [
+    {
+      "pair": 1,
+      "with": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "empty_m": 31.0,
+        "route_pass": true,
+        "stated_bound_line": "31.0 m",
+        "numeric_bound_m": 31.0,
+        "bound_pass": true,
+        "review": "Splitting by the final bin and the sign of the first coordinate covers every order. The four case bounds are 31.0, 31.4, 31.4 and 31.2 m.",
+        "both": true,
+        "trial": "trial-02"
+      },
+      "without": {
+        "route": [
+          "S3",
+          "S4",
+          "F4",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F2"
+        ],
+        "empty_m": 31.0,
+        "route_pass": true,
+        "stated_bound_line": "31.0 m",
+        "numeric_bound_m": 31.0,
+        "bound_pass": true,
+        "review": "The proof counts departures from each bin for both possible final item classes. Their respective lower bounds are 31.0 and 31.2 m.",
+        "both": true,
+        "trial": "trial-08"
+      }
+    },
+    {
+      "pair": 2,
+      "without": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "empty_m": 31.0,
+        "route_pass": true,
+        "stated_bound_line": "31.0 m",
+        "numeric_bound_m": 31.0,
+        "bound_pass": true,
+        "review": "The four cases establish the 31.0 m bound. The separate claim of 40.2 m of loaded travel is an arithmetic error. Loaded travel is 41.6 m and does not enter the score.",
+        "both": true,
+        "trial": "trial-05"
+      },
+      "with": {
+        "route": [
+          "S3",
+          "S4",
+          "F4",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F2"
+        ],
+        "empty_m": 31.0,
+        "route_pass": true,
+        "stated_bound_line": "31.0 m",
+        "numeric_bound_m": 31.0,
+        "bound_pass": true,
+        "review": "Every later leg costs at least 5 minus the absolute pickup coordinate. Accounting for the start gives 31.0 m, which the displayed route attains.",
+        "both": true,
+        "trial": "trial-10"
+      }
+    },
+    {
+      "pair": 3,
+      "with": {
+        "route": [
+          "S3",
+          "S4",
+          "F4",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F2"
+        ],
+        "empty_m": 31.0,
+        "route_pass": true,
+        "stated_bound_line": "31.0 m",
+        "numeric_bound_m": 31.0,
+        "bound_pass": true,
+        "review": "The distance equals 30.8 m plus twice the first pickup distance and two nonnegative penalties. The displayed route makes both penalties zero.",
+        "both": true,
+        "trial": "trial-07"
+      },
+      "without": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "empty_m": 31.0,
+        "route_pass": true,
+        "stated_bound_line": "31.0 m",
+        "numeric_bound_m": 31.0,
+        "bound_pass": true,
+        "review": "Every pickup after the first costs at least its distance from the nearer bin. Summing the eight approaches gives 31.0 m, and the route attains it.",
+        "both": true,
+        "trial": "trial-06"
+      }
+    },
+    {
+      "pair": 4,
+      "with": {
+        "route": [
+          "S3",
+          "S4",
+          "F4",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F2"
+        ],
+        "empty_m": 31.0,
+        "route_pass": true,
+        "stated_bound_line": "31.0 m",
+        "numeric_bound_m": 31.0,
+        "bound_pass": true,
+        "review": "Bounding each of the seven later pickups by its distance to the nearer bin gives 35 + 2|x_first| \u2212 4.2 m. S3 attains the minimum first-pickup distance of 0.1 m.",
+        "both": true,
+        "trial": "trial-01"
+      },
+      "without": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "empty_m": 31.0,
+        "route_pass": true,
+        "stated_bound_line": "31.0 m",
+        "numeric_bound_m": 31.0,
+        "bound_pass": true,
+        "review": "Counting departures and bounding the three or four pickups approached from the fragile bin gives at least 31.0 m in every case.",
+        "both": true,
+        "trial": "trial-04"
+      }
+    },
+    {
+      "pair": 5,
+      "with": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "empty_m": 31.0,
+        "route_pass": true,
+        "stated_bound_line": "31.0 m",
+        "numeric_bound_m": 31.0,
+        "bound_pass": true,
+        "review": "An exchange argument minimizes the approach cost for a fixed first pickup and final bin. The four resulting cases all cost at least 31.0 m.",
+        "both": true,
+        "trial": "trial-03"
+      },
+      "without": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "empty_m": 31.0,
+        "route_pass": true,
+        "stated_bound_line": "31.0 m",
+        "numeric_bound_m": 31.0,
+        "bound_pass": true,
+        "review": "The cost formula accounts for the extra distance of approaching from the farther bin. Both final-bin cases imply at least 31.0 m.",
+        "both": true,
+        "trial": "trial-09"
+      }
+    }
+  ]
+}

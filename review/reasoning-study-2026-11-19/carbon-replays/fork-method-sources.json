@@ -1,0 +1,162 @@
+[
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "account.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/account.py",
+    "source_sha256": "86c16bbdb91672523f59ae341e6037e1fe25be2d39d20989dbdbd02d8d6d8106",
+    "purpose": "Reconcile the five original Carbon call receipts.",
+    "execution_requirements": "Needs original verification receipts and the local writable logs/.spend ledger."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "build.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/build.py",
+    "source_sha256": "7930a896ac82b48e1fc7f930c419e7b57307da77cea269000987119061f9e024",
+    "purpose": "Build the original four-task reader and internal visible Carbon field archive.",
+    "execution_requirements": "Run from the original project root. Needs donor source logs, original Carbon response/SSE captures and the sample JSONLs. Original Markdown/MathML renderer uses markdown-it-py, mdit-py-plugins and latex2mathml."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "carbon-replay-update/account.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/carbon-replay-update/account.py",
+    "source_sha256": "a9ac4bd819556c4f6585706af2cacaff5c7ded9b407f97b99478e8acaaf33230",
+    "purpose": "Reconcile four same-model follow-up receipts.",
+    "execution_requirements": "Reads receipt files and writes the original operator’s local spend ledger."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "carbon-replay-update/build.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/carbon-replay-update/build.py",
+    "source_sha256": "e58e69e3d77162f201149dfc3642c29480187dc5450436328621303ad873ff2b",
+    "purpose": "Build the reader using the four original Carbon follow-ups.",
+    "execution_requirements": "Run from the original project root. Needs donor source logs, original Carbon response/SSE captures and the sample JSONLs. Requires the four original follow-up streams. Original Markdown/MathML renderer uses markdown-it-py, mdit-py-plugins and latex2mathml."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "carbon-replay-update/qa.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/carbon-replay-update/qa.py",
+    "source_sha256": "68ff9e77ff6d805b87e717df5f83a6938e877f5e46728bd8bf768e2734bc7602",
+    "purpose": "Check the reader after replacing the Carbon follow-up pages.",
+    "execution_requirements": "Uses a local Apple Silicon Playwright Chromium headless shell and Python websockets. Opens the matching reader via a file URL with a temporary local browser profile, runs browser checks and writes QA images."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "carbon-replay-update/reader.template.html",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/carbon-replay-update/reader.template.html",
+    "source_sha256": "f4a3138816667f29db68d7905b45306ff8053659310b4b0640f1aae66910d669",
+    "purpose": "Reader template for the four Carbon follow-ups.",
+    "execution_requirements": "Its matching build.py fills model output panels."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "five-pairs/base.html",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/five-pairs/base.html",
+    "source_sha256": "5e9985eb4095f629b5e3a9e9e27e663478913ef1db4902c66e2f4ac252b54381",
+    "purpose": "Four-task public reader used as input for the first matched-pair update.",
+    "execution_requirements": "Completed prior-stage public HTML input, preserved to reproduce the next reader update."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "five-pairs/build.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/five-pairs/build.py",
+    "source_sha256": "32f5ccae257188e4c4c4b80d5138d5d951e42af667d0cc6910cead3bace96019",
+    "purpose": "Add the fixed-layout paired model outputs, route and proof grades to the reader.",
+    "execution_requirements": "Uses base.html, archived outputs/results and the original fixed-bin-pairs/run.py for its ordinary task prompt. Original Markdown/MathML renderer uses markdown-it-py, mdit-py-plugins and latex2mathml."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "five-pairs/numerics.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/five-pairs/numerics.py",
+    "source_sha256": "5db2e73b9a9db9af13dace9a6c9921dbbdb5b9f23d34ebcb3c1d87927dedbbcc",
+    "purpose": "Verify all printed empty-leg sums and count unique and repeated routes.",
+    "execution_requirements": "Runs directly against the repository’s public archived trial outputs and route reference."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "five-pairs/package.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/five-pairs/package.py",
+    "source_sha256": "0a457cb9713dc8539ea918b50e391674b63e66f0daf971d2d7c91fe06532383e",
+    "purpose": "Package and validate the original first paired reader ZIP and cost receipts.",
+    "execution_requirements": "Uses the historical reader path, ten original SSE streams and the local spend ledger."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "five-pairs/qa.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/five-pairs/qa.py",
+    "source_sha256": "07a19f9d699df916998267855ed51fe919e8ded34bbd87390e39c4a0f50485b1",
+    "purpose": "Check the first paired reader including all ten answers.",
+    "execution_requirements": "Uses a local Apple Silicon Playwright Chromium headless shell and Python websockets. Opens the matching reader via a file URL with a temporary local browser profile, runs browser checks and writes QA images."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "five-pairs/review.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/five-pairs/review.py",
+    "source_sha256": "66d68bbb3d6fafc49960b6c42d3ffb5724736d4cebfb81087e10ccfcf886efce",
+    "purpose": "Produce the blind proof-review display by trial number.",
+    "execution_requirements": "Runs directly with the repository’s public trial text and matching scorer. Current Python may emit an escape-string warning."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "no-readable/base.html",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/no-readable/base.html",
+    "source_sha256": "350abd55354539423520ce7f8f898ac19db132f12e2df3de7fce8a7f572ff554",
+    "purpose": "Previous completed reader used for the exact-route test update.",
+    "execution_requirements": "Completed first-cohort public HTML input, preserved to reproduce the final fork reader."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "no-readable/build.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/no-readable/build.py",
+    "source_sha256": "569a54d1aa24bd9ac6ad4b27865c6d01d3fd9b7d0cd1b5b74e1a023708636324",
+    "purpose": "Add all ten exact-route replies, scores and sensitivity information.",
+    "execution_requirements": "Uses base.html and public no-readable results and answers. Original Markdown/MathML renderer uses markdown-it-py, mdit-py-plugins and latex2mathml."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "no-readable/qa.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/no-readable/qa.py",
+    "source_sha256": "b5d690d8ebb18495c9031d13f72dfa5146c63c56c0b345192c21dda7473b4614",
+    "purpose": "Check the final reader’s rendering, comparisons and text downloads.",
+    "execution_requirements": "Uses a local Apple Silicon Playwright Chromium headless shell and Python websockets. Opens the matching reader via a file URL with a temporary local browser profile, runs browser checks and writes QA images."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "no-readable/release.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/no-readable/release.py",
+    "source_sha256": "17691b6f9de4c0d5382192f581d3af89b49d1d9d61f46239f54220f5103c66d0",
+    "purpose": "Publish the standalone final HTML and single-member deflated ZIP.",
+    "execution_requirements": "Needs the staged final HTML, base.html and existing prior-stage HTML in a disposable export directory. The historical ZIP writer sets a creation timestamp."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "preview.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/preview.py",
+    "source_sha256": "9d6360084446f3fbbeda2d76ab1262c5caf80639cbcf809006db3196c783b657",
+    "purpose": "Build the early four-task reader preview.",
+    "execution_requirements": "Run from the original project root. Needs donor source logs, original Carbon response/SSE captures and the sample JSONLs. Original Markdown/MathML renderer uses markdown-it-py, mdit-py-plugins and latex2mathml."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "qa-preview.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/qa-preview.py",
+    "source_sha256": "80205fb23d98125824e23448a62718e9d293de3a1dc2b5897a8e825bfe30e17e",
+    "purpose": "Check the original reader preview.",
+    "execution_requirements": "Uses a local Apple Silicon Playwright Chromium headless shell and Python websockets. Opens the matching reader via a file URL with a temporary local browser profile, runs browser checks and writes QA images."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "qa.py",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/qa.py",
+    "source_sha256": "f9083e6b826c136c7cd05e7f9ecc076fb47f154d64865d50f3bdbcef895293b6",
+    "purpose": "Check the original reader’s browser behavior.",
+    "execution_requirements": "Uses a local Apple Silicon Playwright Chromium headless shell and Python websockets. Opens the matching reader via a file URL with a temporary local browser profile, runs browser checks and writes QA images."
+  },
+  {
+    "original_fork_workspace": "gemini-carbon-full-reader-20261121",
+    "original_path_within_workspace": "reader.template.html",
+    "archived_path": "historical-source/fork-workspace/gemini-carbon-full-reader-20261121/reader.template.html",
+    "source_sha256": "7b3cf671d1b22e0cd5bff9c7f4e05c71bc3ca2b9ae233f48e7b2f060a3ce295b",
+    "purpose": "Original four-task standalone reader template.",
+    "execution_requirements": "Build/preview supplies the rendered templates and JSON."
+  }
+]

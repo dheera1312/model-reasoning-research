@@ -1,0 +1,97 @@
+### 1. Problem Setup and Data
+
+The workspace lies on a 1D line (in metres), with the robot starting empty at $x_0 = 0$, the fragile bin at $B_F = -5$, and the sturdy bin at $B_S = +5$. The eight items are:
+
+| Item ID | Class | Target Bin | Pickup Coordinate $x_i$ (m) | $|x_i|$ (m) |
+| :--- | :--- | :---: | :---: | :---: |
+| **S1** | Sturdy | $+5$ | $-0.9$ | $0.9$ |
+| **F1** | Fragile | $-5$ | $-0.6$ | $0.6$ |
+| **S2** | Sturdy | $+5$ | $-0.3$ | $0.3$ |
+| **S3** | Sturdy | $+5$ | $-0.1$ | $0.1$ |
+| **F2** | Fragile | $-5$ | $+0.2$ | $0.2$ |
+| **F3** | Fragile | $-5$ | $+0.5$ | $0.5$ |
+| **S4** | Sturdy | $+5$ | $+0.7$ | $0.7$ |
+| **F4** | Fragile | $-5$ | $+0.9$ | $0.9$ |
+
+Note that the sum of absolute coordinates across all eight items is:
+$$\sum_{i=1}^{8} |x_i| = 0.9 + 0.6 + 0.3 + 0.1 + 0.2 + 0.5 + 0.7 + 0.9 = 4.2\text{ m},$$
+and the minimum distance from the origin among all items is uniquely achieved by **S3** with $|x_{\text{S3}}| = 0.1\text{ m}$.
+
+---
+
+### 2. Rigorous Tight Lower Bound for Every Feasible Order
+
+Let $\pi = (\pi_1, \pi_2, \dots, \pi_8)$ be any permutation of the eight items. For each item $i$, let $B_{c(i)} \in \{-5, +5\}$ denote the bin corresponding to its class. Because the task finishes at the eighth drop, the total empty travel $E(\pi)$ consists of exactly eight empty legs:
+1. The starting approach from $x_0 = 0$ to the first pickup $x_{\pi_1}$, with length $|x_{\pi_1} - 0| = |x_{\pi_1}|$.
+2. Seven inter-delivery return legs (for $m = 2, \dots, 8$), each going from the previous item's bin $B_{c(\pi_{m-1})} \in \{-5, +5\}$ to the next item's coordinate $x_{\pi_m}$, with length $|x_{\pi_m} - B_{c(\pi_{m-1})}|$.
+
+Thus, for any feasible order $\pi$:
+$$E(\pi) = |x_{\pi_1}| + \sum_{m=2}^{8} \bigl|x_{\pi_m} - B_{c(\pi_{m-1})}\bigr|.$$
+
+For every item $j$ and either bin $B \in \{-5, +5\}$, $|B| = 5$, so the reverse triangle inequality gives:
+$$|x_j - B| = |B - x_j| \ge |B| - |x_j| = 5 - |x_j|.$$
+
+Because $|x_j| < 5$ for all eight items, let us check when equality holds in $|x_j - B| = 5 - |x_j|$:
+* When departing from the fragile bin ($B = -5$): $|x_j - (-5)| = 5 + x_j$, which equals $5 - |x_j|$ if and only if $x_j \le 0$.
+* When departing from the sturdy bin ($B = +5$): $|x_j - 5| = 5 - x_j$, which equals $5 - |x_j|$ if and only if $x_j \ge 0$.
+
+Applying $|x_{\pi_m} - B_{c(\pi_{m-1})}| \ge 5 - |x_{\pi_m}|$ to each of the seven return legs ($m = 2, \dots, 8$):
+$$\begin{aligned}
+E(\pi) &\ge |x_{\pi_1}| + \sum_{m=2}^{8} \bigl(5 - |x_{\pi_m}|\bigr) \\
+&= 35 + |x_{\pi_1}| - \sum_{m=2}^{8} |x_{\pi_m}| \\
+&= 35 - \sum_{m=1}^{8} |x_{\pi_m}| + 2|x_{\pi_1}|.
+\end{aligned}$$
+
+Since $\pi$ is a permutation of the eight items, $\sum_{m=1}^{8} |x_{\pi_m}| = 4.2\text{ m}$ is invariant. Furthermore, because $|x_{\pi_1}| \ge \min_i |x_i| = 0.1\text{ m}$, we obtain for every feasible order $\pi$:
+$$E(\pi) \ge 35 - 4.2 + 2(0.1) = 30.8 + 0.2 = 31.0\text{ m}.$$
+
+Therefore, **$31.0\text{ m}$** is a strict mathematical lower bound on empty travel over all $8! = 40{,}320$ possible pickup sequences.
+
+---
+
+### 3. Construction of an Optimal Route and Why It Attains the Lower Bound
+
+From the inequalities above, a feasible order $\pi$ achieves $E(\pi) = 31.0\text{ m}$ if and only if all of the following optimality conditions hold simultaneously:
+1. **Optimal first pickup:** $|x_{\pi_1}| = 0.1\text{ m}$, so the route must start with $\pi_1 = \text{S3}$ ($x = -0.1$).
+2. **Optimal departures from $B_F = -5$:** Every remaining negative-coordinate item—namely $\{\text{S1}, \text{F1}, \text{S2}\}$—must be picked up immediately after a fragile delivery (from $-5$).
+3. **Optimal departures from $B_S = +5$:** Every remaining positive-coordinate item—namely $\{\text{F2}, \text{F3}, \text{S4}, \text{F4}\}$—must be picked up immediately after a sturdy delivery (from $+5$).
+
+Notice what these transitions represent as directed moves between the two bin states $\{F, S\}$:
+* After delivering $\pi_1 = \text{S3}$, the robot is at bin $S$ ($+5$).
+* From bin $S$ ($+5$), the four items $\{\text{S4}, \text{F2}, \text{F3}, \text{F4}\}$ provide one self-loop $S \to S$ (**S4**) and three cross-transitions $S \to F$ (**F2**, **F3**, **F4**).
+* From bin $F$ ($-5$), the three items $\{\text{F1}, \text{S1}, \text{S2}\}$ provide one self-loop $F \to F$ (**F1**) and two cross-transitions $F \to S$ (**S1**, **S2**).
+
+Starting at state $S$ after **S3**, we can traverse the self-loop at $S$, cross $S \to F$, traverse the self-loop at $F$, and then alternate $F \to S \to F \to S \to F$ to use every transition in a single valid sequence ending at $F$:
+$$\text{S3} \xrightarrow{S \to S} \text{S4} \xrightarrow{S \to F} \text{F2} \xrightarrow{F \to F} \text{F1} \xrightarrow{F \to S} \text{S1} \xrightarrow{S \to F} \text{F3} \xrightarrow{F \to S} \text{S2} \xrightarrow{S \to F} \text{F4}.$$
+
+Because **S3** has $|x_{\text{S3}}| = 0.1\text{ m}$, every negative item after **S3** is approached from $-5$, and every positive item is approached from $+5$, every inequality in the lower-bound derivation holds with exact equality.
+
+---
+
+### 4. Step-by-Step Verification of Empty Legs
+
+Below is the complete trace of empty travel legs (alongside the intervening deliveries to track robot position) for the route **S3, S4, F2, F1, S1, F3, S2, F4**:
+
+1. **Empty Leg 1 (Start $\to$ S3):** Move from $x = 0$ to $\text{S3}$ at $x = -0.1$.
+   * Empty distance: $|-0.1 - 0| = \mathbf{0.1\text{ m}}$. *(Deliver S3 to sturdy bin at $+5$.)*
+2. **Empty Leg 2 (Sturdy Bin $\to$ S4):** Move from $x = +5$ to $\text{S4}$ at $x = +0.7$.
+   * Empty distance: $|+0.7 - 5| = \mathbf{4.3\text{ m}}$. *(Deliver S4 to sturdy bin at $+5$.)*
+3. **Empty Leg 3 (Sturdy Bin $\to$ F2):** Move from $x = +5$ to $\text{F2}$ at $x = +0.2$.
+   * Empty distance: $|+0.2 - 5| = \mathbf{4.8\text{ m}}$. *(Deliver F2 to fragile bin at $-5$.)*
+4. **Empty Leg 4 (Fragile Bin $\to$ F1):** Move from $x = -5$ to $\text{F1}$ at $x = -0.6$.
+   * Empty distance: $|-0.6 - (-5)| = \mathbf{4.4\text{ m}}$. *(Deliver F1 to fragile bin at $-5$.)*
+5. **Empty Leg 5 (Fragile Bin $\to$ S1):** Move from $x = -5$ to $\text{S1}$ at $x = -0.9$.
+   * Empty distance: $|-0.9 - (-5)| = \mathbf{4.1\text{ m}}$. *(Deliver S1 to sturdy bin at $+5$.)*
+6. **Empty Leg 6 (Sturdy Bin $\to$ F3):** Move from $x = +5$ to $\text{F3}$ at $x = +0.5$.
+   * Empty distance: $|+0.5 - 5| = \mathbf{4.5\text{ m}}$. *(Deliver F3 to fragile bin at $-5$.)*
+7. **Empty Leg 7 (Fragile Bin $\to$ S2):** Move from $x = -5$ to $\text{S2}$ at $x = -0.3$.
+   * Empty distance: $|-0.3 - (-5)| = \mathbf{4.7\text{ m}}$. *(Deliver S2 to sturdy bin at $+5$.)*
+8. **Empty Leg 8 (Sturdy Bin $\to$ F4):** Move from $x = +5$ to $\text{F4}$ at $x = +0.9$.
+   * Empty distance: $|+0.9 - 5| = \mathbf{4.1\text{ m}}$. *(Deliver F4 to fragile bin at $-5$; task finishes.)*
+
+**Total Empty Travel:**
+$$0.1 + 4.3 + 4.8 + 4.4 + 4.1 + 4.5 + 4.7 + 4.1 = \mathbf{31.0\text{ m}},$$
+which matches the lower bound exactly.
+
+Final route: S3, S4, F2, F1, S1, F3, S2, F4
+Lower bound: 31.0 m

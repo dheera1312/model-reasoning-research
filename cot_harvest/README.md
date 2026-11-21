@@ -1,5 +1,7 @@
 # Single-call public-field collectors
 
+See the [full method guide](METHODS.md) for all 11 modes and the [two-fork source audit](../docs/method-coverage.md) for the historical code.
+
 `public_fields.collect_public` accepts an initialized OpenAI-compatible client, model identifier, task and mode. Each invocation submits one original task. A record includes the submitted prompt, returned model and response ID, UTC timestamps, call duration and same-call answer.
 
 | Mode | Endpoint | What is captured |

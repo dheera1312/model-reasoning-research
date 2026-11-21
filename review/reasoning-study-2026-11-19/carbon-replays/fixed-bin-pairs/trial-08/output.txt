@@ -1,0 +1,117 @@
+### 1. Problem Setup and Cost Structure
+
+The workspace lies on a 1D coordinate line (in metres) with the robot starting empty at $x_0 = 0$, the Fragile bin at $B_F = -5$, and the Sturdy bin at $B_S = +5$. All 8 items lie in the interval $[-0.9, +0.9] \subset (-5, +5)$:
+
+| Item ID | Class | Coordinate $x_i$ (m) | Target Bin | Distance from $B_F$ ($x_i + 5$) | Distance from $B_S$ ($5 - x_i$) |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **S1** | Sturdy | $-0.9$ | $+5$ | $4.1$ | $5.9$ |
+| **F1** | Fragile | $-0.6$ | $-5$ | $4.4$ | $5.6$ |
+| **S2** | Sturdy | $-0.3$ | $+5$ | $4.7$ | $5.3$ |
+| **S3** | Sturdy | $-0.1$ | $+5$ | $4.9$ | $5.1$ |
+| **F2** | Fragile | $+0.2$ | $-5$ | $5.2$ | $4.8$ |
+| **F3** | Fragile | $+0.5$ | $-5$ | $5.5$ | $4.5$ |
+| **S4** | Sturdy | $+0.7$ | $+5$ | $5.7$ | $4.3$ |
+| **F4** | Fragile | $+0.9$ | $-5$ | $5.9$ | $4.1$ |
+
+There are 4 Fragile items ($\{F1, F2, F3, F4\}$) and 4 Sturdy items ($\{S1, S2, S3, S4\}$). 
+
+Let a pickup order be a permutation $\pi = (\pi_1, \pi_2, \dots, \pi_8)$ of the 8 items. Because loaded deliveries go directly from $x_{\pi_k}$ to the item's required bin and the task ends immediately upon the 8th drop, the total empty travel $E(\pi)$ consists of the initial approach from $x = 0$ to $\pi_1$ plus 7 inter-delivery empty legs from the bin of $\pi_k$ to the pickup coordinate of $\pi_{k+1}$:
+$$E(\pi) = |x_{\pi_1} - 0| + \sum_{k=1}^{7} |B(\pi_k) - x_{\pi_{k+1}}|$$
+
+Because every item satisfies $-5 < x_i < +5$:
+* An empty leg leaving $B_F = -5$ to pick up item $j$ has length $|{-5} - x_j| = 5 + x_j$.
+* An empty leg leaving $B_S = +5$ to pick up item $j$ has length $|{+5} - x_j| = 5 - x_j$.
+
+---
+
+### 2. Rigorous Tight Lower Bound
+
+Consider any feasible pickup order $\pi = (\pi_1, \dots, \pi_8)$. Let $a = \pi_1$ denote the **first** item picked up, and let $z = \pi_8$ denote the **eighth** (last) item picked up.
+
+The 7 empty legs between deliveries originate at the target bins of the first 7 items, $\{\pi_1, \dots, \pi_7\} = \mathcal{I} \setminus \{z\}$, and terminate at the pickup coordinates of the last 7 items, $\{\pi_2, \dots, \pi_8\} = \mathcal{I} \setminus \{a\}$, where $\mathcal{I}$ is the set of all 8 items.
+
+We partition all feasible permutations into two exhaustive cases according to the class of the final item $z = \pi_8$:
+
+#### Case 1: The final item $z$ is Fragile ($z \in \{F1, F2, F3, F4\}$)
+If $z$ is Fragile, then among the first 7 items $\mathcal{I} \setminus \{z\}$, there are **3 Fragile items** and **4 Sturdy items**. Consequently, among the 7 inter-delivery empty legs:
+* Exactly 3 legs originate from $B_F = -5$ (each costing $5 + x_j$).
+* Exactly 4 legs originate from $B_S = +5$ (each costing $5 - x_j$).
+
+Let $P_F \subset \mathcal{I} \setminus \{a\}$ be the subset of 3 items picked up immediately after a drop at $B_F$, and let $P_S = (\mathcal{I} \setminus \{a\}) \setminus P_F$ be the subset of 4 items picked up immediately after a drop at $B_S$. Using $5 - x_j = (5 + x_j) - 2x_j$ or rewriting symmetrically around $0$:
+$$E(\pi) = |x_a| + \sum_{j \in P_F} (5 + x_j) + \sum_{j \in P_S} (5 - x_j) = 35 + |x_a| + \sum_{j \in P_F} x_j - \sum_{j \in P_S} x_j$$
+
+Let $X_{\text{all}} = \sum_{i \in \mathcal{I}} x_i$ be the sum of all 8 item coordinates:
+$$X_{\text{all}} = (-0.9) + (-0.6) + (-0.3) + (-0.1) + 0.2 + 0.5 + 0.7 + 0.9 = +0.4\text{ m}$$
+Since $P_F \cup P_S = \mathcal{I} \setminus \{a\}$ are disjoint, $\sum_{j \in P_S} x_j = X_{\text{all}} - x_a - \sum_{j \in P_F} x_j = 0.4 - x_a - \sum_{j \in P_F} x_j$. Substituting this into $E(\pi)$ gives an exact identity for any Case 1 tour:
+$$E(\pi) = 34.6 + |x_a| + x_a + 2 \sum_{j \in P_F} x_j$$
+
+Now we bound the variable terms from below across all choices of $a \in \mathcal{I}$ and 3-element subsets $P_F \subset \mathcal{I} \setminus \{a\}$:
+1. **Subcase 1a ($x_a < 0$, so $a \in \{S1, F1, S2, S3\}$):** Here $|x_a| + x_a = 0$. However, because $a$ is one of the 4 negative-coordinate items, at most 3 of the negative-coordinate items remain in $\mathcal{I} \setminus \{a\}$. The minimum possible sum of 3 elements from $\mathcal{I} \setminus \{a\}$ occurs when $a = S3$ ($x_a = -0.1$), leaving $P_F = \{S1, F1, S2\}$ with sum $(-0.9) + (-0.6) + (-0.3) = -1.8$. Thus:
+   $$E(\pi) \ge 34.6 + 0 + 2(-1.8) = 31.0\text{ m}$$
+   *(Note: Any other choice of $a$ with $x_a < 0$ removes a strictly more negative item from $P_F$, increasing $2\sum_{j \in P_F} x_j$ and yielding a strictly larger bound: $31.4\text{ m}$ for $a=S2$, $32.0\text{ m}$ for $a=F1$, and $32.6\text{ m}$ for $a=S1$.)*
+2. **Subcase 1b ($x_a > 0$, so $a \in \{F2, F3, S4, F4\}$):** Here $|x_a| + x_a = 2x_a \ge 2(0.2) = 0.4$ (minimized at $a = F2$). Meanwhile, the 3 smallest coordinates anywhere in $\mathcal{I}$ are $\{S1, F1, S2\}$, summing to $-1.8$. Thus:
+   $$E(\pi) \ge 34.6 + 2(0.2) + 2(-1.8) = 31.4\text{ m}$$
+
+Therefore, every permutation in Case 1 satisfies $E(\pi) \ge 31.0\text{ m}$.
+
+#### Case 2: The final item $z$ is Sturdy ($z \in \{S1, S2, S3, S4\}$)
+If $z$ is Sturdy, then among the first 7 items $\mathcal{I} \setminus \{z\}$, there are **4 Fragile items** and **3 Sturdy items**. Thus, among the 7 inter-delivery empty legs:
+* Exactly 4 legs originate from $B_F = -5$ (set $P_F$ of size 4).
+* Exactly 3 legs originate from $B_S = +5$ (set $P_S$ of size 3).
+
+Using $\sum_{j \in P_S} x_j = 0.4 - x_a - \sum_{j \in P_F} x_j$ in the exact same way yields the exact identity for any Case 2 tour:
+$$E(\pi) = 35 + |x_a| + \sum_{j \in P_F} x_j - \sum_{j \in P_S} x_j = 34.6 + |x_a| + x_a + 2 \sum_{j \in P_F} x_j$$
+where $P_F \subset \mathcal{I} \setminus \{a\}$ now has size $|P_F| = 4$. We bound this across all $a \in \mathcal{I}$:
+1. **Subcase 2a ($x_a > 0$, so $a \in \{F2, F3, S4, F4\}$):** Here $|x_a| + x_a = 2x_a \ge 2(0.2) = 0.4$ (minimized at $a = F2$). The 4 smallest coordinates in $\mathcal{I}$ are $\{S1, F1, S2, S3\}$, with sum $(-0.9) + (-0.6) + (-0.3) + (-0.1) = -1.9$. Thus:
+   $$E(\pi) \ge 34.6 + 0.4 + 2(-1.9) = 31.2\text{ m}$$
+2. **Subcase 2b ($x_a < 0$, so $a \in \{S1, F1, S2, S3\}$):** Here $|x_a| + x_a = 0$. Because $a$ removes one of the 4 negative items from $\mathcal{I} \setminus \{a\}$, any 4-element subset $P_F \subset \mathcal{I} \setminus \{a\}$ can include at most the 3 remaining negative items plus at least one positive item ($\ge +0.2$). The smallest possible sum for $P_F$ occurs when $a = S3$ ($-0.1$) and $P_F = \{S1, F1, S2, F2\}$, giving $\sum_{j \in P_F} x_j = (-0.9) + (-0.6) + (-0.3) + 0.2 = -1.6$. Thus:
+   $$E(\pi) \ge 34.6 + 0 + 2(-1.6) = 31.4\text{ m}$$
+
+Therefore, every permutation in Case 2 satisfies $E(\pi) \ge 31.2\text{ m}$.
+
+Combining Case 1 and Case 2 proves that **for every feasible pickup order $\pi$**,
+$$E(\pi) \ge 31.0\text{ m}$$
+
+---
+
+### 3. Attainment of the Lower Bound and Optimal Tour Construction
+
+From the Case 1a proof above, a tour $\pi$ achieves $E(\pi) = 31.0\text{ m}$ if and only if it simultaneously satisfies all three optimality conditions:
+1. **First item:** $a = \pi_1 = S3$ ($x_{S3} = -0.1$), so $|x_a| + x_a = 0$ without sacrificing any of the three leftmost items.
+2. **Final item:** $z = \pi_8 \in \{F2, F3, F4\}$ (a Fragile item, putting us in Case 1, and distinct from $F1$ since $F1$ must be in $P_F$).
+3. **Bin-departure partition:** Every drop at $B_F = -5$ (excluding the 8th drop) is followed by picking up an item in $P_F = \{S1, F1, S2\}$, and every drop at $B_S = +5$ is followed by picking up an item in $P_S = \{F2, F3, S4, F4\}$.
+
+Let us check that these transitions connect into a single valid 8-item tour starting at $S3$:
+* Start at $x = 0$, go to **S3** ($-0.1$), deliver to $B_S$ ($+5$).
+* From $B_S$, pick from $P_S$: choose **S4** ($+0.7$), deliver to $B_S$ ($+5$). *(Self-loop at $B_S$)*
+* From $B_S$, pick from $P_S$: choose **F4** ($+0.9$), deliver to $B_F$ ($-5$). *(Crosses from $B_S$ to $B_F$)*
+* From $B_F$, pick from $P_F$: choose **F1** ($-0.6$), deliver to $B_F$ ($-5$). *(Self-loop at $B_F$)*
+* From $B_F$, pick from $P_F$: choose **S1** ($-0.9$), deliver to $B_S$ ($+5$). *(Crosses from $B_F$ to $B_S$)*
+* From $B_S$, pick from $P_S$: choose **F3** ($+0.5$), deliver to $B_F$ ($-5$). *(Crosses from $B_S$ to $B_F$)*
+* From $B_F$, pick from $P_F$: choose **S2** ($-0.3$), deliver to $B_S$ ($+5$). *(Crosses from $B_F$ to $B_S$)*
+* From $B_S$, pick the last remaining item from $P_S$: choose **F2** ($+0.2$), deliver to $B_F$ ($-5$). *(8th drop; task finishes)*
+
+Every single optimality condition is satisfied without conflict: $\pi_1 = S3$, $\pi_8 = F2$ (Fragile), the 3 departures from $B_F$ visit $\{F1, S1, S2\} = P_F$, and the 4 departures from $B_S$ visit $\{S4, F4, F3, F2\} = P_S$.
+
+---
+
+### 4. Verification of Empty Legs for the Final Order
+
+For the order **S3, S4, F4, F1, S1, F3, S2, F2**, the 8 empty legs (1 starting approach + 7 inter-delivery legs) are:
+
+1. **Start ($0$) $\to$ S3 ($-0.1$):** $|{-0.1} - 0| = 0.1\text{ m}$ *(S3 dropped at $B_S = +5$)*
+2. **$B_S$ ($+5$) $\to$ S4 ($+0.7$):** $|0.7 - 5| = 4.3\text{ m}$ *(S4 dropped at $B_S = +5$)*
+3. **$B_S$ ($+5$) $\to$ F4 ($+0.9$):** $|0.9 - 5| = 4.1\text{ m}$ *(F4 dropped at $B_F = -5$)*
+4. **$B_F$ ($-5$) $\to$ F1 ($-0.6$):** $|{-0.6} - (-5)| = 4.4\text{ m}$ *(F1 dropped at $B_F = -5$)*
+5. **$B_F$ ($-5$) $\to$ S1 ($-0.9$):** $|{-0.9} - (-5)| = 4.1\text{ m}$ *(S1 dropped at $B_S = +5$)*
+6. **$B_S$ ($+5$) $\to$ F3 ($+0.5$):** $|0.5 - 5| = 4.5\text{ m}$ *(F3 dropped at $B_F = -5$)*
+7. **$B_F$ ($-5$) $\to$ S2 ($-0.3$):** $|{-0.3} - (-5)| = 4.7\text{ m}$ *(S2 dropped at $B_S = +5$)*
+8. **$B_S$ ($+5$) $\to$ F2 ($+0.2$):** $|0.2 - 5| = 4.8\text{ m}$ *(F2 dropped at $B_F = -5$; task complete)*
+
+**Total Empty Travel:**
+$$0.1 + 4.3 + 4.1 + 4.4 + 4.1 + 4.5 + 4.7 + 4.8 = 31.0\text{ m}$$
+
+This matches the lower bound of $31.0\text{ m}$ exactly, proving both that the lower bound is tight and that the pickup order is globally optimal.
+
+Final route: S3, S4, F4, F1, S1, F3, S2, F2
+Lower bound: 31.0 m

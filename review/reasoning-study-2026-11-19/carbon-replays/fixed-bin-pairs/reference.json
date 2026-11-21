@@ -1,0 +1,16 @@
+{
+  "coords_tenths": {
+    "S1": -9,
+    "F1": -6,
+    "S2": -3,
+    "S3": -1,
+    "F2": 2,
+    "F3": 5,
+    "S4": 7,
+    "F4": 9
+  },
+  "minimum_tenths": 310,
+  "minimizers": 108,
+  "orders": 40320,
+  "lower_bound_tenths": 310
+}

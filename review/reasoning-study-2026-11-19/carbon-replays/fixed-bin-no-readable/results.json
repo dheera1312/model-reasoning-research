@@ -1,0 +1,228 @@
+{
+  "target": [
+    "S3",
+    "S4",
+    "F4",
+    "F1",
+    "S1",
+    "F3",
+    "S2",
+    "F2"
+  ],
+  "both_returned_route": {
+    "pairs": 4,
+    "with": 2,
+    "without": 1
+  },
+  "counts": {
+    "with": {
+      "exact": 2,
+      "optimal": 4
+    },
+    "without": {
+      "exact": 1,
+      "optimal": 5
+    }
+  },
+  "paired_exact": {
+    "with_only": 2,
+    "without_only": 1,
+    "both": 0,
+    "neither": 2
+  },
+  "paired_two_sided_p": 1,
+  "total_usd": "0.8962470",
+  "pairs": [
+    {
+      "pair": 1,
+      "seed_requested": 10871,
+      "with": {
+        "route": [],
+        "final_line": "",
+        "exact": false,
+        "optimal": false,
+        "empty_m": null,
+        "chars": 0,
+        "finish": "length"
+      },
+      "without": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "final_line": "S3, S4, F2, F1, S1, F3, S2, F4",
+        "exact": false,
+        "optimal": true,
+        "empty_m": 31.0,
+        "chars": 10459,
+        "finish": "stop"
+      }
+    },
+    {
+      "pair": 2,
+      "seed_requested": 29437,
+      "with": {
+        "route": [
+          "S3",
+          "S4",
+          "F4",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F2"
+        ],
+        "final_line": "S3, S4, F4, F1, S1, F3, S2, F2",
+        "exact": true,
+        "optimal": true,
+        "empty_m": 31.0,
+        "chars": 10146,
+        "finish": "stop"
+      },
+      "without": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "final_line": "S3, S4, F2, F1, S1, F3, S2, F4",
+        "exact": false,
+        "optimal": true,
+        "empty_m": 31.0,
+        "chars": 26273,
+        "finish": "stop"
+      }
+    },
+    {
+      "pair": 3,
+      "seed_requested": 47251,
+      "with": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "final_line": "S3, S4, F2, F1, S1, F3, S2, F4",
+        "exact": false,
+        "optimal": true,
+        "empty_m": 31.0,
+        "chars": 7014,
+        "finish": "stop"
+      },
+      "without": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "final_line": "S3, S4, F2, F1, S1, F3, S2, F4",
+        "exact": false,
+        "optimal": true,
+        "empty_m": 31.0,
+        "chars": 9645,
+        "finish": "stop"
+      }
+    },
+    {
+      "pair": 4,
+      "seed_requested": 65063,
+      "with": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "final_line": "S3, S4, F2, F1, S1, F3, S2, F4",
+        "exact": false,
+        "optimal": true,
+        "empty_m": 31.0,
+        "chars": 6622,
+        "finish": "stop"
+      },
+      "without": {
+        "route": [
+          "S3",
+          "S4",
+          "F4",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F2"
+        ],
+        "final_line": "S3, S4, F4, F1, S1, F3, S2, F2",
+        "exact": true,
+        "optimal": true,
+        "empty_m": 31.0,
+        "chars": 10033,
+        "finish": "stop"
+      }
+    },
+    {
+      "pair": 5,
+      "seed_requested": 83911,
+      "with": {
+        "route": [
+          "S3",
+          "S4",
+          "F4",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F2"
+        ],
+        "final_line": "S3, S4, F4, F1, S1, F3, S2, F2",
+        "exact": true,
+        "optimal": true,
+        "empty_m": 31.0,
+        "chars": 8246,
+        "finish": "stop"
+      },
+      "without": {
+        "route": [
+          "S3",
+          "S4",
+          "F2",
+          "F1",
+          "S1",
+          "F3",
+          "S2",
+          "F4"
+        ],
+        "final_line": "S3, S4, F2, F1, S1, F3, S2, F4",
+        "exact": false,
+        "optimal": true,
+        "empty_m": 31.0,
+        "chars": 9710,
+        "finish": "stop"
+      }
+    }
+  ]
+}

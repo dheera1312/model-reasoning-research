@@ -1,0 +1,12 @@
+{
+  "donor_id": "gen-1795072006-bx91Gh2CwWXEWhmViIz2",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google",
+  "id": "gen-1795224205-envBeH30ryjgNZuC5p9q",
+  "finish": "stop",
+  "request_sha256": "145dbcafb597fcbe111f3ceef575782ab871dd7ae9caff64d29eea727dce79dd",
+  "stream_sha256": "cdf78dfa265e317b21ee6b13b440dead9a315e619af8cc652c1569a6c644dd25",
+  "output_sha256": "9611e7a6bfee67f884f6b24be5f8e3c39fd1871f86e57eea7263a947c17f13d5",
+  "chars": 16641,
+  "cost_usd": "0.057608"
+}

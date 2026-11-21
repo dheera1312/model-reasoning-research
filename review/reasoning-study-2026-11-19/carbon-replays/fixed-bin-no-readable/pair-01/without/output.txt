@@ -1,0 +1,133 @@
+### 1. Problem Setup and Coordinate Analysis
+
+All locations lie on a 1D line (in metres), with the robot starting empty at $x_0 = 0$, the fragile bin at $B_F = -5$, and the sturdy bin at $B_S = +5$. There are 4 sturdy items ($S$) and 4 fragile items ($F$), all lying exclusively inside the interval $[-5, +5]$:
+
+| Item ID | Class | Coordinate $x_i$ (m) | Distance from $x=0$: $\|x_i\|$ (m) | Distance from $B_F(-5)$: $x_i + 5$ (m) | Distance from $B_S(+5)$: $5 - x_i$ (m) |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **S1** | Sturdy ($S$) | $-0.9$ | $0.9$ | $4.1$ | $5.9$ |
+| **F1** | Fragile ($F$) | $-0.6$ | $0.6$ | $4.4$ | $5.6$ |
+| **S2** | Sturdy ($S$) | $-0.3$ | $0.3$ | $4.7$ | $5.3$ |
+| **S3** | Sturdy ($S$) | $-0.1$ | $0.1$ | $4.9$ | $5.1$ |
+| **F2** | Fragile ($F$) | $+0.2$ | $0.2$ | $5.2$ | $4.8$ |
+| **F3** | Fragile ($F$) | $+0.5$ | $0.5$ | $5.5$ | $4.5$ |
+| **S4** | Sturdy ($S$) | $+0.7$ | $0.7$ | $5.7$ | $4.3$ |
+| **F4** | Fragile ($F$) | $+0.9$ | $0.9$ | $5.9$ | $4.1$ |
+
+*(Note: Loaded travel is fixed regardless of pickup order: $\sum_{i \in F}(x_i+5) + \sum_{i \in S}(5-x_i) = (4.4+5.2+5.5+5.9) + (5.9+5.3+5.1+4.3) = 21.0 + 20.6 = 41.6\text{ m}$.)*
+
+---
+
+### 2. Algebraic Decomposition of Total Empty Travel
+
+Let $\pi = (\pi_1, \pi_2, \dots, \pi_8)$ be any feasible permutation of the 8 items. Each item $\pi_k$ is approached empty exactly once:
+* $\pi_1$ is approached from the starting position $x_0 = 0$, incurring empty distance $|x_{\pi_1}|$.
+* For each $k \in \{1, \dots, 7\}$, after dropping item $\pi_k$ at its designated bin, the robot travels empty from that bin to $x_{\pi_{k+1}}$. Because every item coordinate satisfies $-5 < x_i < 5$:
+  * If $\pi_k$ is **Fragile** ($B_F = -5$), the empty leg to $\pi_{k+1}$ has length $|x_{\pi_{k+1}} - (-5)| = 5 + x_{\pi_{k+1}}$.
+  * If $\pi_k$ is **Sturdy** ($B_S = +5$), the empty leg to $\pi_{k+1}$ has length $|5 - x_{\pi_{k+1}}| = 5 - x_{\pi_{k+1}}$.
+* Item $\pi_8$ is dropped at its bin and the task finishes immediately (no subsequent empty leg).
+
+Partition the 7 items $\{\pi_2, \dots, \pi_8\}$ into two disjoint subsets based on the bin from which they are approached:
+* $A_F$: the set of items immediately following a Fragile drop (approached from $B_F = -5$).
+* $A_S$: the set of items immediately following a Sturdy drop (approached from $B_S = +5$).
+
+Since there are 4 Fragile items and 4 Sturdy items in total, the class of the final item $\pi_8$ determines the exact sizes of $A_F$ and $A_S$ (which represent the exits of $\pi_1, \dots, \pi_7$):
+* **Case 1 ($\pi_8$ is Fragile):** Among $\{\pi_1, \dots, \pi_7\}$, there are 3 Fragile items and 4 Sturdy items, so $|A_F| = 3$ and $|A_S| = 4$.
+* **Case 2 ($\pi_8$ is Sturdy):** Among $\{\pi_1, \dots, \pi_7\}$, there are 4 Fragile items and 3 Sturdy items, so $|A_F| = 4$ and $|A_S| = 3$.
+
+In either case, $|A_F| + |A_S| = 7$, so the total empty travel $E(\pi)$ is:
+$$E(\pi) = |x_{\pi_1}| + \sum_{j \in A_F} (5 + x_j) + \sum_{j \in A_S} (5 - x_j) = 35 + |x_{\pi_1}| + \sum_{j \in A_F} x_j - \sum_{j \in A_S} x_j$$
+
+---
+
+### 3. Rigorous Tight Lower Bound for Every Feasible Order
+
+We can rewrite $\sum_{j \in A_F} x_j - \sum_{j \in A_S} x_j$ using the invariant sum of all 8 coordinates:
+$$X_{\text{all}} = \sum_{i=1}^8 x_i = (-0.9) + (-0.6) + (-0.3) + (-0.1) + 0.2 + 0.5 + 0.7 + 0.9 = +0.4\text{ m}$$
+
+Since $\{\pi_1\} \cup A_F \cup A_S$ partitions all 8 items, $\sum_{j \in A_S} x_j = X_{\text{all}} - x_{\pi_1} - \sum_{j \in A_F} x_j$. Substituting this into $E(\pi)$ gives an exact identity valid for every feasible permutation:
+$$E(\pi) = 35 - X_{\text{all}} + \bigl(|x_{\pi_1}| + x_{\pi_1}\bigr) + 2 \sum_{j \in A_F} x_j = 34.6 + \bigl(|x_{\pi_1}| + x_{\pi_1}\bigr) + 2 \sum_{j \in A_F} x_j$$
+
+Alternatively, eliminating $A_F$ via $\sum_{j \in A_F} x_j = X_{\text{all}} - x_{\pi_1} - \sum_{j \in A_S} x_j$ gives the symmetric form:
+$$E(\pi) = 35 + X_{\text{all}} + \bigl(|x_{\pi_1}| - x_{\pi_1}\bigr) - 2 \sum_{j \in A_S} x_j = 35.4 + \bigl(|x_{\pi_1}| - x_{\pi_1}\bigr) - 2 \sum_{j \in A_S} x_j$$
+
+Now we bound both cases across all permutations $\pi$:
+
+1. **Case 1 ($\pi_8 \in F$, so $|A_F| = 3$ and $\pi_1 \notin A_F$):**
+   Use $E(\pi) = 34.6 + (|x_{\pi_1}| + x_{\pi_1}) + 2 \sum_{j \in A_F} x_j$.
+   * **Subcase 1a ($x_{\pi_1} < 0$):** Then $\pi_1 \in \{\text{S1}, \text{F1}, \text{S2}, \text{S3}\}$, so $|x_{\pi_1}| + x_{\pi_1} = 0$. Because $A_F$ consists of 3 distinct items chosen from the remaining 7 items (which excludes $\pi_1$), $\sum_{j \in A_F} x_j$ cannot be smaller than the sum of the 3 smallest coordinates excluding $x_{\pi_1}$. That sum is minimized when we exclude the *largest* negative coordinate, $x_{\pi_1} = -0.1$ ($\pi_1 = \text{S3}$), leaving $A_F = \{\text{S1}, \text{F1}, \text{S2}\}$ with coordinates $\{-0.9, -0.6, -0.3\}$:
+     $$\sum_{j \in A_F} x_j \ge (-0.9) + (-0.6) + (-0.3) = -1.8\text{ m}$$
+     Therefore:
+     $$E(\pi) \ge 34.6 + 0 + 2(-1.8) = 31.0\text{ m}$$
+   * **Subcase 1b ($x_{\pi_1} > 0$):** The smallest positive coordinate is $x_{\pi_1} = +0.2$ ($\pi_1 = \text{F2}$), so $|x_{\pi_1}| + x_{\pi_1} = 2x_{\pi_1} \ge 0.4\text{ m}$. Meanwhile, the 3 smallest coordinates among all 8 items are $\{-0.9, -0.6, -0.3\}$, summing to $-1.8\text{ m}$, so $\sum_{j \in A_F} x_j \ge -1.8\text{ m}$. Therefore:
+     $$E(\pi) \ge 34.6 + 0.4 + 2(-1.8) = 31.4\text{ m} > 31.0\text{ m}$$
+
+2. **Case 2 ($\pi_8 \in S$, so $|A_S| = 3$ and $\pi_1 \notin A_S$):**
+   Use $E(\pi) = 35.4 + (|x_{\pi_1}| - x_{\pi_1}) - 2 \sum_{j \in A_S} x_j$.
+   * **Subcase 2a ($x_{\pi_1} > 0$):** Then $|x_{\pi_1}| - x_{\pi_1} = 0$. Since $\pi_1$ is one of the 4 positive items $\{+0.2, +0.5, +0.7, +0.9\}$ and $\pi_1 \notin A_S$, the sum $\sum_{j \in A_S} x_j$ of 3 remaining items is at most the sum of the 3 largest positive coordinates $\{+0.5, +0.7, +0.9\}$ (attained when $\pi_1 = \text{F2}$ at $+0.2$):
+     $$\sum_{j \in A_S} x_j \le 0.5 + 0.7 + 0.9 = +2.1\text{ m}$$
+     Therefore:
+     $$E(\pi) \ge 35.4 + 0 - 2(2.1) = 31.2\text{ m} > 31.0\text{ m}$$
+   * **Subcase 2b ($x_{\pi_1} < 0$):** The largest negative coordinate is $x_{\pi_1} = -0.1$, so $|x_{\pi_1}| - x_{\pi_1} = -2x_{\pi_1} \ge 0.2\text{ m}$, while $\sum_{j \in A_S} x_j \le 0.5 + 0.7 + 0.9 = +2.1\text{ m}$. Therefore:
+     $$E(\pi) \ge 35.4 + 0.2 - 2(2.1) = 31.4\text{ m} > 31.0\text{ m}$$
+
+Combining all exhaustive cases proves that for **every** feasible pickup order $\pi$:
+$$E(\pi) \ge 31.0\text{ m}$$
+
+---
+
+### 4. Constructing an Optimal Order Attaining the Lower Bound
+
+From Subcase 1a, a route attains the exact $31.0\text{ m}$ lower bound if and only if it simultaneously satisfies:
+1. $\pi_1 = \text{S3}$ ($x_{\pi_1} = -0.1$),
+2. $\pi_8 \in F$ (the 8th item is Fragile),
+3. $A_F = \{\text{S1}, \text{F1}, \text{S2}\}$ (the 3 items picked immediately after Fragile drops are the 3 leftmost remaining items), and consequently
+4. $A_S = \{\text{F2}, \text{F3}, \text{S4}, \text{F4}\}$ (the 4 items picked immediately after Sturdy drops are the 4 rightmost items).
+
+Viewing transitions between bins $\{B_F, B_S\}$ as a directed multigraph where each item $j \in A_X$ of class $Y$ is a directed edge $X \to Y$:
+* Items in $A_F = \{\text{S1}, \text{F1}, \text{S2}\}$ provide 1 self-loop $F \to F$ ($\text{F1}$) and 2 cross-edges $F \to S$ ($\text{S1}, \text{S2}$).
+* Items in $A_S = \{\text{F2}, \text{F3}, \text{S4}, \text{F4}\}$ provide 1 self-loop $S \to S$ ($\text{S4}$) and 3 cross-edges $S \to F$ ($\text{F2}, \text{F3}, \text{F4}$).
+
+Starting at $\pi_1 = \text{S3}$, the robot first arrives at $B_S$. We need an Eulerian path of length 7 through the bin graph starting at $S$ and ending at $F$:
+* Out-degrees minus in-degrees: at $S$, $\text{out}(S) - \text{in}(S) = 4 - 2 = +2$? Wait: let us check degrees!
+  * Edges leaving $S$ ($A_S$): one $S \to S$ ($\text{S4}$) and three $S \to F$ ($\text{F2}, \text{F3}, \text{F4}$) $\implies \text{out}(S) = 4$.
+  * Edges entering $S$: one $S \to S$ ($\text{S4}$) and two $F \to S$ ($\text{S1}, \text{S2}$) $\implies \text{in}(S) = 3$.
+  * Thus $\text{out}(S) - \text{in}(S) = 4 - 3 = +1$.
+  * At $F$: edges leaving $F$ ($A_F$) are one $F \to F$ ($\text{F1}$) and two $F \to S$ ($\text{S1}, \text{S2}$) $\implies \text{out}(F) = 3$. Edges entering $F$ are one $F \to F$ ($\text{F1}$) and three $S \to F$ ($\text{F2}, \text{F3}, \text{F4}$) $\implies \text{in}(F) = 4$. Thus $\text{out}(F) - \text{in}(F) = 3 - 4 = -1$.
+* Both vertices $S$ and $F$ are connected and satisfy the exact Eulerian path condition from $S$ to $F$!
+
+One explicit valid walk from $S$ to $F$ is:
+$$S \xrightarrow{\text{S4}} S \xrightarrow{\text{F2}} F \xrightarrow{\text{F1}} F \xrightarrow{\text{S1}} S \xrightarrow{\text{F3}} F \xrightarrow{\text{S2}} S \xrightarrow{\text{F4}} F$$
+
+Prepending $\pi_1 = \text{S3}$ yields the complete 8-item pickup sequence:
+$$\mathbf{S3 \to S4 \to F2 \to F1 \to S1 \to F3 \to S2 \to F4}$$
+
+---
+
+### 5. Step-by-Step Verification of Empty Legs
+
+Below is every empty leg for the order **S3, S4, F2, F1, S1, F3, S2, F4** (alongside the intervening deliveries for full clarity):
+
+1. **Start to S3:** $x = 0 \to x = -0.1$
+   * Empty leg 1: $|-0.1 - 0| = \mathbf{0.1\text{ m}}$ *(then carry S3 to $B_S = +5$)*
+2. **$B_S$ to S4:** $x = +5 \to x = +0.7$
+   * Empty leg 2: $|0.7 - 5| = \mathbf{4.3\text{ m}}$ *(then carry S4 to $B_S = +5$)*
+3. **$B_S$ to F2:** $x = +5 \to x = +0.2$
+   * Empty leg 3: $|0.2 - 5| = \mathbf{4.8\text{ m}}$ *(then carry F2 to $B_F = -5$)*
+4. **$B_F$ to F1:** $x = -5 \to x = -0.6$
+   * Empty leg 4: $|-0.6 - (-5)| = \mathbf{4.4\text{ m}}$ *(then carry F1 to $B_F = -5$)*
+5. **$B_F$ to S1:** $x = -5 \to x = -0.9$
+   * Empty leg 5: $|-0.9 - (-5)| = \mathbf{4.1\text{ m}}$ *(then carry S1 to $B_S = +5$)*
+6. **$B_S$ to F3:** $x = +5 \to x = +0.5$
+   * Empty leg 6: $|0.5 - 5| = \mathbf{4.5\text{ m}}$ *(then carry F3 to $B_F = -5$)*
+7. **$B_F$ to S2:** $x = -5 \to x = -0.3$
+   * Empty leg 7: $|-0.3 - (-5)| = \mathbf{4.7\text{ m}}$ *(then carry S2 to $B_S = +5$)*
+8. **$B_S$ to F4:** $x = +5 \to x = +0.9$
+   * Empty leg 8: $|0.9 - 5| = \mathbf{4.1\text{ m}}$ *(then carry F4 to $B_F = -5$; task finishes at 8th drop)*
+
+**Sum of empty legs:**
+$$0.1 + 4.3 + 4.8 + 4.4 + 4.1 + 4.5 + 4.7 + 4.1 = \mathbf{31.0\text{ m}}$$
+
+Because this feasible route achieves $31.0\text{ m}$—matching the universal lower bound proven in Section 3—the bound is tight and the route is globally optimal.
+
+Final route: S3, S4, F2, F1, S1, F3, S2, F4
+Lower bound: 31.0 m

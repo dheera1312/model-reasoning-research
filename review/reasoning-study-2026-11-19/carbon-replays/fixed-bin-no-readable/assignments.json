@@ -1,0 +1,42 @@
+[
+  {
+    "pair": 1,
+    "seed": 10871,
+    "arms": [
+      "with",
+      "without"
+    ]
+  },
+  {
+    "pair": 2,
+    "seed": 29437,
+    "arms": [
+      "with",
+      "without"
+    ]
+  },
+  {
+    "pair": 3,
+    "seed": 47251,
+    "arms": [
+      "with",
+      "without"
+    ]
+  },
+  {
+    "pair": 4,
+    "seed": 65063,
+    "arms": [
+      "without",
+      "with"
+    ]
+  },
+  {
+    "pair": 5,
+    "seed": 83911,
+    "arms": [
+      "without",
+      "with"
+    ]
+  }
+]

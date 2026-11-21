@@ -1,0 +1,167 @@
+### 1. Problem Scope: Given Facts vs. Engineering Assumptions
+
+To design a sequence planner for the table-clearing task, we must first separate the fixed constraints of the prompt from the operational assumptions required to build and test a physical robotics solution.
+
+**Facts Given in the Task:**
+* **Item Count and Classification:** Exactly $N = 8$ items sit on a table, and each item belongs to one of two classes: Fragile ($F$) or Sturdy ($S$).
+* **Payload Capacity:** The robot has a unit-capacity gripper ($C = 1$); it cannot carry multiple items simultaneously or stage items on its chassis.
+* **Room Geometry:** The two target drop-off bins ($B_F$ and $B_S$) are located on opposite sides of the room, meaning the table sits between them.
+
+**Additional Engineering Assumptions:**
+* **Full Prior Observability:** An overhead or onboard vision system localizes all 8 items at $t = 0$, providing pick coordinates $I_i = (x_i, y_i)$ and class labels $c(i) \in \{F, S\}$ before motion begins.
+* **Known Start and Termination Boundary Conditions:** The robot begins at a known initial pose $P_0$ and completes its task either immediately upon dropping the 8th item into its bin ($T_{\text{end}} = 0$) or upon returning to a home charging dock $P_{\text{end}}$.
+* **Time-Invariant Loaded Kinematics:** Carrying a fragile item may require lower velocity and acceleration limits to prevent slip or breakage, whereas unloaded transit occurs at maximum safe base speed $v_{\text{unloaded}}$. Crucially, these motion profiles depend only on the item currently held, not on how many items remain on the table.
+* **Reachability and Grasp Precedence:** Because the robot cannot sweep its arm through foreground items to grab background items—especially when foreground items are fragile—items near the table perimeter may impose physical precedence constraints on interior items.
+
+---
+
+### 2. Core Decision: Why Loaded Travel Cancels Out
+
+When engineers look at a two-bin sorting problem on opposite sides of a room, intuition usually pulls toward one of two heuristics: **class batching** (clear all fragile items to the West bin, then all sturdy items to the East bin) or **strict alternation** (ping-pong West-East-West-East). Both heuristics are suboptimal in general because they focus on the destination bin rather than the pickup geometry across the width of the table.
+
+Every item $i \in \{1, \dots, 8\}$ requires a mandatory loaded delivery trip from its table coordinate $I_i$ to its assigned bin $B_{c(i)}$. Because the robot can only carry one item at a time and cannot relocate items on the table, the total time spent carrying items is completely invariant to the sort order:
+
+$$T_{\text{loaded, total}} = \sum_{i=1}^{8} t_{\text{loaded}}\big(I_i \to B_{c(i)}\big) = \text{constant}$$
+
+Even if fragile items force the robot to move at half speed, that slow transit time is paid once per fragile item regardless of whether item $i$ is picked first, fourth, or eighth. Consequently, **sequence optimization depends exclusively on the unloaded transit legs**: the initial approach from $P_0$ to the first item, the seven empty return trips from a bin back to the next item on the table, and any final return to dock.
+
+Suppose Bin $F$ is on the West wall and Bin $S$ is on the East wall, separated by a 2-meter-wide table in the center of the room. Whenever the robot drops an item at the West bin ($B_F$), it is already standing on the West side of the room. Walking empty to pick up an item on the West edge of the table saves the entire 2-meter width of the table (plus obstacle-circumnavigation distance around the table corners) compared to walking empty to the East edge of the table. Therefore, **the optimal item to pick next depends on where that item sits relative to the bin the robot is currently leaving, not which bin that item is destined for.**
+
+---
+
+### 3. Mathematical Formulation and Comparison of Viable Options
+
+We can model each item $i$ as a directed macro-node whose entry point is its table grasp pose $I_i$ and whose exit point is its bin drop pose $B_{c(i)}$. For any permutation $\pi = (\pi_1, \pi_2, \dots, \pi_8)$ of the 8 items, the variable unloaded cost to minimize is:
+
+$$J(\pi) = t_{\text{unloaded}}(P_0 \to I_{\pi_1}) + \sum_{k=1}^{7} C(\pi_k, \pi_{k+1}) + T_{\text{end}}\big(B_{c(\pi_8)}\big)$$
+
+where the asymmetric transition cost between consecutive items is the unloaded travel time from item $i$'s bin to item $j$'s table position:
+
+$$C(i, j) = t_{\text{unloaded}}\big(B_{c(i)} \to I_j\big)$$
+
+With this formulation in hand, the robotics team has four viable algorithmic options to consider:
+
+1. **Class Batching (Baseline Heuristic):** Clear all $n_F$ fragile items first, then all $n_S$ sturdy items (or vice versa). This minimizes cognitive complexity and keeps the robot operating on one side of the room at a time, but if fragile items happen to sit on the East side of the table (near $B_S$) while sturdy items sit on the West side (near $B_F$), the robot repeatedly walks around the entire table empty on every single return trip.
+2. **Greedy Nearest-Neighbor:** After each drop at $B_{c(\pi_k)}$, drive to whichever remaining reachable item minimizes $t_{\text{unloaded}}(B_{c(\pi_k)} \to I_j)$. While fast ($O(N^2)$), myopic greedy selection can strand the robot on an unfavorable side of the table for the final two items or violate multi-step reachability constraints cleanly.
+3. **Closed-Form Advantage-Index Sorting:** In obstacle-free or symmetric rectilinear metrics, we can define each item's **Bin-$F$ Advantage Index** as $\Delta(j) = t_{\text{unloaded}}(B_F \to I_j) - t_{\text{unloaded}}(B_S \to I_j)$. If we fix $\pi_1$ and $\pi_8$, suppose $k_F$ of the first 7 items are Fragile and $k_S = 7 - k_F$ are Sturdy. Sorting the 7 follow-up items in ascending order of $\Delta(j)$ assigns the $k_F$ items closest to $B_F$ to follow $B_F$ drops, and the $k_S$ items closest to $B_S$ to follow $B_S$ drops. One only needs to verify that the resulting directed transitions on $\{F, S\}$ form a single connected Eulerian path rather than two disconnected self-loops (forcing a single minimum-$|\Delta|$ swap if disconnected). While mathematically elegant and $O(N \log N)$ per endpoint pair, this closed-form rule breaks down as soon as physical grasp-occlusion precedences or asymmetric furniture obstacles are introduced.
+4. **Precedence-Constrained Held-Karp Dynamic Programming (Exact ATSPP):** Formulate the problem as a Precedence-Constrained Asymmetric Traveling Salesperson Path Problem over $N = 8$ nodes. Because $N = 8$ has only $2^8 = 256$ subset states, exact dynamic programming evaluates at most $N^2 \cdot 2^N = 64 \times 256 = 16,384$ transitions. In C++ or Python, this runs in well under 1 millisecond, natively supports arbitrary navigation-mesh path times, accounts for differential-drive turn penalties, and enforces hard grasp-occlusion precedences without approximation.
+
+| Option | Optimality | Handles Grasp Occlusions? | Handles Obstacles & Turn Costs? | Compute Time ($N=8$) |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Class Batching** | Poor (up to ~25% excess empty travel) | Only within class | No | Negligible |
+| **2. Greedy Nearest-Neighbor** | Suboptimal (end-game traps) | Myopically | Locally only | $< 0.01\text{ ms}$ |
+| **3. $\Delta(j)$ Advantage Sort** | Exact (unconstrained) | No (breaks symmetry) | Partial | $< 0.05\text{ ms}$ |
+| **4. Precedence Held-Karp DP** | **Globally Exact** | **Yes (via DAG bitmask)** | **Yes (arbitrary cost matrix)** | **$< 0.5\text{ ms}$** |
+
+---
+
+### 4. Preconditions and Verification Calculations
+
+Before executing a sort plan on physical hardware, the software stack must compute and check three preconditions:
+
+#### Precondition A: Navigation Cost Matrix and Turn Kinematics
+For each bin $b \in \{B_F, B_S\}$ and start pose $P_0$, run Dijkstra or $A^*$ once on the room's 2D occupancy grid to obtain collision-free path lengths $d(b \to I_j)$ around the table perimeter to the robot's standoff grasp pose for item $j$. Include base rotation time for non-holonomic platforms:
+
+$$t_{\text{unloaded}}(b \to I_j) = \frac{d(b \to I_j)}{v_{\text{unloaded}}} + \frac{|\Delta \theta_{\text{depart}}| + |\Delta \theta_{\text{align}}|}{\omega_{\max}}$$
+
+where $\omega_{\max}$ is the maximum angular velocity and $\Delta \theta$ captures the heading changes required to turn away from the bin and align the manipulator with the table edge.
+
+#### Precondition B: Acyclic Grasp Precedence Graph (DAG)
+For every item $j$, sweep the manipulator's 3D collision volume along its planned approach vector. If another item $u$ intersects that swept volume (plus a safety margin $r_{\text{safe}}$, typically $3\text{--}5\text{ cm}$, enlarged around fragile items), add a precedence bit $u \prec j$ to item $j$'s prerequisite bitmask $\text{Req}(j) \subseteq \{0, \dots, 7\}$.
+* **Check:** Verify via topological sort that the precedence graph contains no cycles. (If two items mutually block each other from all table edges, single-arm clearing without re-staging is physically infeasible, and an alternative standoff angle around the table must be sampled.)
+
+#### Precondition C: Exact Dynamic Programming Recurrence
+Represent any cleared subset of items as an 8-bit integer $S \in \{1, \dots, 255\}$. Item $j$ is legally pickable from state $S$ if $j \notin S$ and $(S \ \& \ \text{Req}(j)) == \text{Req}(j)$. Initialize single-item states for all $j$ with $\text{Req}(j) = 0$:
+
+$$DP[\{j\}][j] = t_{\text{unloaded}}(P_0 \to I_j)$$
+
+Iterate over subset sizes $|S| = 1 \dots 7$, and for each valid last item $i \in S$ and legal next item $j \notin S$:
+
+$$DP[S \cup \{j\}][j] = \min_{i \in S} \Big( DP[S][i] + C(i, j) \Big)$$
+
+Finally, extract the optimal total unloaded transit time across all valid final items $i$ in the full mask $S_{\text{all}} = 255$:
+
+$$J^* = \min_{i \in \{0..7\}} \Big( DP[255][i] + T_{\text{end}}\big(B_{c(i)}\big) \Big)$$
+
+---
+
+### 5. Complete Worked Example
+
+To verify how the solver operates and quantify the savings over intuitive heuristics, consider a concrete room layout along the East-West ($x$) axis, assuming approaches from the West and East table edges (so $y$-offsets cancel or are absorbed into standoff poses):
+
+* **Room & Table Geometry:** A $2.0\text{ m}$ wide table spans $x \in [-1.0\text{ m}, +1.0\text{ m}]$, centered at $x = 0$.
+* **Bin Locations:** Fragile Bin $B_F$ is on the West wall at $x = -5.0\text{ m}$. Sturdy Bin $B_S$ is on the East wall at $x = +5.0\text{ m}$.
+* **Robot Kinematics:** Starts at $P_0 = (-1.0\text{ m})$ (West edge of the table), unloaded speed $v_{\text{unloaded}} = 1.0\text{ m/s}$, loaded sturdy speed $v_S = 1.0\text{ m/s}$, loaded fragile speed $v_F = 0.5\text{ m/s}$. Task terminates upon the 8th drop ($T_{\text{end}} = 0$). Turn times are uniform across sequences ($2.0\text{ s}$ per pick/drop) and omitted from comparison differences, or can be added as a constant $16 \times 2.0\text{ s} = 32.0\text{ s}$.
+* **8-Item Layout & Precedence:**
+
+| Item ID | Class $c(i)$ | Dest. Bin | Table Coord $x_i$ | Prerequisite $\text{Req}(i)$ | Advantage $\Delta(i) = d(B_F, x_i) - d(B_S, x_i)$ |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **$S_1$** | Sturdy | $B_S (+5.0\text{ m})$ | $-0.9\text{ m}$ (West outer) | None | $4.1 - 5.9 = -1.8\text{ m}$ |
+| **$S_2$** | Sturdy | $B_S (+5.0\text{ m})$ | $-0.8\text{ m}$ (West outer) | None | $4.2 - 5.8 = -1.6\text{ m}$ |
+| **$F_1$** | Fragile | $B_F (-5.0\text{ m})$ | $-0.5\text{ m}$ (West inner) | Blocked by $S_1$ | $4.5 - 5.5 = -1.0\text{ m}$ |
+| **$S_3$** | Sturdy | $B_S (+5.0\text{ m})$ | $-0.3\text{ m}$ (West inner) | Blocked by $S_2$ | $4.7 - 5.3 = -0.6\text{ m}$ |
+| **$F_2$** | Fragile | $B_F (-5.0\text{ m})$ | $+0.3\text{ m}$ (East inner) | Blocked by $F_3$ | $5.3 - 4.7 = +0.6\text{ m}$ |
+| **$S_4$** | Sturdy | $B_S (+5.0\text{ m})$ | $+0.5\text{ m}$ (East inner) | Blocked by $F_4$ | $5.5 - 4.5 = +1.0\text{ m}$ |
+| **$F_3$** | Fragile | $B_F (-5.0\text{ m})$ | $+0.8\text{ m}$ (East outer) | None | $5.8 - 4.2 = +1.6\text{ m}$ |
+| **$F_4$** | Fragile | $B_F (-5.0\text{ m})$ | $+0.9\text{ m}$ (East outer) | None | $5.9 - 4.1 = +1.8\text{ m}$ |
+
+*(Note: Distance $d(b, x_i) = |x_{\text{bin}} - x_i|$ represents total path length when navigating past the table edge to reach the item standoff.)*
+
+#### Step 1: Verify the Invariant Loaded Travel Time
+Regardless of sequence, the 4 Fragile items must travel to $B_F (-5.0\text{ m})$ at $0.5\text{ m/s}$, and the 4 Sturdy items must travel to $B_S (+5.0\text{ m})$ at $1.0\text{ m/s}$:
+* **Fragile loaded distances:** $d(F_1 \to B_F) = 4.5\text{ m}$, $d(F_2 \to B_F) = 5.3\text{ m}$, $d(F_3 \to B_F) = 5.8\text{ m}$, $d(F_4 \to B_F) = 5.9\text{ m}$. Sum $= 21.5\text{ m}$. At $0.5\text{ m/s}$, $T_{\text{loaded}, F} = 43.0\text{ s}$.
+* **Sturdy loaded distances:** $d(S_1 \to B_S) = 5.9\text{ m}$, $d(S_2 \to B_S) = 5.8\text{ m}$, $d(S_3 \to B_S) = 5.3\text{ m}$, $d(S_4 \to B_S) = 4.5\text{ m}$. Sum $= 21.5\text{ m}$. At $1.0\text{ m/s}$, $T_{\text{loaded}, S} = 21.5\text{ s}$.
+* **Fixed Total Loaded Time:** $T_{\text{loaded, total}} = 43.0 + 21.5 = \mathbf{64.5\text{ s}}$ ($43.0\text{ m}$ loaded travel).
+
+#### Step 2: Evaluate Baseline Class Batching (Precedence-Feasible)
+A naive fragile-first batch plan cannot even pick $F_1$ until $S_1$ is cleared! A precedence-repaired batching heuristic clears blocker $S_1$, batches all Fragile items ($F_1, F_3, F_2, F_4$), then clears remaining Sturdy items ($S_2, S_3, S_4$):
+* Sequence: $S_1 \to F_1 \to F_3 \to F_2 \to F_4 \to S_2 \to S_3 \to S_4$.
+* Unloaded transit legs (at $1.0\text{ m/s}$):
+  1. $P_0 (-1.0) \to S_1 (-0.9) = 0.1\text{ m}$
+  2. $B_S (+5.0) \to F_1 (-0.5) = 5.5\text{ m}$
+  3. $B_F (-5.0) \to F_3 (+0.8) = 5.8\text{ m}$
+  4. $B_F (-5.0) \to F_2 (+0.3) = 5.3\text{ m}$
+  5. $B_F (-5.0) \to F_4 (+0.9) = 5.9\text{ m}$
+  6. $B_F (-5.0) \to S_2 (-0.8) = 4.2\text{ m}$
+  7. $B_S (+5.0) \to S_3 (-0.3) = 5.3\text{ m}$
+  8. $B_S (+5.0) \to S_4 (+0.5) = 4.5\text{ m}$
+* **Batching Unloaded Distance / Time:** $0.1 + 5.5 + 5.8 + 5.3 + 5.9 + 4.2 + 5.3 + 4.5 = \mathbf{36.6\text{ m}}$ ($\mathbf{36.6\text{ s}}$).
+* **Batching Total Mission Time:** $64.5\text{ s} + 36.6\text{ s} = \mathbf{101.1\text{ s}}$ ($79.6\text{ m}$ total distance).
+
+#### Step 3: Evaluate Optimal Precedence-Constrained DP Plan
+Examining the Advantage Index $\Delta(i)$, the West-side items $\{S_1, S_2, F_1, S_3\}$ all have negative $\Delta$ (best picked when departing $B_F$), whereas the East-side items $\{F_2, S_4, F_3, F_4\}$ all have positive $\Delta$ (best picked when departing $B_S$). The exact Held-Karp solver respects all four occlusion constraints ($S_1 \prec F_1$, $S_2 \prec S_3$, $F_3 \prec F_2$, $F_4 \prec S_4$) while matching departures from $B_F$ to West pickups and departures from $B_S$ to East pickups:
+
+* **Optimal Sequence:** $\mathbf{S_1 \to F_3 \to S_2 \to F_4 \to F_1 \to S_3 \to F_2 \to S_4}$
+* Let us verify every precedence constraint and unloaded leg:
+  1. **Start $\to S_1$** ($x = -0.9$, unblocked; unlocks $F_1$): $|{-1.0} - (-0.9)| = \mathbf{0.1\text{ m}}$. Robot delivers $S_1$ to $B_S (+5.0)$.
+  2. **$B_S (+5.0) \to F_3$** ($x = +0.8$, unblocked; unlocks $F_2$): $|5.0 - 0.8| = \mathbf{4.2\text{ m}}$. Robot delivers $F_3$ to $B_F (-5.0)$.
+  3. **$B_F (-5.0) \to S_2$** ($x = -0.8$, unblocked; unlocks $S_3$): $|{-5.0} - (-0.8)| = \mathbf{4.2\text{ m}}$. Robot delivers $S_2$ to $B_S (+5.0)$.
+  4. **$B_S (+5.0) \to F_4$** ($x = +0.9$, unblocked; unlocks $S_4$): $|5.0 - 0.9| = \mathbf{4.1\text{ m}}$. Robot delivers $F_4$ to $B_F (-5.0)$.
+  5. **$B_F (-5.0) \to F_1$** ($x = -0.5$, unlocked at step 1): $|{-5.0} - (-0.5)| = \mathbf{4.5\text{ m}}$. Robot delivers $F_1$ to $B_F (-5.0)$.
+  6. **$B_F (-5.0) \to S_3$** ($x = -0.3$, unlocked at step 3): $|{-5.0} - (-0.3)| = \mathbf{4.7\text{ m}}$. Robot delivers $S_3$ to $B_S (+5.0)$.
+  7. **$B_S (+5.0) \to F_2$** ($x = +0.3$, unlocked at step 2): $|5.0 - 0.3| = \mathbf{4.7\text{ m}}$. Robot delivers $F_2$ to $B_F (-5.0)$.
+  8. **$B_F (-5.0) \to S_4$** *(Wait—let's check swapping the tail to avoid a West-to-East jump!)* If step 6 instead goes $B_F \to S_3$, step 7 goes $B_S \to S_4 (+0.5) = 4.5\text{ m}$ (delivering to $B_S$), and step 8 goes $B_S (+5.0) \to F_2 (+0.3) = 4.7\text{ m}$ (delivering to $B_F$):
+     * Let's check that refined tail:
+       * Step 6: **$B_F (-5.0) \to S_3 (-0.3)$** (unlocked at step 3) $= \mathbf{4.7\text{ m}}$. Delivers $S_3$ to $B_S (+5.0)$.
+       * Step 7: **$B_S (+5.0) \to S_4 (+0.5)$** (unlocked at step 4) $= \mathbf{4.5\text{ m}}$. Delivers $S_4$ to $B_S (+5.0)$.
+       * Step 8: **$B_S (+5.0) \to F_2 (+0.3)$** (unlocked at step 2) $= \mathbf{4.7\text{ m}}$. Delivers $F_2$ to $B_F (-5.0)$. Task complete!
+* **Optimal Sequence Verified:** $\mathbf{S_1 \to F_3 \to S_2 \to F_4 \to F_1 \to S_3 \to S_4 \to F_2}$
+* **Optimal Unloaded Distance / Time:** $0.1 + 4.2 + 4.2 + 4.1 + 4.5 + 4.7 + 4.5 + 4.7 = \mathbf{31.0\text{ m}}$ ($\mathbf{31.0\text{ s}}$).
+* **Optimal Total Mission Time:** $64.5\text{ s} + 31.0\text{ s} = \mathbf{95.5\text{ s}}$ ($74.0\text{ m}$ total distance).
+
+Notice why the DP solver outperformed human intuition at steps 5 and 7: it deliberately picked two Fragile items in a row ($F_4 \to F_1$) and later two Sturdy items in a row ($S_3 \to S_4$) so that **every single one of the 7 return trips from a bin stayed on the near side of the table**, eliminating $5.6\text{ m}$ ($15.3\%$) of empty travel compared to precedence-repaired class batching. (In a real 2D room where crossing to the far side of the table also requires driving around a $1.2\text{ m}$ wide table flank, each avoided cross-table transit saves an extra $1.2\text{--}2.0\text{ m}$ of corner-rounding path, roughly doubling the time savings.)
+
+---
+
+### 6. Recommendation and Main Limitation
+
+**Recommendation:**
+Implement the **Precedence-Constrained Held-Karp Dynamic Programming solver** over the 8-node Asymmetric TSP Path formulation, re-solving online in receding-horizon mode after each bin drop. Specifically:
+1. Before the run (and after each pick, in case remaining items shift slightly), extract the reachability precedence bitmask $\text{Req}(j)$ from 3D collision checking of the arm's grasp corridors, inflating safety margins around fragile objects.
+2. Compute the $2 \times N$ table of unloaded navigation times $t_{\text{unloaded}}(B_F \to I_j)$ and $t_{\text{unloaded}}(B_S \to I_j)$ (plus $P_0 \to I_j$ on step 1) from your mobile base's path planner, explicitly incorporating differential-drive rotation times.
+3. Run the 256-state bitmask DP (requiring $< 0.5\text{ ms}$) to select the exact sequence that minimizes total unloaded travel time while guaranteeing collision-free perimeter-to-interior clearing. When two transitions tie within sensor noise (e.g., $\pm 0.2\text{ s}$), break ties by clearing outer Fragile items earlier to minimize the window during which an accidental base bump or arm error could break an item.
+
+**Main Limitation:**
+The primary limitation of this solution is its reliance on **accurate upfront classification and non-rearrangement (single-touch) manipulation**. In real-world clutter, two failure modes challenge this assumption:
+1. **Delayed Classification / Occluded Labels:** A vision system standing at $P_0$ may not know whether an occluded interior item is fragile or sturdy until foreground items are removed or the wrist camera approaches within $0.5\text{ m}$. While re-running the $<0.5\text{ ms}$ DP after each pick adapts smoothly as new information arrives, high initial class uncertainty can make the first few picks suboptimal compared to an information-seeking policy.
+2. **No On-Table Re-Staging:** Our model assumes every pick must immediately result in a bin delivery. If all four outer edges of the table are ring-fenced by sturdy items blocking a fragile item, our DAG handles it; however, if a heavy/awkward obstacle cannot be grasped from the robot's current side without nudging or locally shifting another item $10\text{ cm}$ aside on the tabletop, a pure macro-node tour planner cannot synthesize temporary tabletop re-staging actions and would require a full Task and Motion Planning (TAMP) layer.

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reasoning samples · Gemini 3.8 Flash and Gemini 4 Carbon</title>
+<style>
+:root{color-scheme:light;--paper:#f7f7f2;--ink:#162d31;--muted:#52616a;--teal:#205e54;--rule:#cdd5cf;--white:#fff;--serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}button,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,summary:focus-visible,select:focus-visible,.reading:focus-visible{outline:3px solid #b75f3e;outline-offset:3px}
+main{max-width:1500px;margin:auto;padding:24px clamp(16px,4vw,58px) 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:4px solid var(--teal);border-bottom:1px solid var(--rule);padding:16px 0}
+header b{font-family:var(--serif);font-size:clamp(22px,3vw,30px);font-weight:600}header span,.counts{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.layout{display:grid;grid-template-columns:minmax(155px,200px) minmax(0,1fr);gap:clamp(20px,3vw,42px);padding-top:25px}
+nav h2{font-size:14px;margin:2px 0 12px}nav button{display:block;width:100%;text-align:left;padding:11px 12px;min-height:44px;border:0;border-left:3px solid transparent;border-radius:0 7px 7px 0;background:transparent;font-size:15px;line-height:1.38}
+nav button:hover{background:#ebeee8}nav button[aria-current=true]{border-left-color:var(--teal);background:#e4ede6;font-weight:650;color:#174e46}
+h1{font:500 clamp(32px,4.4vw,56px)/1.08 var(--serif);letter-spacing:-.035em;margin:0 0 12px;text-wrap:balance}
+.question{margin:0;max-width:87ch;font-size:clamp(16px,1.6vw,19px);line-height:1.5}
+.controls{margin:23px 0 12px;display:flex;align-items:flex-end;flex-wrap:wrap;gap:14px 24px}
+fieldset{margin:0;padding:0;border:0;min-width:0}legend,.select-menu label{display:block;font-size:13px;font-weight:650;color:var(--muted);margin:0 0 6px}
+.pills{display:inline-flex;gap:3px;align-items:center;border:1px solid var(--rule);background:white;padding:3px;border-radius:9px}
+.pills button{background:transparent;border:0;border-radius:6px;padding:8px 12px;min-height:36px;font-size:14px;font-weight:600}
+.pills button[aria-pressed=true]{background:var(--teal);color:white}
+select{font-size:14px;background:white;border:1px solid #b9c6be;min-height:44px;padding:0 32px 0 12px;border-radius:8px}
+.note{font-size:14px;color:var(--muted);line-height:1.45;margin:12px 0 17px}
+.panels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.panels.single{grid-template-columns:minmax(0,1fr)}
+article{border:1px solid var(--rule);border-radius:12px;background:white;min-width:0;overflow:hidden}
+.card-head{padding:16px clamp(14px,1.7vw,22px) 12px;border-bottom:1px solid var(--rule);background:#f2f6f0;display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.card-head h2{font-size:19px;letter-spacing:-.025em;margin:0}.counts{font-size:12px;white-space:nowrap}
+.reading,.answer-text{font:clamp(16px,1.35vw,20px)/1.58 var(--serif);overflow-wrap:anywhere;padding:18px clamp(14px,2vw,25px)}
+.reading{height:clamp(430px,61vh,880px);overflow:auto;scrollbar-gutter:stable}
+.single .reading{height:auto;overflow:visible;max-width:82ch}
+.reading>:first-child,.answer-text>:first-child{margin-top:0}.reading>:last-child,.answer-text>:last-child{margin-bottom:0}
+.reading h1,.reading h2,.reading h3,.reading h4,.answer-text h1,.answer-text h2,.answer-text h3,.answer-text h4{font:650 1.04em/1.4 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:0;margin:1.2em 0 .4em}
+.reading p,.answer-text p{margin:0 0 .85em}ul,ol{padding-inline-start:1.45em}li{margin:.25em 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f5f1;padding:.65em}code{font: .88em/1.4 ui-monospace,monospace}
+math{font-size:1em;max-width:100%}.math.block{overflow-x:auto;padding:6px 0}
+hr{margin:1.3em 0;border:0;border-top:1px solid var(--rule)}
+details{border-top:1px solid var(--rule)}summary{cursor:pointer;padding:13px 18px;font-size:14px;font-weight:650;color:var(--teal)}
+.answer-text{border-top:1px solid #e7ebe5}.save{display:block;text-align:left;width:100%;border:0;border-top:1px solid var(--rule);background:#fafbf8;color:var(--teal);font-size:14px;padding:12px 18px}.save:hover{background:#ecf1eb}
+@media(max-width:950px){.layout{grid-template-columns:1fr;gap:20px}nav h2{margin-bottom:6px}nav .items{display:flex;gap:5px;flex-wrap:wrap}nav button{width:auto;border:1px solid var(--rule);border-radius:7px;font-size:14px;min-height:36px;padding:6px 10px}nav button[aria-current=true]{border-color:var(--teal)}}
+@media(max-width:690px){main{padding-top:12px}.layout{padding-top:16px}.panels{grid-template-columns:1fr}.reading{height:clamp(330px,52vh,620px)}header{padding:12px 0}.controls{margin-top:16px;gap:10px}.card-head h2{font-size:18px}.save,summary{min-height:44px}.note{font-size:13px}}
+@media print{body{background:white}main{padding:0}.layout,.panels{display:block}header,nav,.controls,.save{display:none}.reading,.single .reading{height:auto;overflow:visible}article{margin:1em 0;overflow:visible}details .answer-text{display:block}}
+</style></head>
+<body><main><header><b>Reasoning samples</b><span>4 tasks · 2 models</span></header>
+<div class="layout"><nav aria-label="Tasks"><h2>Tasks</h2><div id="tasks" class="items"></div></nav>
+<section aria-label="Selected task"><h1 id="task-title"></h1><p id="question" class="question"></p>
+<div class="controls"><fieldset><legend>Model</legend><div id="models" class="pills">
+<button type="button" data-model="gemini">Gemini 3.8 Flash</button><button type="button" data-model="carbon">Gemini 4 Carbon</button>
+</div></fieldset><div class="select-menu"><label for="view">Reading view</label><select id="view">
+<option value="both">Side by side</option><option value="scratchpad">Scratchpad · full width</option><option value="reasoning">Reasoning · full width</option></select></div></div>
+<p class="note" id="note"></p><div class="panels" id="panels"></div></section></div></main>
+<template id="card"><article><div class="card-head"><h2></h2><span class="counts"></span></div><div class="reading" tabindex="0"></div><details><summary></summary><div class="answer-text"></div></details><button type="button" class="save">Save full text</button></article></template>
+<!--FIELDS-->
+<script id="data" type="application/json"><!--DATA--></script>
+<script>
+'use strict';
+const tasks=JSON.parse(document.getElementById('data').textContent);
+const el=id=>document.getElementById(id);
+const names={gemini:'Gemini 3.8 Flash',carbon:'Gemini 4 Carbon'};
+const fields={scratchpad:'Scratchpad',gemini:'Replay output',carbon:'Replay output'};
+const taskButtons=new Map();
+const hash=new URLSearchParams(location.hash.slice(1));
+let task=tasks.find(t=>t.slug===hash.get('task'))||tasks[0];
+let model=hash.get('model')==='gemini'?'gemini':'carbon';
+el('view').value=['scratchpad','reasoning'].includes(hash.get('view'))?hash.get('view'):'both';
+for(const record of tasks){
+ const button=document.createElement('button');
+ button.type='button';button.textContent=record.menu;
+ button.addEventListener('click',()=>{task=record;render(true)});
+ taskButtons.set(record.slug,button);el('tasks').append(button);
+}
+for(const b of el('models').querySelectorAll('button'))b.addEventListener('click',()=>{model=b.dataset.model;render(true)});
+el('view').addEventListener('change',()=>render(true));
+function download(record,label,answerLabel){
+ const text=names[model]+' · '+task.title+'\n\nOriginal task\n\n'+task.prompt+'\n\n'+label+'\n\n'+record.text+'\n\n'+answerLabel+'\n\n'+record.answer;
+ const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download=task.slug+'-'+model+'-'+label.toLowerCase().replaceAll(' ','-')+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function addCard(viewKey){
+ const record=task[model][viewKey],label=viewKey==='scratchpad'?fields.scratchpad:fields[model];
+ const answerLabel=viewKey==='reasoning'?(model==='gemini'?'Answer from the original Gemini run':'Answer from the original Carbon run'):'Answer from this call';
+ const card=el('card').content.firstElementChild.cloneNode(true);
+ card.querySelector('h2').textContent=label;
+ card.querySelector('.counts').textContent=record.length.toLocaleString('en-US')+' characters';
+ const reader=card.querySelector('.reading');reader.setAttribute('aria-label',label+' — full text');
+ reader.append(el(record.key+'-text').content.cloneNode(true));
+ card.querySelector('summary').textContent=answerLabel+' · '+record.answerLength.toLocaleString('en-US')+' characters';
+ card.querySelector('.answer-text').append(el(record.key+'-answer').content.cloneNode(true));
+ card.querySelector('.save').addEventListener('click',()=>download(record,label,answerLabel));
+ el('panels').append(card);
+}
+function render(updateHash){
+ for(const [slug,b] of taskButtons)b.setAttribute('aria-current',String(slug===task.slug));
+ for(const b of el('models').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.model===model));
+ el('question').textContent=task.prompt;el('task-title').textContent=task.title;
+ el('note').textContent=model==='gemini'?'Two runs on the same task. The replay is a later reader response. Attribution to Gemini’s private reasoning remains unverified.':'Carbon wrote the scratchpad in its original answer and the worked solution in a follow-up. Both views include the original answer.';
+ const view=el('view').value;el('view').options[2].textContent=fields[model]+' · full width';
+ el('panels').replaceChildren();el('panels').classList.toggle('single',view!=='both');
+ for(const key of (view==='both'?['scratchpad','reasoning']:[view]))addCard(key);
+ if(updateHash){try{history.replaceState(null,'','#'+new URLSearchParams({task:task.slug,model,view}));}catch{}}
+}
+render(false);
+</script></body></html>

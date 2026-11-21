@@ -1,0 +1,881 @@
+{
+  "scope": "Project-owned Python files in the shared research workspace used by both chat forks. Excludes environments, bytecode and the third-party EchoCoT placeholder. Separately inventoried fork authoring scripts have their own manifests.",
+  "counts": {
+    "outcomes or documentation only": 7,
+    "partial or adapted code": 7,
+    "exact source": 68
+  },
+  "project_python": [
+    {
+      "source": "az_astra.py",
+      "source_sha256": "7971e38c732ea2352d94ba575e3d47bfdaffa6773780b799985c9454049c368e",
+      "verbatim": null,
+      "coverage": "outcomes or documentation only",
+      "implementations": [],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "batch.py",
+      "source_sha256": "303e725efb471f9c2b596464ac2b4e703c5876d28b541f414384fea0b1fb7354",
+      "verbatim": null,
+      "coverage": "partial or adapted code",
+      "implementations": [
+        "cot_harvest/batch.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "build_sidebyside.py",
+      "source_sha256": "cc99d0a3bba0a596985616dd990700adde0779faba6cb8a6732ea29677f5fdab",
+      "verbatim": "historical-source/build_sidebyside.py",
+      "coverage": "exact source",
+      "implementations": [
+        "build_sidebyside.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "build_summary_corpus.py",
+      "source_sha256": "b770d4293ce886f525f82045ad25e50f70928a5bcd6c2b7058d06e0e37b5e3f8",
+      "verbatim": "historical-source/build_summary_corpus.py",
+      "coverage": "exact source",
+      "implementations": [
+        "build_summary_corpus.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "build_viewer.py",
+      "source_sha256": "76b779c390b41435ad1c481c81c44ec22cefc5416208716afe9821e8f03ed317",
+      "verbatim": "build_viewer.py",
+      "coverage": "exact source",
+      "implementations": [
+        "build_viewer.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "cot_harvest/__init__.py",
+      "source_sha256": "caa69418bfa0450321808bae5cf67a62e9c622b7bc12bc29043a0d66c9d8df5b",
+      "verbatim": "historical-source/cot_harvest/__init__.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/__init__.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "cot_harvest/codex.py",
+      "source_sha256": "dc4294f6595d82c2fce57118e58d337790bd5b862e4cec7b3bbf87994b881387",
+      "verbatim": null,
+      "coverage": "partial or adapted code",
+      "implementations": [
+        "cot_harvest/metrics.py",
+        "cot_harvest/methods.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/copyaudit.py",
+      "source_sha256": "fcf4f4b66de5f875505f85ebf2d98fefed1220b678c45f1b871baa0a26e7467e",
+      "verbatim": "cot_harvest/copyaudit.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/copyaudit.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "cot_harvest/decode.py",
+      "source_sha256": "9f8a67bee07a115eb77c7acad46a1b1ade5c06915c41f486efa7ef3a13ab4985",
+      "verbatim": null,
+      "coverage": "outcomes or documentation only",
+      "implementations": [],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/extractor.py",
+      "source_sha256": "8c37c31bcbcad99ca424e019dde204bb70470218482bd68f027d61048e8697b1",
+      "verbatim": null,
+      "coverage": "outcomes or documentation only",
+      "implementations": [],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/fidelity.py",
+      "source_sha256": "0c26ba6aa1fc3c727febc2f4836fdbd2f0d9194147ae8006c351e0835f96cd5e",
+      "verbatim": "cot_harvest/fidelity.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/fidelity.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "cot_harvest/fields.py",
+      "source_sha256": "713361059879e68b71d37872d3eed1a0efde238bfb84a5c786c0b650fd2ef2ab",
+      "verbatim": "cot_harvest/fields.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/fields.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "cot_harvest/insolve.py",
+      "source_sha256": "a26a3ef7e5b346cfc9873d3daf04c788b64bf837e293ef4ec3048208600d78a1",
+      "verbatim": "historical-source/cot_harvest/insolve.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/public_fields.py"
+      ],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/hosted-scratchpads-side-by-side.jsonl"
+      ]
+    },
+    {
+      "source": "cot_harvest/native.py",
+      "source_sha256": "db7be618acfa0c7a0424961a73c311ca6377df13cc18aa9c1dc348791304337e",
+      "verbatim": null,
+      "coverage": "partial or adapted code",
+      "implementations": [
+        "cot_harvest/native.py",
+        "cot_harvest/methods.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/neuralese.py",
+      "source_sha256": "efe02908ab854705b70fc0f198c08fe1bd6375c6a766f2c9b3c17bd51a82e3e7",
+      "verbatim": null,
+      "coverage": "partial or adapted code",
+      "implementations": [
+        "cot_harvest/methods.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/pad.py",
+      "source_sha256": "45ce1213e0635c5093cbeea72592789bcd4992f37c42e65e7144abd499538cf8",
+      "verbatim": null,
+      "coverage": "partial or adapted code",
+      "implementations": [
+        "cot_harvest/methods.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/providers.py",
+      "source_sha256": "5602d6c48aab636e37d6808ed558622959b9c0c1f2031e787b87f2f90bd037c4",
+      "verbatim": null,
+      "coverage": "partial or adapted code",
+      "implementations": [
+        "cot_harvest/public_fields.py",
+        "cot_harvest/methods.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/reasoning_text.py",
+      "source_sha256": "f4a744a7978cc5af5c772ca17a7b67c42886ef66063838e9a601e4eaaefc3758",
+      "verbatim": "historical-source/cot_harvest/reasoning_text.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/public_fields.py",
+        "cot_harvest/methods.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/replay.py",
+      "source_sha256": "09ffd052620f3e52f1cdd39cc9ecf55d3ff8e64488490d191b44b4807622e167",
+      "verbatim": null,
+      "coverage": "outcomes or documentation only",
+      "implementations": [],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/skeleton.py",
+      "source_sha256": "d6b61171e3a67cad01e307db60723b9afa640b1ca23b21f724b23d9f45e708ef",
+      "verbatim": "historical-source/cot_harvest/skeleton.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/templates.py",
+        "cot_harvest/methods.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/summary.py",
+      "source_sha256": "dc7dbf7bd402534bd0a95c3bc47a5f19019dd4120589467bdf8fd98e25200dd7",
+      "verbatim": "historical-source/cot_harvest/summary.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/collector.py",
+        "cot_harvest/methods.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "cot_harvest/toolspecs.py",
+      "source_sha256": "55faade07a6d1cfcffcc66522a26715075ba9cb15b6dbaa5ee0e5e05db44eb24",
+      "verbatim": null,
+      "coverage": "outcomes or documentation only",
+      "implementations": [],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "judge.py",
+      "source_sha256": "e6eef1578a15f7c8313f9071284a04659e89261b181eed732a27dbc5e5b1c13f",
+      "verbatim": "historical-source/judge.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/methods.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "probes.py",
+      "source_sha256": "62efbdda3c6e4b6afb71042c68bbb4573249f2753951cb26392a6ec2ea137682",
+      "verbatim": "historical-source/probes.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/probes.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "review/astra-dense-49/buyer_dense.py",
+      "source_sha256": "021e0132f2d5de5e4959dd8678433c31ae4a5822bde70e2ad3ce84cc95ad481d",
+      "verbatim": "historical-source/review/astra-dense-49/buyer_dense.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-dense-49/buyer_dense.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-dense-49/evaluate.py",
+      "source_sha256": "7b3855331df1726a1b429a340b77470e7a40118402ae449d80b080084501c604",
+      "verbatim": "historical-source/review/astra-dense-49/evaluate.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-dense-49/evaluate.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-dense-49/experiment.py",
+      "source_sha256": "8cf1c634469df943f9a9c56539f5c6d28cfa8b5c5e9a66fc5e556c48b42affa6",
+      "verbatim": "historical-source/review/astra-dense-49/experiment.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-dense-49/experiment.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-dense-49/grade.py",
+      "source_sha256": "08280c821bb71f52f9045f62b952557dce69bdfcfe59383bd1e5031043201945",
+      "verbatim": "review/astra-dense-49/grade.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-dense-49/grade.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-dense-49/rational_check.py",
+      "source_sha256": "82adfee2a3791ab902a3e184435d9b240ffe4dd33b78ed282de0e6b1881c78a9",
+      "verbatim": "review/astra-dense-49/rational_check.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-dense-49/rational_check.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-executed-step/experiment.py",
+      "source_sha256": "20cf859d80611b0200123fee2dd71bf2f894d225dc32725323f964f6af77999d",
+      "verbatim": "historical-source/review/astra-executed-step/experiment.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-executed-step/experiment.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-factor-ladder/buyer.py",
+      "source_sha256": "bea7707956665b8e8594ad8212d9d7b29333edbd3587208e40eceaa82571afce",
+      "verbatim": "review/astra-factor-ladder/buyer.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-factor-ladder/buyer.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-factor-ladder/ladder.py",
+      "source_sha256": "4c5249c32dedf816dbe26385921e45d438deeb10ad24a764f6eef1c1e48657ab",
+      "verbatim": "historical-source/review/astra-factor-ladder/ladder.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-factor-ladder/ladder.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-factor-ladder/recover_trials.py",
+      "source_sha256": "a0b432195762cfe2407a2a48e36d7e1468bdcb4b439be6343f7338e289231bab",
+      "verbatim": "historical-source/review/astra-factor-ladder/recover_trials.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-factor-ladder/recover_trials.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-factor-ladder/retest.py",
+      "source_sha256": "3e7931db143f2d8344f49443452499e4ac1d46a026d7657c3f5f80593d6c0cb6",
+      "verbatim": "historical-source/review/astra-factor-ladder/retest.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-factor-ladder/retest.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-factor-ladder/stream_transport.py",
+      "source_sha256": "612ef66d0210fbf79319e05210d1dfbac123a61f421283adc5c469b11527298d",
+      "verbatim": "historical-source/review/astra-factor-ladder/stream_transport.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-factor-ladder/stream_transport.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-factor-ladder/sweep.py",
+      "source_sha256": "d9617664226d3420f5fb6ed3b0931b1613ce889cc87c98066ae28f8ffb0f47de",
+      "verbatim": "historical-source/review/astra-factor-ladder/sweep.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-factor-ladder/sweep.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-factor-ladder/verify_opening.py",
+      "source_sha256": "ecdf5aa2803f7a7b6ce14a99143de398c1e48b6d336829428c3d7c80f401a5f0",
+      "verbatim": "review/astra-factor-ladder/verify_opening.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-factor-ladder/verify_opening.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-hash-only/test_commitment.py",
+      "source_sha256": "f4e952f8883bdd0b2c950bfeefdf206310e35ffb30e965ac6ac98187f7bb1c1c",
+      "verbatim": "historical-source/review/astra-hash-only/test_commitment.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-hash-only/test_commitment.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-large-commitment/buyer_solver.py",
+      "source_sha256": "f0328be3f532f514e818f7791aae2854045f659fce92d679a16625024310515f",
+      "verbatim": "historical-source/review/astra-large-commitment/buyer_solver.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-large-commitment/buyer_solver.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-large-commitment/product.py",
+      "source_sha256": "747b231783a4a521c1b788ef1de3fa893e1cdebbb37e9c44da29117cdc8d5cec",
+      "verbatim": "historical-source/review/astra-large-commitment/product.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-large-commitment/product.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-large-commitment/product/buyer_product.py",
+      "source_sha256": "10d83175cbed35b06efe69b61f6a8f236c65a6799371974f7caa282e2d848584",
+      "verbatim": "review/astra-large-commitment/product/buyer_product.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-large-commitment/product/buyer_product.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-large-commitment/test_run.py",
+      "source_sha256": "57a1b346d2ab6c40635cfc724d71c41255209ccd9a4cfa74ced09cf8670419db",
+      "verbatim": "historical-source/review/astra-large-commitment/test_run.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-large-commitment/test_run.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-prime-gaps-control/check.py",
+      "source_sha256": "40ae4e6d508b7573c08cf579786e01df771d7c8452074502d067d3dfc8773a40",
+      "verbatim": "historical-source/review/astra-prime-gaps-control/check.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-prime-gaps-control/check.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-prime-gaps-control/run.py",
+      "source_sha256": "dd3d2b9f87c9acd401dd512ca2c0644d489a116803c11b11d9cce63f5086ae80",
+      "verbatim": "historical-source/review/astra-prime-gaps-control/run.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-prime-gaps-control/run.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/astra-same-call-witness/experiment.py",
+      "source_sha256": "e090826c1f4e8e6f93c1a26565caa9f4b2758f702cbf1a209d8c904a4777dad2",
+      "verbatim": "historical-source/review/astra-same-call-witness/experiment.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/astra-same-call-witness/experiment.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/audit_reasoning_corpus.py",
+      "source_sha256": "0a4f5d1113ee7c429f3eeb5f0033c6d7c8787f8efeacff6ad7dfe8d0e025189e",
+      "verbatim": "historical-source/review/audit_reasoning_corpus.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/audit_reasoning_corpus.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/carbon-stream-audit/capture.py",
+      "source_sha256": "a8b5ffa7888e831d0b907cc83f5f088a74d5ff4f532711fc9388126a735ac5e7",
+      "verbatim": "historical-source/review/carbon-stream-audit/capture.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/carbon-stream-audit/capture.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/carbon-stream-audit/sdk_check.py",
+      "source_sha256": "46fe82faee32b4fc3b4f3a1abf8726b66477a8f3cc6c4cd137be7f2f24d48e61",
+      "verbatim": "historical-source/review/carbon-stream-audit/sdk_check.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/carbon-stream-audit/sdk_check.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/carbon-stream-audit/verify.py",
+      "source_sha256": "5f3c36ca2750c4ea503791b8cdddf8e73714d25cf81ba2a9c136b2f13cbaebe1",
+      "verbatim": "review/carbon-stream-audit/verify.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/carbon-stream-audit/verify.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/gemini-bin-replay-control/run.py",
+      "source_sha256": "864eb6e77a06e2cbad7ff3bdfec03732c49cea716c7212f6b4fe6149177a04c7",
+      "verbatim": null,
+      "coverage": "outcomes or documentation only",
+      "implementations": [],
+      "evidence": [
+        "review/gemini-bin-replay-control/findings.md"
+      ]
+    },
+    {
+      "source": "review/gemini-bin-replay-control/score.py",
+      "source_sha256": "728b9fe765093c54bad5f3528d023e4a1f3c1db676df53b565aa5ea1aa5a0401",
+      "verbatim": "historical-source/review/gemini-bin-replay-control/score.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/gemini-bin-replay-control/score.py"
+      ],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/carbon-replays/method-sources.json"
+      ]
+    },
+    {
+      "source": "review/gemini38-astra-bin-audit/verify.py",
+      "source_sha256": "6cb9106630714326b5516dd22ca0cac2975bbcb5d461b8fd578543a3f0656bc0",
+      "verbatim": "historical-source/review/gemini38-astra-bin-audit/verify.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/gemini38-astra-bin-audit/verify.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/positive_control.py",
+      "source_sha256": "ad8594b79caec6da9ac6a12f7bbb8892d913327df2889f3cecfbbff39e8c0710",
+      "verbatim": "historical-source/review/positive_control.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/positive_control.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/bin_route_check.py",
+      "source_sha256": "ef5c6c48f25894ac94b98895a7812c64b38d21e5366bd8f8450d8b3357d7073a",
+      "verbatim": "review/reasoning-study-2026-11-19/bin_route_check.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/bin_route_check.py"
+      ],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/carbon-replays/method-sources.json"
+      ]
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/build.py",
+      "source_sha256": "13c36d7b47ce53b6b198c7498bc83c963b831b14c29e814798b6a880fed02c13",
+      "verbatim": "review/reasoning-study-2026-11-19/build.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/build.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/carbon-replays/bin-control/control.py",
+      "source_sha256": "05d3b63e319bdffb588e8d4596dd82cd1d42b0d2c3809cb76915e186ce190b27",
+      "verbatim": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/bin-control/control.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/carbon-replays/bin-control/check_routes.py"
+      ],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/carbon-replays/method-sources.json"
+      ]
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/carbon-replays/collect.py",
+      "source_sha256": "f76fc3bc8e4c91beb78782e054281243de2f0c96a8cb904430e948ccc8da7075",
+      "verbatim": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/collect.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/sample_bundle.py"
+      ],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/carbon-replays/method-sources.json"
+      ]
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-no-readable/evaluate.py",
+      "source_sha256": "6eee68e047e266f27d52345bf2f7ecbc26fc9f15da7920310d965279871822ea",
+      "verbatim": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-no-readable/evaluate.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-no-readable/evaluate.py"
+      ],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/carbon-replays/method-sources.json"
+      ]
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-no-readable/run.py",
+      "source_sha256": "6650e8b2d0e0814a9704fcd36762a91c81a5ca8403cb4b11f3d2391b09a6a052",
+      "verbatim": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-no-readable/run.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/request_design.py"
+      ],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/carbon-replays/method-sources.json"
+      ]
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/run.py",
+      "source_sha256": "c7cff9cf35865c9cc49a11860657f331892974ae0bc0a105ca2ac2d8d7016b8d",
+      "verbatim": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/run.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/score.py",
+        "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/request_design.py"
+      ],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/carbon-replays/method-sources.json"
+      ]
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/score.py",
+      "source_sha256": "27be97ad250c1ca3c6a4e185e65de81aa2098c4a023c4c296912ffc8f7ee6000",
+      "verbatim": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/score.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/score.py"
+      ],
+      "evidence": [
+        "review/reasoning-study-2026-11-19/carbon-replays/method-sources.json"
+      ]
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/collect.py",
+      "source_sha256": "3c04bdbd3315bfbe00355e857783dcd593bee54fa3545a3a59c07ac6b6f836e4",
+      "verbatim": "review/reasoning-study-2026-11-19/collect.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/collect.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/collector_check.py",
+      "source_sha256": "dd188ed3bfa6211e76a913b6be6d0bcb8eb2ae352ad0eeecba2b726e47374536",
+      "verbatim": "review/reasoning-study-2026-11-19/collector_check.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/collector_check.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/extend_budget.py",
+      "source_sha256": "5d043c3ceba39a1b84e32cc10485f375d6647ec93c37254d55bdd7018f776e33",
+      "verbatim": "review/reasoning-study-2026-11-19/extend_budget.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/extend_budget.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/free_readout.py",
+      "source_sha256": "f4f62fcec4a67b494529f2cb4485934752f67648592941580a645b988ef76a19",
+      "verbatim": "review/reasoning-study-2026-11-19/free_readout.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/free_readout.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/hosted.py",
+      "source_sha256": "4193d6771ad5f113a2b27b4f5a68524e9142a004d42ca30beb99caf275333373",
+      "verbatim": "review/reasoning-study-2026-11-19/hosted.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/hosted.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/inventory.py",
+      "source_sha256": "b28fa23e7c87f78a066ac2837c045c2c9bef6e95df4c74677125ae3fc3ef6943",
+      "verbatim": "historical-source/review/reasoning-study-2026-11-19/inventory.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/inventory.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/monitor.py",
+      "source_sha256": "e856296477e034ac06754500478bc76590bfe0da1e48e37fdb024dd21c24f2cb",
+      "verbatim": "review/reasoning-study-2026-11-19/monitor.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/monitor.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/originals.py",
+      "source_sha256": "497a16b63f67dbaa8490b4b960fb5c17a7d08e09e307fc14919d625326d9ee1f",
+      "verbatim": "review/reasoning-study-2026-11-19/originals.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/originals.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/package.py",
+      "source_sha256": "de87acff9cc79ef5dd2c0079ca7d4cef31bfdb65e87175a82937c349cdf5c9d6",
+      "verbatim": "review/reasoning-study-2026-11-19/package.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/package.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/repeat_control.py",
+      "source_sha256": "fd447c98c88feb97676c1f55798ec099265e0979b9214fd9292ed81b6ed0c756",
+      "verbatim": "review/reasoning-study-2026-11-19/repeat_control.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/repeat_control.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/report.py",
+      "source_sha256": "9bfae574322ce54078594b8359756bb99183668dcbe759d33a14a1030724d6b6",
+      "verbatim": "review/reasoning-study-2026-11-19/report.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/report.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/span_test.py",
+      "source_sha256": "ccc27bcbc4da496f953cf6894d1f311cffdc91fd13eb3241106f7205434bfaaa",
+      "verbatim": "review/reasoning-study-2026-11-19/span_test.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/span_test.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/token_identity.py",
+      "source_sha256": "fb5bb5ad626f05c1e31737c1cd88c603f896f14115e97f7a612c533441500eb8",
+      "verbatim": "review/reasoning-study-2026-11-19/token_identity.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/token_identity.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/verify.py",
+      "source_sha256": "c524834da49ca2877e12c5680cb07294a26e5d43a58b46fa3800fe3e2935a9d5",
+      "verbatim": "review/reasoning-study-2026-11-19/verify.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/verify.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/reasoning-study-2026-11-19/verify_bundle.py",
+      "source_sha256": "ac4e0e836df28d1f0a9fad0ca51f5f941ef576add15ca3a82082e4daea591d0c",
+      "verbatim": "review/reasoning-study-2026-11-19/verify_bundle.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/reasoning-study-2026-11-19/verify_bundle.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "review/verify_saved_capture.py",
+      "source_sha256": "b677e31bc4b4ae77344aa7da5c6de8652fb5058a42cfe6852dda47ce14fc5876",
+      "verbatim": "historical-source/review/verify_saved_capture.py",
+      "coverage": "exact source",
+      "implementations": [
+        "review/verify_saved_capture.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "run.py",
+      "source_sha256": "cfc6294620cc4410f6d3f000de2a9b8878172f01e5295fb6dee82714a93f9cb9",
+      "verbatim": null,
+      "coverage": "partial or adapted code",
+      "implementations": [
+        "cot_harvest/batch.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "smoke_test.py",
+      "source_sha256": "a28f95f8373a371576a6d6442af6c008bb422469dd44bcc404276f919345b209",
+      "verbatim": null,
+      "coverage": "outcomes or documentation only",
+      "implementations": [],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "structure_copy.py",
+      "source_sha256": "4b0ea393a40eb49632da9dce11b8b684faefbe31f71db5a31c621986f23a0bca",
+      "verbatim": "historical-source/structure_copy.py",
+      "coverage": "exact source",
+      "implementations": [
+        "cot_harvest/methods.py"
+      ],
+      "evidence": [
+        "review/method-audit.html"
+      ]
+    },
+    {
+      "source": "structure_local.py",
+      "source_sha256": "1f2ec61509371a678525e401296070c9ee516c10b7ff9c907a5d045a99ff4124",
+      "verbatim": "historical-source/structure_local.py",
+      "coverage": "exact source",
+      "implementations": [
+        "structure_local.py"
+      ],
+      "evidence": []
+    },
+    {
+      "source": "validate_corpus.py",
+      "source_sha256": "88f501470f38227a67747deff07d14b614577653e8fc2435ab8249ab4edfbd06",
+      "verbatim": "historical-source/validate_corpus.py",
+      "coverage": "exact source",
+      "implementations": [
+        "validate_corpus.py"
+      ],
+      "evidence": []
+    }
+  ]
+}

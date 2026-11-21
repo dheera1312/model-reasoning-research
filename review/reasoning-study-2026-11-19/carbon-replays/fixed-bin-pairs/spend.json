@@ -1,0 +1,45 @@
+{
+  "receipts": {
+    "trial-01": {
+      "id": "gen-1795224641-FLSazNcQDiL9Q5tSBOGE",
+      "cost_usd": "0.1385977"
+    },
+    "trial-02": {
+      "id": "gen-1795224511-O5GClwI9Yb4agXH7nZqs",
+      "cost_usd": "0.104568"
+    },
+    "trial-03": {
+      "id": "gen-1795224644-0BlgtYsMFBio96ztfSt2",
+      "cost_usd": "0.1332877"
+    },
+    "trial-04": {
+      "id": "gen-1795224641-Y9Ke3sJVhW9PKnBIQ2xl",
+      "cost_usd": "0.0499877"
+    },
+    "trial-05": {
+      "id": "gen-1795224511-1UTVtXJkYijWjdJ5o8TB",
+      "cost_usd": "0.04501"
+    },
+    "trial-06": {
+      "id": "gen-1795224511-INcpekSnbGVOP8v4U5MI",
+      "cost_usd": "0.05882"
+    },
+    "trial-07": {
+      "id": "gen-1795224511-qD6EhsvNy9RcRFJdyIk8",
+      "cost_usd": "0.139108"
+    },
+    "trial-08": {
+      "id": "gen-1795224511-KnKXTS0Dr44CUI4yH99p",
+      "cost_usd": "0.04817"
+    },
+    "trial-09": {
+      "id": "gen-1795224644-lwFBOLqBZiJ8MmSuVLeP",
+      "cost_usd": "0.0474477"
+    },
+    "trial-10": {
+      "id": "gen-1795224512-knTKizdJ7mbOaL8d8mO9",
+      "cost_usd": "0.106238"
+    }
+  },
+  "total_usd": "0.8712348"
+}

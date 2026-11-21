@@ -1,0 +1,74 @@
+import asyncio
+import base64
+import json
+from pathlib import Path
+import subprocess
+import tempfile
+import time
+from urllib.request import urlopen
+import websockets
+
+file=Path(__file__).parent/'preview.html'
+browser=next((Path.home()/'Library/Caches/ms-playwright').glob('chromium_headless_shell-*/chrome-headless-shell-mac-arm64/chrome-headless-shell'))
+async def check(ws,downloads):
+    async with websockets.connect(ws,max_size=8_000_000) as sock:
+        seq=0
+        async def call(method,params):
+            nonlocal seq
+            seq+=1;await sock.send(json.dumps({'id':seq,'method':method,'params':params}))
+            while True:
+                obj=json.loads(await sock.recv())
+                if obj.get('id')==seq:
+                    assert 'error' not in obj,obj
+                    return obj['result']
+        async def js(code):
+            r=await call('Runtime.evaluate',{'expression':code,'returnByValue':True})
+            assert 'exceptionDetails' not in r,r
+            return r['result'].get('value')
+        await call('Browser.setDownloadBehavior',{'behavior':'allow','downloadPath':str(downloads)})
+        errors=0
+        for width in (1350,390):
+            await call('Emulation.setDeviceMetricsOverride',{'width':width,'height':910,'deviceScaleFactor':1,'mobile':False})
+            await js("document.querySelector('#tasks button').click();document.querySelector('[data-model=gemini]').click();el('view').value='both';el('view').dispatchEvent(new Event('change'))")
+            if width==1350:
+                await call('Page.enable',{})
+                img=await call('Page.captureScreenshot',{'format':'png'})
+                (Path(__file__).parent/'desktop-qa.png').write_bytes(base64.b64decode(img['data']))
+            for idx in range(3):
+                await js(f"el('tasks').children[{idx}].click()")
+                for model in ['gemini','carbon']:
+                    await js(f"document.querySelector('[data-model={model}]').click()")
+                    for view in ['both','scratchpad','reasoning']:
+                        await js(f"el('view').value='{view}';el('view').dispatchEvent(new Event('change'))")
+                        state=await js("""(()=>{const keys=el('view').value==='both'?['scratchpad','reasoning']:[el('view').value];
+                          const cards=Array.from(el('panels').children);return [document.documentElement.scrollWidth<=innerWidth,
+                          cards.length===keys.length,cards.every((c,i)=>{const r=task[model][keys[i]];
+                           c.querySelector('details').open=true;
+                           return c.querySelector('.reading').innerHTML===el(r.key+'-text').innerHTML&&
+                           c.querySelector('.answer-text').innerHTML===el(r.key+'-answer').innerHTML&&
+                           c.querySelector('.reading').textContent.length>100&&c.querySelector('.answer-text').textContent.length>300
+                          })]})()""")
+                        assert all(state),(idx,model,view,width,state)
+        await js("el('tasks').children[0].click();document.querySelector('[data-model=gemini]').click();el('view').value='reasoning';el('view').dispatchEvent(new Event('change'));el('panels').querySelector('.save').click()")
+        target=downloads/'bins-gemini-replay-output.txt'
+        for i in range(100):
+            if target.exists():break
+            await asyncio.sleep(.05)
+        original=Path('review/reasoning-study-2026-11-19/gemini-3.8-bin-replay-output.txt').read_text()
+        assert original in target.read_text() and len(original)==23116
+        assert await js("JSON.parse(el('data').textContent).length")==3
+        print('48 desktop/mobile view combinations verified; full 23,116-character replay download verified.')
+with tempfile.TemporaryDirectory() as tmp:
+    profile=Path(tmp)/'profile'; downloads=Path(tmp)/'downloads';downloads.mkdir()
+    proc=subprocess.Popen([str(browser),'--remote-debugging-port=0','--user-data-dir='+str(profile),file.as_uri()],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    try:
+        for _ in range(100):
+            port=profile/'DevToolsActivePort'
+            if port.exists():
+                tabs=json.load(urlopen('http://127.0.0.1:'+port.read_text().splitlines()[0]+'/json/list'))
+                tab=next((t for t in tabs if t['url']==file.as_uri()),None)
+                if tab:break
+            time.sleep(.1)
+        else:raise RuntimeError('Browser could not load the reader')
+        asyncio.run(check(tab['webSocketDebuggerUrl'],downloads))
+    finally:proc.terminate();proc.wait(timeout=8)

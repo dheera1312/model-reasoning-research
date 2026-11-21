@@ -1,0 +1,102 @@
+{
+  "pair-01/with": {
+    "generation_id": "gen-1795225187-Q7aJSVGClPOaZEXp0Dnu",
+    "request_sha256": "c4bda5cb587f1923e59a238ac22550e13ed77e29fa62b1e77f8577b4c7508889",
+    "public_request_sha256": "8681c33dba82a37b9b05b51441214b23db1cce6b9431f065bc390fc96f5dbf31",
+    "original_request_parts": [
+      "reasoning.encrypted"
+    ],
+    "seed": 10871,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  },
+  "pair-01/without": {
+    "generation_id": "gen-1795225187-BCfaQyuiyuwWLIY3kw0M",
+    "request_sha256": "d4f609584117eb9b4afea4fe469e70b2a6e1f3f7f57306c20e2e9390cd606ba5",
+    "public_request_sha256": "8681c33dba82a37b9b05b51441214b23db1cce6b9431f065bc390fc96f5dbf31",
+    "original_request_parts": [],
+    "seed": 10871,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  },
+  "pair-02/with": {
+    "generation_id": "gen-1795225187-1KKNkOU31AzAJucGnics",
+    "request_sha256": "5eff2bbbc742612be886a96943c362cf4c211c810e5b61bbb669aae29adbe0d5",
+    "public_request_sha256": "2cdd1d0e97a8c0752c2d512e9bc25371ec677932c9166cfff7f0b09361a4ab28",
+    "original_request_parts": [
+      "reasoning.encrypted"
+    ],
+    "seed": 29437,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  },
+  "pair-02/without": {
+    "generation_id": "gen-1795225187-k1wxiBHcRJmgdhmqaPuS",
+    "request_sha256": "e6ddc630c15fcea22fad6f39ec367c5b0b6602e08d8a17f3ece094a8f9154925",
+    "public_request_sha256": "2cdd1d0e97a8c0752c2d512e9bc25371ec677932c9166cfff7f0b09361a4ab28",
+    "original_request_parts": [],
+    "seed": 29437,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  },
+  "pair-03/with": {
+    "generation_id": "gen-1795225187-lTCUHZNyjNMxBYFTwUfL",
+    "request_sha256": "c8c28ee2ff70fd7c47154efe2b11bd308e7129110b831344344b61ac7d85e2de",
+    "public_request_sha256": "6379ca9db44ed24f2d4de21d0b3cf5b41b37fafce7cf3246959777937bf99d82",
+    "original_request_parts": [
+      "reasoning.encrypted"
+    ],
+    "seed": 47251,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  },
+  "pair-03/without": {
+    "generation_id": "gen-1795225187-U63QDIWwgtnyFzYtinRd",
+    "request_sha256": "f16356c9b58462813f0f1bb7570c1235cc5fc62a05037ae99811c8b31bbff2b7",
+    "public_request_sha256": "6379ca9db44ed24f2d4de21d0b3cf5b41b37fafce7cf3246959777937bf99d82",
+    "original_request_parts": [],
+    "seed": 47251,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  },
+  "pair-04/with": {
+    "generation_id": "gen-1795225323-fTqGxNNYscfopd7ifbGQ",
+    "request_sha256": "15964cfc5ba9c0dd0f1ef1d99c03eb5dcc9cde2dc9a9a90c6e85e971a0f7f5d3",
+    "public_request_sha256": "eb339cfbd1efcfd45348b8fef4b01845969a58cec1c1a4f1b92af50d04947840",
+    "original_request_parts": [
+      "reasoning.encrypted"
+    ],
+    "seed": 65063,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  },
+  "pair-04/without": {
+    "generation_id": "gen-1795225323-Y7kDUTJThFwvOl1UmDbM",
+    "request_sha256": "79886b0434d04a2a81af76fe73dcc718bbad6fd1d7b6d1080bff430bfdf4ba95",
+    "public_request_sha256": "eb339cfbd1efcfd45348b8fef4b01845969a58cec1c1a4f1b92af50d04947840",
+    "original_request_parts": [],
+    "seed": 65063,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  },
+  "pair-05/with": {
+    "generation_id": "gen-1795225327-0MzlY04jLgTtiuOwUjFG",
+    "request_sha256": "1fa21126d2ba4f6815032da671f38ebfd7c6aef2d63a51953c98cd20e0fb635f",
+    "public_request_sha256": "c16765dad6e3910ced5251f4bd35d219c7a07e5d78f1460cebe5def3c75c5185",
+    "original_request_parts": [
+      "reasoning.encrypted"
+    ],
+    "seed": 83911,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  },
+  "pair-05/without": {
+    "generation_id": "gen-1795225326-oOwRybPZiLYLR5Nrp8jY",
+    "request_sha256": "4d4c9a94cbe56846e17909ee316482aa832cad15220c8116638d0443bafca5d0",
+    "public_request_sha256": "c16765dad6e3910ced5251f4bd35d219c7a07e5d78f1460cebe5def3c75c5185",
+    "original_request_parts": [],
+    "seed": 83911,
+    "model": "google/gemini-4-carbon",
+    "provider": "Google"
+  }
+}

@@ -43,24 +43,31 @@ def journal(field, parts, separator, sink):
     return {"raw": collector.raw_text_turns[0], "reading_copy": collector.text}
 
 
-def collect_public(client, model, task, mode, *, effort="low", max_output_tokens=None, raw_sink=None):
+def collect_public(client, model, task, mode, *, effort="low", max_output_tokens=None,
+                   raw_sink=None, history=(), router_extensions=True):
     """Capture one submitted task and the visible outputs produced by that call.
 
-    Pass an initialized client. Supported modes are summary, reasoning_text and scratchpad.
+    Pass an initialized client. Modes include Responses summaries, typed chat text,
+    visible chat reasoning fields, and same-call structured scratchpads.
     An optional raw_sink receives each ordered field before sentence-level deduplication.
     """
-    if mode not in {"summary", "reasoning_text", "scratchpad"}:
-        raise ValueError("Expected summary, reasoning_text or scratchpad")
+    if mode not in {"summary", "reasoning_text", "chat_visible_fields", "scratchpad"}:
+        raise ValueError("Unknown public field mode")
     if max_output_tokens is not None and max_output_tokens < 1:
         raise ValueError("max_output_tokens must be positive")
+    if any(not isinstance(m, dict) or set(m) != {"role", "content"}
+           or m["role"] not in {"user", "assistant"} or not isinstance(m["content"], str)
+           for m in history):
+        raise ValueError("History must consist of user or assistant text messages")
     submitted = SCRATCHPAD_INSTRUCTION + task if mode == "scratchpad" else task
+    messages = [*history, {"role": "user", "content": submitted}]
     started_at = datetime.now(timezone.utc).isoformat()
     started = monotonic()
     if mode == "summary":
         endpoint = "responses"
         options = {"max_output_tokens": max_output_tokens} if max_output_tokens is not None else {}
         response = client.responses.create(
-            model=model, input=submitted, store=False,
+            model=model, input=messages if history else submitted, store=False,
             reasoning={"effort": effort, "summary": "detailed"}, **options,
         )
     else:
@@ -68,10 +75,10 @@ def collect_public(client, model, task, mode, *, effort="low", max_output_tokens
         options = {"max_tokens": max_output_tokens} if max_output_tokens is not None else {}
         if mode == "scratchpad":
             options["response_format"] = SCRATCHPAD_FORMAT
+        if router_extensions:
+            options["extra_body"] = {"reasoning": {"effort": effort, "exclude": False}, "usage": {"include": True}}
         response = client.chat.completions.create(
-            model=model, messages=[{"role": "user", "content": submitted}],
-            extra_body={"reasoning": {"effort": effort, "exclude": False}, "usage": {"include": True}},
-            **options,
+            model=model, messages=messages, **options,
         )
     elapsed = monotonic() - started
     finished_at = datetime.now(timezone.utc).isoformat()
@@ -106,10 +113,26 @@ def collect_public(client, model, task, mode, *, effort="low", max_output_tokens
         content = message.get("content")
         if content is not None and not isinstance(content, str):
             raise ValueError("Expected text message content")
-        fields["reasoning_text"] = journal(
-            "reasoning_details[reasoning.text].text",
-            text_parts(message.get("reasoning_details"), "reasoning.text"), "\n", raw_sink,
-        )
+        if mode == "chat_visible_fields":
+            parts, paths = [], []
+            for key in ("reasoning", "reasoning_content"):
+                if isinstance(message.get(key), str) and message[key]:
+                    paths.append("message." + key)
+                    parts.append(message[key])
+            for i, part in enumerate(message.get("reasoning_details") or []):
+                if not isinstance(part, dict) or part.get("type") not in {"reasoning.text", "reasoning.summary"}:
+                    continue
+                key = "summary" if part["type"] == "reasoning.summary" and isinstance(part.get("summary"), str) else "text"
+                if isinstance(part.get(key), str):
+                    paths.append(f"message.reasoning_details[{i}].{key}")
+                    parts.append(part[key])
+            fields[mode] = journal("visible chat reasoning fields", parts, " ", raw_sink)
+            fields[mode]["part_paths"] = paths
+        else:
+            fields["reasoning_text"] = journal(
+                "reasoning_details[reasoning.text].text",
+                text_parts(message.get("reasoning_details"), "reasoning.text"), "\n", raw_sink,
+            )
         record.update(status=choice.get("finish_reason"), message_content=content, same_call_answer=content)
         if mode == "scratchpad":
             record["same_call_answer"] = None

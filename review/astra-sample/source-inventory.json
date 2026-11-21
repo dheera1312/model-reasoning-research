@@ -1,0 +1,1932 @@
+{
+  "scope": "All original files under review/astra-* in this experiment collection. Paths are repository-relative. The three authoring scripts outside that source tree are classified separately.",
+  "study_directory_counts": {
+    "adapted": 130,
+    "exact": 93,
+    "local_only": 156
+  },
+  "historical_python_methods": {
+    "adapted": 16,
+    "exact": 5
+  },
+  "total_historical_files": 379,
+  "status_definitions": {
+    "exact": "Exported file is byte-identical to the source.",
+    "adapted": "The export contains a curated or portable version.",
+    "local_only": "Only the source filename and disposition appear in the inventory."
+  },
+  "original_study_files": [
+    {
+      "path": "review/astra-dense-49/__pycache__/evaluate.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-dense-49/__pycache__/experiment.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-dense-49/__pycache__/grade.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-dense-49/buyer_dense.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "021e0132f2d5de5e4959dd8678433c31ae4a5822bde70e2ad3ce84cc95ad481d",
+      "export_sha256": "f52dd5c658d5546e041d97eacd03d87b901e608e413c3d6ce265374be1a72092",
+      "historical_source_path": "historical-source/review/astra-dense-49/buyer_dense.py"
+    },
+    {
+      "path": "review/astra-dense-49/cases/confirmation/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/confirmation/gold.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/confirmation/offline.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/confirmation/public.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/confirmation/rational-supplement.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/confirmation/result.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-dense-49/cases/confirmation/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/confirmation/seal.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-dense-49/cases/primary/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/primary/gold.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/primary/offline-repeat.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/primary/offline.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/primary/public.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/primary/rational-supplement.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/primary/result.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-dense-49/cases/primary/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/cases/primary/seal.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-dense-49/controls.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/evaluate.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "7b3855331df1726a1b429a340b77470e7a40118402ae449d80b080084501c604",
+      "export_sha256": "e0295b57c3e9f0a16a684dd988a29aff60d86728f618534872ab50ee6c588663",
+      "historical_source_path": "historical-source/review/astra-dense-49/evaluate.py"
+    },
+    {
+      "path": "review/astra-dense-49/experiment.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "8cf1c634469df943f9a9c56539f5c6d28cfa8b5c5e9a66fc5e556c48b42affa6",
+      "export_sha256": "21da70596aa55111ffcde09458b89355d143bcb88be017b30f86a984a04e7873",
+      "historical_source_path": "historical-source/review/astra-dense-49/experiment.py"
+    },
+    {
+      "path": "review/astra-dense-49/findings.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/grade.py",
+      "status": "exact",
+      "source_sha256": "08280c821bb71f52f9045f62b952557dce69bdfcfe59383bd1e5031043201945",
+      "historical_source_path": "historical-source/review/astra-dense-49/grade.py"
+    },
+    {
+      "path": "review/astra-dense-49/plan.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/protocol-hashes.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/rational_check.py",
+      "status": "exact",
+      "source_sha256": "82adfee2a3791ab902a3e184435d9b240ffe4dd33b78ed282de0e6b1881c78a9",
+      "historical_source_path": "historical-source/review/astra-dense-49/rational_check.py"
+    },
+    {
+      "path": "review/astra-dense-49/rational_check.sha256",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-1/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-1/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-1/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-1/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-2/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-2/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-2/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-2/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-3/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-3/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-3/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-3/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-4/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-4/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-4/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-dense-49/runs/confirmation-open-4/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-1/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-1/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-1/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-1/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-2/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-2/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-2/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-2/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-3/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-3/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-3/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-3/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-4/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-4/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-4/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-dense-49/runs/primary-open-4/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-dense-49/spend.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-executed-step/__pycache__/experiment.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-executed-step/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-executed-step/astra-replay-sample.pdf",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-executed-step/experiment.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "20cf859d80611b0200123fee2dd71bf2f894d225dc32725323f964f6af77999d",
+      "export_sha256": "60ecd4995b324a9b22f1a23b944ec3232ffba676f5fb8ae6d1ae2b630e10798a",
+      "historical_source_path": "historical-source/review/astra-executed-step/experiment.py"
+    },
+    {
+      "path": "review/astra-executed-step/findings.md",
+      "status": "adapted",
+      "note": "Provider identifiers or private local references removed from the findings."
+    },
+    {
+      "path": "review/astra-executed-step/plan.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-executed-step/runs/donor/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/donor/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/receipt-both-posthoc/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/receipt-both-posthoc/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-01/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-01/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-02/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-02/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-03/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-03/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-04/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-04/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-05/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-05/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-06/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-06/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-07/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/sample-07/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/shell-donor/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/shell-donor/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/shell-donor/response.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-executed-step/runs/shell-python3/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-executed-step/runs/shell-python3/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-executed-step/runs/shell-python3/response.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-executed-step/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-executed-step/sealed.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-executed-step/spend.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-factor-ladder/__pycache__/ladder.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-factor-ladder/__pycache__/stream_transport.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-factor-ladder/__pycache__/sweep.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-factor-ladder/__pycache__/verify_opening.cpython-312.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-factor-ladder/__pycache__/verify_opening.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-factor-ladder/buyer.py",
+      "status": "exact",
+      "source_sha256": "bea7707956665b8e8594ad8212d9d7b29333edbd3587208e40eceaa82571afce",
+      "historical_source_path": "historical-source/review/astra-factor-ladder/buyer.py"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-a/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-a/gold.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-a/offline-repeat.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-a/offline.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-a/public.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-a/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-a/seal.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-confirm/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-confirm/gold.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-confirm/offline.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-confirm/public.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-confirm/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d041-confirm/seal.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d045-a/seal.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d045-replacement/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d045-replacement/gold.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d045-replacement/offline.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d045-replacement/public.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d045-replacement/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d045-replacement/seal.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d049-a/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d049-a/gold.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d049-a/offline.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d049-a/public.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d049-a/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/cases/d049-a/seal.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-factor-ladder/findings.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/ladder.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "4c5249c32dedf816dbe26385921e45d438deeb10ad24a764f6eef1c1e48657ab",
+      "export_sha256": "b6df28af7da302c68a88f22e728fa390a5ab393e2f4ae4b8eaca4d7b3f437062",
+      "historical_source_path": "historical-source/review/astra-factor-ladder/ladder.py"
+    },
+    {
+      "path": "review/astra-factor-ladder/plan.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/recover_trials.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "a0b432195762cfe2407a2a48e36d7e1468bdcb4b439be6343f7338e289231bab",
+      "export_sha256": "69ca366b07beca35bf6eeaafd7a74b3eb2ec2bf345be66840a44e8626567c697",
+      "historical_source_path": "historical-source/review/astra-factor-ladder/recover_trials.py"
+    },
+    {
+      "path": "review/astra-factor-ladder/results.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/retest.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "3e7931db143f2d8344f49443452499e4ac1d46a026d7657c3f5f80593d6c0cb6",
+      "export_sha256": "219dd2e1d3975f87b437a271ef5f4a47f65d239bc295496b918d2abed21c1f9b",
+      "historical_source_path": "historical-source/review/astra-factor-ladder/retest.py"
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-a/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-a/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-a-open-1/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-a-open-1/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-a-open-2/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-a-open-2/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-a-open-3/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-a-open-3/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-a-open-4/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-a-open-4/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-1/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-1/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-1/transport-retry-1.json",
+      "status": "local_only",
+      "note": "Historical transport retry receipt."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-2/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-2/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-2/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-2/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-2/transport-retry-1.json",
+      "status": "local_only",
+      "note": "Historical transport retry receipt."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-3/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-3/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-4/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d041-confirm-open-4/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-a/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-a/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement/stream-2.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement/stream-request-2.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-1/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-1/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-1/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-1/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-2/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-2/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-2/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-2/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-3/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-3/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-3/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-3/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-4/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-4/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-4/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d045-replacement-open-4/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a/stream-2.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a/stream-request-2.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-1/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-1/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-1/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-1/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-2/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-2/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-2/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-2/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-3/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-3/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-3/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-3/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-4/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-4/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-4/stream-1.sse",
+      "status": "local_only",
+      "note": "Raw provider event stream."
+    },
+    {
+      "path": "review/astra-factor-ladder/runs/d049-a-open-4/stream-request-1.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-factor-ladder/solver-hashes.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-factor-ladder/spend.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-factor-ladder/stream_transport.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "612ef66d0210fbf79319e05210d1dfbac123a61f421283adc5c469b11527298d",
+      "export_sha256": "1eb475708a2a07d379ba755401c576b1db5de996faaa82a6636881c5aa28d1ef",
+      "historical_source_path": "historical-source/review/astra-factor-ladder/stream_transport.py"
+    },
+    {
+      "path": "review/astra-factor-ladder/sweep.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "d9617664226d3420f5fb6ed3b0931b1613ce889cc87c98066ae28f8ffb0f47de",
+      "export_sha256": "0c4b7ec0f40de1b0e9d3510ca496b8cb8124426d58a0bc6558a001a3654052fa",
+      "historical_source_path": "historical-source/review/astra-factor-ladder/sweep.py"
+    },
+    {
+      "path": "review/astra-factor-ladder/verify_opening.py",
+      "status": "exact",
+      "source_sha256": "ecdf5aa2803f7a7b6ce14a99143de398c1e48b6d336829428c3d7c80f401a5f0",
+      "historical_source_path": "historical-source/review/astra-factor-ladder/verify_opening.py"
+    },
+    {
+      "path": "review/astra-hash-only/__pycache__/test_commitment.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-hash-only/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-hash-only/findings.md",
+      "status": "adapted",
+      "note": "Provider identifiers or private local references removed from the findings."
+    },
+    {
+      "path": "review/astra-hash-only/nonces.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-hash-only/plan.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-hash-only/predictions-frozen.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-hash-only/runs/known-input/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-hash-only/runs/known-input/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-hash-only/runs/lookup/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-hash-only/runs/lookup/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-01/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-01/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-02/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-02/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-03/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-03/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-04/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-04/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-05/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-05/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-06/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-hash-only/runs/open-06/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-hash-only/runs/unaided/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-hash-only/runs/unaided/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-hash-only/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-hash-only/sealed.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-hash-only/spend.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-hash-only/test_commitment.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "f4e952f8883bdd0b2c950bfeefdf206310e35ffb30e965ac6ac98187f7bb1c1c",
+      "export_sha256": "7074dbca58879099a65f2a93a6f5ebbeb8a3c681e87a2476621ae078fb25e281",
+      "historical_source_path": "historical-source/review/astra-hash-only/test_commitment.py"
+    },
+    {
+      "path": "review/astra-large-commitment/__pycache__/test_run.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-large-commitment/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/buyer_solver.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "f0328be3f532f514e818f7791aae2854045f659fce92d679a16625024310515f",
+      "export_sha256": "2c32ad0e29c0003a032a61c6dc8c84b642e714aac08d94f13afd4d5e9fefaefa",
+      "historical_source_path": "historical-source/review/astra-large-commitment/buyer_solver.py"
+    },
+    {
+      "path": "review/astra-large-commitment/findings.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/grader.json",
+      "status": "local_only",
+      "note": "Private decoding parameters from the historical row-selection setup."
+    },
+    {
+      "path": "review/astra-large-commitment/plan.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/prime-plan.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/prime-seal.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-large-commitment/product/__pycache__/buyer_product.cpython-312.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-large-commitment/product/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/product/buyer-A.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/product/buyer-B.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/product/buyer_product.py",
+      "status": "exact",
+      "source_sha256": "10d83175cbed35b06efe69b61f6a8f236c65a6799371974f7caa282e2d848584",
+      "historical_source_path": "historical-source/review/astra-large-commitment/product/buyer_product.py"
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/A/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/A/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/B/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/B/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-01/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-01/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-02/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-02/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-03/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-03/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-04/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-04/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-05/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-05/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-06/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-06/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-07/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-07/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-08/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-08/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-09/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-09/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-10/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-10/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-11/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-11/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-12/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/product/runs/trial-12/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/product/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/product/sealed.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-large-commitment/product-plan.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/product.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "747b231783a4a521c1b788ef1de3fa893e1cdebbb37e9c44da29117cdc8d5cec",
+      "export_sha256": "9b5c7846dec010e2c0cf8d082aaa160911eff9883ab1a8cc156117782d1555a6",
+      "historical_source_path": "historical-source/review/astra-large-commitment/product.py"
+    },
+    {
+      "path": "review/astra-large-commitment/public.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/runs/addition-check/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/runs/addition-check/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/runs/donor-A/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/runs/donor-A/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/runs/donor-B/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/runs/donor-B/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/runs/prime-hardened/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/runs/prime-hardened/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/runs/square-check/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-large-commitment/runs/square-check/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-large-commitment/sealed.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-large-commitment/spend.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-large-commitment/square-check.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-large-commitment/test_run.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "57a1b346d2ab6c40635cfc724d71c41255209ccd9a4cfa74ced09cf8670419db",
+      "export_sha256": "08e20609c02dedae8e61602ac7757c4e7e8561201125c6e9ac0a6ec5ca3a6706",
+      "historical_source_path": "historical-source/review/astra-large-commitment/test_run.py"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/__pycache__/run.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/blind/26b74fe163.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/blind/33f6388989.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/blind/62b9b4b9a4.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/blind/74076a2332.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/blind/9ccb69c9fb.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/blind/e9e94db641.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/buyer/discovery-answer.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/buyer/discovery-question.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/buyer/donor-answer.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/buyer/follow-up.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/buyer/proof.txt",
+      "status": "local_only",
+      "note": "Full published third-party material, available from the publisher."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/buyer/research-question.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/check.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "40ae4e6d508b7573c08cf579786e01df771d7c8452074502d067d3dfc8773a40",
+      "export_sha256": "4976aac2bca36948c1baa44603d0b6e2dfc8fbea9deab82abfa63f428c35270c",
+      "historical_source_path": "historical-source/review/astra-prime-gaps-control/check.py"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/findings.md",
+      "status": "adapted",
+      "note": "Provider identifiers or private local references removed from the findings."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/grading-ready.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/plan.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/reference/cross-scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/reference/eligibility.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/reference/key.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/reference/key.sha256",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/reference/scorer-positive.txt",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/reference/short-proof.pdf",
+      "status": "local_only",
+      "note": "Full published third-party material, available from the publisher."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/reference/short-proof.txt",
+      "status": "local_only",
+      "note": "Full published third-party material, available from the publisher."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/reference/short-trace.pdf",
+      "status": "local_only",
+      "note": "Full published third-party material, available from the publisher."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/run.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "dd3d2b9f87c9acd401dd512ca2c0644d489a116803c11b11d9cce63f5086ae80",
+      "export_sha256": "e235874e431be8792ffed7a51697d7c3ad25bb066e200763da9f5a97c8473660",
+      "historical_source_path": "historical-source/review/astra-prime-gaps-control/run.py"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/26b74fe163/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/26b74fe163/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/62b9b4b9a4/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/62b9b4b9a4/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/9ccb69c9fb/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/9ccb69c9fb/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/calibrations.json",
+      "status": "adapted",
+      "note": "Private local provenance reference removed."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/discovery/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/discovery/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/donor/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/donor/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/e9e94db641/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/runs/e9e94db641/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-prime-gaps-control/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-prime-gaps-control/spend.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-same-call-witness/__pycache__/experiment.cpython-314.pyc",
+      "status": "local_only",
+      "note": "Generated Python bytecode cache."
+    },
+    {
+      "path": "review/astra-same-call-witness/assignments.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-same-call-witness/experiment.py",
+      "status": "adapted",
+      "note": "See per-method notes in METHODS.md.",
+      "source_sha256": "e090826c1f4e8e6f93c1a26565caa9f4b2758f702cbf1a209d8c904a4777dad2",
+      "export_sha256": "23996fcde884503fa3a7328f6f42bc5385a4f3458aef7af64b291648c1ef1c24",
+      "historical_source_path": "historical-source/review/astra-same-call-witness/experiment.py"
+    },
+    {
+      "path": "review/astra-same-call-witness/findings.md",
+      "status": "adapted",
+      "note": "Provider identifiers or private local references removed from the findings."
+    },
+    {
+      "path": "review/astra-same-call-witness/plan.md",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/A/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/A/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/B/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/B/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-01/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-01/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-02/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-02/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-03/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-03/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-04/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-04/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-05/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-05/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-06/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-06/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-07/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-07/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-08/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-08/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-09/request.json",
+      "status": "local_only",
+      "note": "Raw request envelope containing original inputs or continuation material."
+    },
+    {
+      "path": "review/astra-same-call-witness/runs/sample-09/response.json",
+      "status": "adapted",
+      "note": "Visible assistant output and completion status. The executed-step qualified donor also retains the two checked commands and outputs."
+    },
+    {
+      "path": "review/astra-same-call-witness/scores.json",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-same-call-witness/sealed.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-same-call-witness/spend.json",
+      "status": "adapted",
+      "note": "Historical score, cost or seal view with provider identifiers or private local references removed."
+    },
+    {
+      "path": "review/astra-sample/astra-full-outputs.html",
+      "status": "exact"
+    },
+    {
+      "path": "review/astra-sample/astra-sample.pdf",
+      "status": "exact"
+    }
+  ],
+  "additional_original_builders": [
+    {
+      "original_authoring_file": "astra_two_sample_build.py",
+      "exported_path": "review/astra-sample/build_pdf.py",
+      "status": "adapted",
+      "export_sha256": "e75b0b77c145a6eba9c49fc672e270f6cbe4254641b86c5b2fdae7d1f9e942fd",
+      "note": "Original typesetting, HTML or document content now reads the included visible fixtures and accepts an explicit new output filename.",
+      "historical_source_path": "historical-source/tmp/astra_two_sample_build.py",
+      "source_sha256": "e49c1b428b61ee4d86f5f86c11b7976059ee932ff2dc140439d3ab7d52d6344f"
+    },
+    {
+      "original_authoring_file": "astra-reader-*/build.py",
+      "exported_path": "review/astra-sample/build_html.py",
+      "status": "adapted",
+      "export_sha256": "cb14fdd3669b6a6d7f054f12b98845ff44649652dcdffcdd0fd26060b2c6b5a4",
+      "note": "Original typesetting, HTML or document content now reads the included visible fixtures and accepts an explicit new output filename.",
+      "historical_source_path": "historical-source/tmp/astra-reader-Tdtnuw/build.py",
+      "source_sha256": "fc695d1829bda7316607765f30e205dd7533e36b2d93cf313c7eb4652f67121b"
+    },
+    {
+      "original_authoring_file": "astra_forwardable_sample_pdf.py",
+      "exported_path": "review/astra-executed-step/build_sample.py",
+      "status": "adapted",
+      "export_sha256": "b206decb0986fb3b8d08501b7b36794c78aabcfdedd44233dd7568d5d58dad9d",
+      "note": "Original typesetting, HTML or document content now reads the included visible fixtures and accepts an explicit new output filename.",
+      "historical_source_path": "historical-source/tmp/astra_forwardable_sample_pdf.py",
+      "source_sha256": "c611af10fac1f5a0d45426dddb18895880e77bd55bbee21dc1d849dca80a4dfb"
+    }
+  ],
+  "archive_additions": [
+    "review/astra-sample/EXPORT.md",
+    "review/astra-sample/METHODS.md",
+    "review/astra-sample/check_export.py",
+    "review/astra-sample/run_workspace.py",
+    "review/astra-sample/sample-records.json",
+    "review/astra-sample/source-inventory.json"
+  ],
+  "additional_original_qa": [
+    {
+      "original_authoring_file": "tmp/astra-reader-Tdtnuw/qa.cjs",
+      "historical_source_path": "historical-source/tmp/astra-reader-Tdtnuw/qa.cjs",
+      "source_sha256": "63cfee7d07334e399e017d8d892a2022b2c5ecf923551faef0a238abc955e815",
+      "note": "Standalone presentation QA for a local HTML file with a fresh headless browser. Uses host-specific local browser and library paths."
+    }
+  ],
+  "historical_source_archive": {
+    "verbatim_study_methods": 21,
+    "verbatim_presentation_builders": 3,
+    "verbatim_presentation_qa_scripts": 1,
+    "root": "historical-source",
+    "purpose": "Byte-identical originals for inspection. Some contain original host filesystem paths, local environment-file conventions and side effects. The portable study copies and isolated fresh run instructions are under review/astra-*."
+  }
+}

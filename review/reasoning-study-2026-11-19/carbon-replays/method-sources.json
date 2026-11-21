@@ -1,0 +1,94 @@
+[
+  {
+    "original_source": "review/gemini-bin-replay-control/score.py",
+    "source_sha256": "728b9fe765093c54bad5f3528d023e4a1f3c1db676df53b565aa5ea1aa5a0401",
+    "packaged_implementations": [
+      {
+        "path": "review/gemini-bin-replay-control/score.py",
+        "coverage": "Normalization, eight-word spans and longest contiguous match retain the original functions. The adapter checks public inputs, manual grade evidence and recorded request fingerprints offline."
+      }
+    ],
+    "verbatim_source": "historical-source/review/gemini-bin-replay-control/score.py"
+  },
+  {
+    "original_source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/score.py",
+    "source_sha256": "27be97ad250c1ca3c6a4e185e65de81aa2098c4a023c4c296912ffc8f7ee6000",
+    "packaged_implementations": [
+      {
+        "path": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/score.py",
+        "coverage": "Original route parser, cost, route row and grade aggregation. Input identities use checked public-request fingerprints and receipts."
+      }
+    ],
+    "verbatim_source": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/score.py"
+  },
+  {
+    "original_source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/run.py",
+    "source_sha256": "c7cff9cf35865c9cc49a11860657f331892974ae0bc0a105ca2ac2d8d7016b8d",
+    "packaged_implementations": [
+      {
+        "path": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/score.py",
+        "coverage": "Original empty-cost and exhaustive gold enumeration."
+      },
+      {
+        "path": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/request_design.py",
+        "coverage": "Reconstructed ordinary fixed-layout prompt and same-model two-arm request assembly. Original ten requests matched field for field in the research workspace."
+      }
+    ],
+    "verbatim_source": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/run.py"
+  },
+  {
+    "original_source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-no-readable/run.py",
+    "source_sha256": "6650e8b2d0e0814a9704fcd36762a91c81a5ca8403cb4b11f3d2391b09a6a052",
+    "packaged_implementations": [
+      {
+        "path": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-pairs/request_design.py",
+        "coverage": "The include_readable flag reproduces the registered public-input change. Recorded assignments preserve the original randomized order."
+      }
+    ],
+    "verbatim_source": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-no-readable/run.py"
+  },
+  {
+    "original_source": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-no-readable/evaluate.py",
+    "source_sha256": "6eee68e047e266f27d52345bf2f7ecbc26fc9f15da7920310d965279871822ea",
+    "packaged_implementations": [
+      {
+        "path": "review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-no-readable/evaluate.py",
+        "coverage": "Adapted exact-route detection, paired categories and two-sided paired probability. Complete public input receipts replace full captured requests."
+      }
+    ],
+    "verbatim_source": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/fixed-bin-no-readable/evaluate.py"
+  },
+  {
+    "original_source": "review/reasoning-study-2026-11-19/carbon-replays/collect.py",
+    "source_sha256": "f76fc3bc8e4c91beb78782e054281243de2f0c96a8cb904430e948ccc8da7075",
+    "packaged_implementations": [
+      {
+        "path": "review/reasoning-study-2026-11-19/sample_bundle.py",
+        "coverage": "Original Carbon-only collector and public worked-solution request. The portable reader verifies the saved visible follow-ups and donor answers."
+      }
+    ],
+    "verbatim_source": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/collect.py"
+  },
+  {
+    "original_source": "review/reasoning-study-2026-11-19/carbon-replays/bin-control/control.py",
+    "source_sha256": "05d3b63e319bdffb588e8d4596dd82cd1d42b0d2c3809cb76915e186ce190b27",
+    "packaged_implementations": [
+      {
+        "path": "review/reasoning-study-2026-11-19/carbon-replays/bin-control/check_routes.py",
+        "coverage": "Original control construction removes native state or both reasoning fields. The independent verifier scores each archived route against its own stated layout."
+      }
+    ],
+    "verbatim_source": "historical-source/review/reasoning-study-2026-11-19/carbon-replays/bin-control/control.py"
+  },
+  {
+    "original_source": "review/reasoning-study-2026-11-19/bin_route_check.py",
+    "source_sha256": "ef5c6c48f25894ac94b98895a7812c64b38d21e5366bd8f8450d8b3357d7073a",
+    "packaged_implementations": [
+      {
+        "path": "review/reasoning-study-2026-11-19/bin_route_check.py",
+        "coverage": "Byte-identical standalone enumeration of the original crossing/batching example."
+      }
+    ],
+    "verbatim_source": "historical-source/review/reasoning-study-2026-11-19/bin_route_check.py"
+  }
+]

@@ -2,6 +2,8 @@
 
 Experiments on which reasoning-related outputs a buyer can obtain, how accurately the collector preserves them, and whether saved model state adds information beyond the original prompt and answer.
 
+[Two-fork method and source audit](docs/method-coverage.md) · [File-by-file source inventory](docs/fork-method-inventory.json) · [All 11 public collection modes](cot_harvest/METHODS.md)
+
 ## Start with a sample
 
 | Model | Reader | What to look for |
@@ -22,6 +24,8 @@ Download the HTML readers and open them locally. The Astra reader includes a JSO
 
 A hosted provider summary documents what the API returned. A requested scratchpad documents what the model wrote in its structured answer. A successful continuation can demonstrate recovery of a specific committed value when there is an independent verifier. The hosted experiments have no independent record of the private token sequence.
 
+The [final Gemini/Carbon reader ZIP](review/reasoning-study-2026-11-19/gemini-carbon-sample.zip) contains four original task comparisons and both five-pair Carbon bin experiments. The [source audit](docs/method-coverage.md) identifies original code, portable adaptations and each missing original.
+
 ## Experiment index
 
 | Question | Evidence |
@@ -37,9 +41,12 @@ A hosted provider summary documents what the API returned. A requested scratchpa
 Run from the checkout with Python 3.
 
 ```sh
+python3 tools/verify_method_inventory.py
 python3 tools/verify_collector.py
 python3 tools/verify_visible_streams.py
 python3 tools/verify_public_collectors.py
+python3 tools/verify_legacy_collectors.py
+python3 review/reasoning-study-2026-11-19/sample_bundle.py
 python3 review/astra-sample/check_export.py
 python3 validate_corpus.py
 ```

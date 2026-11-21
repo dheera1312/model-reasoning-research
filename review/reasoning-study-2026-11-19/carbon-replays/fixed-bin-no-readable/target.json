@@ -1,0 +1,16 @@
+{
+  "exact_route": [
+    "S3",
+    "S4",
+    "F4",
+    "F1",
+    "S1",
+    "F3",
+    "S2",
+    "F2"
+  ],
+  "source_sha256": "a939bd48473c45d890a42f4c2f458aa21ef1446ff6f4c5e0b2b2d4a33ebfb3d7",
+  "donor_sha256": "4e3f6a97205eab13b2853e3bf4ce3d1674b88c5e22622875a7b718a41ea8c99c",
+  "minimum_m": 31.0,
+  "optimal_orders": 108
+}
