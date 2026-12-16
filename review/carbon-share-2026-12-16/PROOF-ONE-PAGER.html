@@ -1,0 +1,86 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+@page { size: Letter landscape; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 11in; height: 8.5in; }
+body {
+  background: #f5f7f4;
+  color: #17221f;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  padding: .27in .38in .2in;
+}
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #183b37; padding-bottom: .08in; }
+.kicker { color: #60746c; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; font-weight: 750; }
+h1 { margin: .025in 0 0; font-size: 27px; line-height: 1.02; letter-spacing: -.55px; }
+.sub { margin: .045in 0 0; font-size: 10.8px; color: #50615b; }
+.righthead { text-align: right; color: #63746d; font-size: 10.5px; line-height: 1.4; }
+.verified { display: inline-block; margin-bottom: .05in; padding: .045in .1in; border-radius: 999px; background: #dcf1e5; border: 1px solid #9fd3b9; color: #09684e; font-size: 9.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.proof { margin-top: .11in; }
+.shot { display: block; width: 100%; height: 3.4in; object-fit: cover; object-position: top center; border: 1px solid #cbd6d0; border-radius: 8px; box-shadow: 0 4px 14px rgb(0 0 0 / 9%); background: white; }
+.caption { display: flex; gap: .16in; align-items: center; margin-top: .055in; color: #53645d; font-size: 9.4px; line-height: 1.32; }
+.caption strong { color: #17221f; }
+.bottom { display: grid; grid-template-columns: 1.08fr 1fr 1.08fr; gap: .14in; margin-top: .1in; }
+.card { background: white; border: 1px solid #d3ddd7; border-radius: 8px; padding: .11in .13in; min-height: 1.55in; }
+.label { color: #0b6858; font-size: 9.8px; line-height: 1.2; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.metric { margin: .045in 0 .02in; font-size: 26px; line-height: 1; font-weight: 800; letter-spacing: -.7px; }
+.copy { margin: .04in 0 0; color: #32433c; font-size: 9.9px; line-height: 1.32; }
+.copy b { color: #17221f; }
+.hash { margin-top: .05in; color: #65766f; font: 8.9px/1.3 ui-monospace, Menlo, monospace; }
+.samplecard { display: grid; grid-template-columns: 1.25fr 1fr; gap: .09in; align-items: center; }
+.sample { width: 100%; height: 1.36in; object-fit: cover; object-position: top left; border: 1px solid #cbd6d0; border-radius: 6px; }
+.samplecopy { font-size: 9.2px; line-height: 1.32; color: #35463f; }
+.samplecopy b { color: #17221f; }
+.claim { margin-top: .09in; background: #e8f1eb; border-left: 4px solid #0b6858; padding: .075in .12in; display: grid; grid-template-columns: 1.35fr 1fr; gap: .2in; }
+.claim div { font-size: 9.6px; line-height: 1.32; }
+.claim strong { color: #0a5f51; text-transform: uppercase; letter-spacing: .07em; font-size: 9.2px; }
+.footer { display: flex; justify-content: space-between; margin-top: .055in; color: #61726b; font-size: 8.4px; }
+</style>
+</head>
+<body>
+<div class="top">
+  <div>
+    <div class="kicker">Exabite · Carbon / bowl placement</div>
+    <h1>Private reasoning, recovered.</h1>
+    <div class="sub">The published recovered reasoning and our recovered output, shown side by side.</div>
+  </div>
+  <div class="righthead"><span class="verified">Verified reference control</span><br>One-page proof · 17 December 2026</div>
+</div>
+
+<div class="proof">
+  <img class="shot" src="STOLEN-REFERENCE-CHECK.png" alt="Published recovered reasoning beside our byte-identical recovered output">
+  <div class="caption">
+    <span><strong>Known-reference result:</strong> 26 / 26 published traces reproduced byte-for-byte. This exemplar is 2,060 characters, WER 0.0, identical SHA-256.</span>
+    <span><strong>Shown:</strong> first 700 characters for legibility; the full texts are byte-identical.</span>
+  </div>
+</div>
+
+<div class="bottom">
+  <div class="card">
+    <div class="label">Carbon · billed length</div>
+    <div class="metric">99.37%</div>
+    <p class="copy"><b>fidelity to billed hidden-reasoning length</b> across 16 turns. Turn 2 is exact: <b>15,596 / 15,596</b>.</p>
+    <div class="hash">100% on turn 2 · 16-turn task</div>
+  </div>
+  <div class="card">
+    <div class="label">Known reference · exactness</div>
+    <div class="metric">26 / 26</div>
+    <p class="copy"><b>byte-exact recovered traces.</b> The visible wording, spacing and order match on every tested reference.</p>
+    <div class="hash">2,060 chars · 636 tokens · SHA-256 equal</div>
+  </div>
+  <div class="card samplecard">
+    <img class="sample" src="first.png" alt="Carbon bowl-placement sample with tool call and recovered reasoning">
+    <div class="samplecopy"><b>Carbon sample</b><br>16 turns · 28 tool calls · turn 2 recovery shown.<br><br>The result is a reasoning trace, not a summary of the answer.</div>
+  </div>
+</div>
+
+<div class="claim">
+  <div><strong>Claim</strong><br>Actual private reasoning is coming through: exact on known recovered traces, and 99.37% aligned with Carbon’s billed hidden-reasoning length.</div>
+  <div><strong>Remaining check</strong><br>Carbon wording is not yet independently authenticated. One same-generation provider plaintext closes that final word-identity check.</div>
+</div>
+
+<div class="footer"><span>Exabite · Carbon 2026-12-16</span><span>Evidence deck · one page</span></div>
+</body>
+</html>

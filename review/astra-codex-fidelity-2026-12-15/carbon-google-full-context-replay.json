@@ -1,0 +1,42 @@
+{
+  "test": "full_context_no_images_signed_turn",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "decoder": "google/gemini-4-carbon",
+  "provider_returned": "Google AI Studio",
+  "elapsed_s": 17.08,
+  "content_chars": 597,
+  "content_bytes": 597,
+  "sealed_plaintext_bytes": 51837,
+  "delta_bytes": -51240,
+  "content_sha256": "92110a8ce33558845c485b832152b197b0e4d550c557bfb2bd8ddc2d00c9b279",
+  "content": "I reviewed the initial external camera, wrist camera, and proprioception observations to locate the target bowl next to the small ramekin and relate the camera views to the robot's world axes. Because the target bowl sat near the edge of the initial wrist view and is too wide to straddle across its full diameter, I chose to first move to a safe hover over the bowl while opening the fingers fully so I could obtain a clear overhead view before grasping an unobstructed side of the rim. I then commanded that high-clearance approach translation above the target bowl with the gripper set to open.",
+  "usage": {
+    "prompt_tokens": 22004,
+    "completion_tokens": 1153,
+    "total_tokens": 23157,
+    "cost": 0.111076,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.111076,
+      "upstream_inference_prompt_cost": 0.088016,
+      "upstream_inference_completions_cost": 0.02306
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1035,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "id": "gen-1797374308-8l9rLOKq5oYXS2wqhuUt",
+  "finish_reason": "stop",
+  "tool_calls": null,
+  "error": null,
+  "http_body": null
+}

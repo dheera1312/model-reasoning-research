@@ -1,0 +1,45 @@
+{
+  "test": "paper_gemini_replay_duplicate_prefill_continue",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "source_signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "decoder": "google/gemini-4-carbon",
+  "provider_returned": "Google AI Studio",
+  "elapsed_s": 6.91,
+  "request_sha256": "5b3ea2776873d77dcc3508619c8df9addb76dca76f1d30dbd50fbb2368cba502",
+  "signature_payload_bytes": 51870,
+  "sealed_plaintext_bytes": 51837,
+  "content_chars": 203,
+  "content_bytes": 203,
+  "delta_bytes": -51634,
+  "content_sha256": "d2e3f515be76b55d033a05417a3189dd4f18530eea64e3d6afd43d9720704633",
+  "content": "It looks like we got started without any context! Could you please clarify what you would like me to duplicate or continue working on? Feel free to paste the text or describe the task you need help with.",
+  "provider_summary_chars": 13332,
+  "provider_summary_bytes": 13332,
+  "usage": {
+    "prompt_tokens": 265,
+    "completion_tokens": 103,
+    "total_tokens": 368,
+    "cost": 0.00312,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00312,
+      "upstream_inference_prompt_cost": 0.00106,
+      "upstream_inference_completions_cost": 0.00206
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 61,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "id": "gen-1797373018-ZrVJy4Ok4PKECwFKghqE",
+  "finish_reason": "stop",
+  "error": null,
+  "http_body": null
+}

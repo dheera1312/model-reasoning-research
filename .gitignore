@@ -20,3 +20,5 @@ __pycache__/
 *.partial
 *.partial.*
 raw-captures/
+!review/known-reasoning-2026-12-16/raw-captures/
+!review/known-reasoning-2026-12-16/raw-captures/**

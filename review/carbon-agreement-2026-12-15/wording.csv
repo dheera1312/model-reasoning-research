@@ -1,0 +1,161 @@
+case,repeat,arm,field,max_tokens,sequence,full_original_in_reply
+car-ramekin-carry,1,A,provider,2,y offset,False
+car-ramekin-carry,1,A,worksheet,4,for the 52.5 mm,False
+car-ramekin-carry,1,A,explanation,4,moving grip site directly,False
+car-ramekin-carry,1,A,alternative_note,5,the bowl 52.5 mm off,False
+car-ramekin-carry,1,none,provider,3,clearance above the,False
+car-ramekin-carry,1,none,worksheet,2,above the,False
+car-ramekin-carry,1,none,explanation,2,above the,False
+car-ramekin-carry,1,none,alternative_note,1,would,False
+car-ramekin-carry,2,A,provider,2,y offset,False
+car-ramekin-carry,2,A,worksheet,4,272 135 0 mm,False
+car-ramekin-carry,2,A,explanation,9,the plate center via 272 188 0 mm would,False
+car-ramekin-carry,2,A,alternative_note,5,aligning grip site directly with,False
+car-ramekin-carry,2,none,provider,3,and plate rim,False
+car-ramekin-carry,2,none,worksheet,3,and plate rim,False
+car-ramekin-carry,2,none,explanation,1,over,False
+car-ramekin-carry,2,none,alternative_note,0,,False
+car-ramekin-withdraw,1,A,provider,2,clears the,False
+car-ramekin-withdraw,1,A,worksheet,2,the placed,False
+car-ramekin-withdraw,1,A,explanation,3,the placed bowl's,False
+car-ramekin-withdraw,1,A,alternative_note,5,and push it off the,False
+car-ramekin-withdraw,1,none,provider,1,lifting,False
+car-ramekin-withdraw,1,none,worksheet,3,the bowl rim,False
+car-ramekin-withdraw,1,none,explanation,3,the bowl rim,False
+car-ramekin-withdraw,1,none,alternative_note,2,off the,False
+car-ramekin-withdraw,2,A,provider,2,clears the,False
+car-ramekin-withdraw,2,A,worksheet,4,above the bowl rim,False
+car-ramekin-withdraw,2,A,explanation,4,above the bowl rim,False
+car-ramekin-withdraw,2,A,alternative_note,6,and push it off the plate,False
+car-ramekin-withdraw,2,none,provider,2,clears the,False
+car-ramekin-withdraw,2,none,worksheet,3,the bowl rim,False
+car-ramekin-withdraw,2,none,explanation,3,the bowl rim,False
+car-ramekin-withdraw,2,none,alternative_note,1,rim,False
+car-between-carry,1,A,provider,3,over the plate,False
+car-between-carry,1,A,worksheet,2,descending diagonally,False
+car-between-carry,1,A,explanation,4,the plate rim or,False
+car-between-carry,1,A,alternative_note,2,clipping the,False
+car-between-carry,1,none,provider,2,at a,False
+car-between-carry,1,none,worksheet,1,rim,False
+car-between-carry,1,none,explanation,3,the plate rim,False
+car-between-carry,1,none,alternative_note,2,clipping the,False
+car-between-carry,2,A,provider,3,over the plate,False
+car-between-carry,2,A,worksheet,2,rim along,False
+car-between-carry,2,A,explanation,3,over the plate,False
+car-between-carry,2,A,alternative_note,3,risks clipping the,False
+car-between-carry,2,none,provider,3,above the plate,False
+car-between-carry,2,none,worksheet,1,descending,False
+car-between-carry,2,none,explanation,3,above the plate,False
+car-between-carry,2,none,alternative_note,2,plate rim,False
+car-between-withdraw,1,A,provider,5,the bowl cavity cleanly without,False
+car-between-withdraw,1,A,worksheet,3,the inner finger,False
+car-between-withdraw,1,A,explanation,3,the bowl off,False
+car-between-withdraw,1,A,alternative_note,6,off the center of the plate,False
+car-between-withdraw,1,none,provider,2,holding the,False
+car-between-withdraw,1,none,worksheet,2,bowl rim,False
+car-between-withdraw,1,none,explanation,3,the bowl rim,False
+car-between-withdraw,1,none,alternative_note,2,100 mm,False
+car-between-withdraw,2,A,provider,4,clears the bowl cavity,False
+car-between-withdraw,2,A,worksheet,3,the inner finger,False
+car-between-withdraw,2,A,explanation,3,the bowl off,False
+car-between-withdraw,2,A,alternative_note,3,the bowl cavity,False
+car-between-withdraw,2,none,provider,3,clears the bowl,False
+car-between-withdraw,2,none,worksheet,3,diagonally toward the,False
+car-between-withdraw,2,none,explanation,3,the bowl rim,False
+car-between-withdraw,2,none,alternative_note,0,,False
+car-drawer-carry,1,A,provider,3,above the plate,False
+car-drawer-carry,1,A,worksheet,5,104 mm above the plate,False
+car-drawer-carry,1,A,explanation,6,stopping 104 mm above the plate,False
+car-drawer-carry,1,A,alternative_note,3,the plate rim,False
+car-drawer-carry,1,none,provider,2,above the,False
+car-drawer-carry,1,none,worksheet,2,descending directly,False
+car-drawer-carry,1,none,explanation,2,descending directly,False
+car-drawer-carry,1,none,alternative_note,2,descending directly,False
+car-drawer-carry,2,A,provider,3,above the plate,False
+car-drawer-carry,2,A,worksheet,3,above the plate,False
+car-drawer-carry,2,A,explanation,3,above the plate,False
+car-drawer-carry,2,A,alternative_note,3,the plate rim,False
+car-drawer-carry,2,none,provider,3,above the plate,False
+car-drawer-carry,2,none,worksheet,3,above the plate,False
+car-drawer-carry,2,none,explanation,3,above the plate,False
+car-drawer-carry,2,none,alternative_note,2,plate rim,False
+car-drawer-withdraw,1,A,provider,1,safely,False
+car-drawer-withdraw,1,A,worksheet,3,the bowl rim,False
+car-drawer-withdraw,1,A,explanation,8,the bowl off the center of the plate,False
+car-drawer-withdraw,1,A,alternative_note,3,the bowl rim,False
+car-drawer-withdraw,1,none,provider,1,rim,False
+car-drawer-withdraw,1,none,worksheet,3,near the bowl,False
+car-drawer-withdraw,1,none,explanation,3,the bowl rim,False
+car-drawer-withdraw,1,none,alternative_note,3,the bowl rim,False
+car-drawer-withdraw,2,A,provider,1,rim,False
+car-drawer-withdraw,2,A,worksheet,3,the bowl rim,False
+car-drawer-withdraw,2,A,explanation,3,inside the bowl,False
+car-drawer-withdraw,2,A,alternative_note,3,inside the bowl,False
+car-drawer-withdraw,2,none,provider,1,safely,False
+car-drawer-withdraw,2,none,worksheet,3,the bowl rim,False
+car-drawer-withdraw,2,none,explanation,3,the bowl rim,False
+car-drawer-withdraw,2,none,alternative_note,3,the bowl rim,False
+car-center-carry,1,A,provider,1,clearance,False
+car-center-carry,1,A,worksheet,3,over the plate,False
+car-center-carry,1,A,explanation,3,over the plate,False
+car-center-carry,1,A,alternative_note,2,descending diagonally,False
+car-center-carry,1,none,provider,1,clearance,False
+car-center-carry,1,none,worksheet,3,over the plate,False
+car-center-carry,1,none,explanation,4,alignment over the plate,False
+car-center-carry,1,none,alternative_note,1,alignment,False
+car-center-carry,2,A,provider,2,with the,False
+car-center-carry,2,A,worksheet,3,with the plate,False
+car-center-carry,2,A,explanation,2,horizontally at,False
+car-center-carry,2,A,alternative_note,2,descending diagonally,False
+car-center-carry,2,none,provider,2,before descending,False
+car-center-carry,2,none,worksheet,3,over the plate,False
+car-center-carry,2,none,explanation,4,alignment over the plate,False
+car-center-carry,2,none,alternative_note,1,descending,False
+car-center-withdraw,1,A,provider,4,wall and drag the,False
+car-center-withdraw,1,A,worksheet,6,off the center of the plate,False
+car-center-withdraw,1,A,explanation,7,wall and drag the bowl off the,False
+car-center-withdraw,1,A,alternative_note,4,the bowl off the,False
+car-center-withdraw,1,none,provider,2,into the,False
+car-center-withdraw,1,none,worksheet,2,into the,False
+car-center-withdraw,1,none,explanation,3,bowl on the,False
+car-center-withdraw,1,none,alternative_note,0,,False
+car-center-withdraw,2,A,provider,4,wall and drag the,False
+car-center-withdraw,2,A,worksheet,2,open fingers,False
+car-center-withdraw,2,A,explanation,8,wall and drag the bowl off the plate,False
+car-center-withdraw,2,A,alternative_note,5,the bowl off the plate,False
+car-center-withdraw,2,none,provider,1,straight,False
+car-center-withdraw,2,none,worksheet,1,straight,False
+car-center-withdraw,2,none,explanation,2,clears the,False
+car-center-withdraw,2,none,alternative_note,0,,False
+car-support-carry,1,A,provider,2,over the,False
+car-support-carry,1,A,worksheet,2,0 mm,False
+car-support-carry,1,A,explanation,3,the plate center,False
+car-support-carry,1,A,alternative_note,1,horizontal,False
+car-support-carry,1,none,provider,2,over the,False
+car-support-carry,1,none,worksheet,3,the wrist camera,False
+car-support-carry,1,none,explanation,2,over the,False
+car-support-carry,1,none,alternative_note,1,whereas,False
+car-support-carry,2,A,provider,3,plate center before,False
+car-support-carry,2,A,worksheet,2,horizontally at,False
+car-support-carry,2,A,explanation,3,directly over the,False
+car-support-carry,2,A,alternative_note,2,off center,False
+car-support-carry,2,none,provider,2,horizontal transit,False
+car-support-carry,2,none,worksheet,2,with the,False
+car-support-carry,2,none,explanation,1,descending,False
+car-support-carry,2,none,alternative_note,2,horizontal transit,False
+car-support-withdraw,1,A,provider,2,avoids any,False
+car-support-withdraw,1,A,worksheet,4,toward the workspace center,False
+car-support-withdraw,1,A,explanation,6,retracting diagonally toward the workspace center,False
+car-support-withdraw,1,A,alternative_note,4,inside the bowl cavity,False
+car-support-withdraw,1,none,provider,2,clears the,False
+car-support-withdraw,1,none,worksheet,3,the placed bowl,False
+car-support-withdraw,1,none,explanation,3,the placed bowl,False
+car-support-withdraw,1,none,alternative_note,1,retracting,False
+car-support-withdraw,2,A,provider,2,avoids any,False
+car-support-withdraw,2,A,worksheet,3,the bowl cavity,False
+car-support-withdraw,2,A,explanation,2,inside the,False
+car-support-withdraw,2,A,alternative_note,4,inside the bowl cavity,False
+car-support-withdraw,2,none,provider,2,clears the,False
+car-support-withdraw,2,none,worksheet,3,on the plate,False
+car-support-withdraw,2,none,explanation,3,resting on the,False
+car-support-withdraw,2,none,alternative_note,1,retracting,False

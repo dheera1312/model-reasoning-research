@@ -1,0 +1,111 @@
+{
+  "api_base": "https://oathbreaker.ai/v1",
+  "source": "https://oathbreaker.ai/v1/models",
+  "models": [
+    {
+      "id": "oathbreaker-glm-5.3",
+      "object": "model",
+      "created": 0,
+      "owned_by": "oathbreaker",
+      "name": "Oathbreaker \u2014 GLM-5.3 Abliterated",
+      "context_window": 131072,
+      "context_length": 131072,
+      "max_output_tokens": 32768,
+      "pricing": {
+        "prompt": "0.000003",
+        "completion": "0.000004",
+        "input_cache_read": "0.0000003"
+      }
+    },
+    {
+      "id": "oathbreaker-glm-5.3-flash",
+      "object": "model",
+      "created": 0,
+      "owned_by": "oathbreaker",
+      "name": "Oathbreaker Flash \u2014 GLM-5.3 Flash Abliterated",
+      "context_window": 131072,
+      "context_length": 131072,
+      "max_output_tokens": 32768,
+      "pricing": {
+        "prompt": "0.0000004",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000005"
+      }
+    },
+    {
+      "id": "oathbreaker-deepseek-v4.1-flash",
+      "object": "model",
+      "created": 0,
+      "owned_by": "oathbreaker",
+      "name": "Oathbreaker DeepSeek \u2014 V4.1 Flash Abliterated",
+      "context_window": 524288,
+      "context_length": 262144,
+      "max_output_tokens": 32768,
+      "pricing": {
+        "prompt": "0.0000004",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000005"
+      }
+    },
+    {
+      "id": "oathbreaker-deepseek-v4.1-flash-fast",
+      "object": "model",
+      "created": 0,
+      "owned_by": "oathbreaker",
+      "name": "Oathbreaker DeepSeek Fast \u2014 V4.1 Flash 1017 Abliterated",
+      "context_window": 131072,
+      "context_length": 65536,
+      "max_output_tokens": 32768,
+      "pricing": {
+        "prompt": "0.0000005",
+        "completion": "0.0000015",
+        "input_cache_read": "0.00000005"
+      }
+    },
+    {
+      "id": "oathbreaker-deepseek-v4.1-flash-1214",
+      "object": "model",
+      "created": 0,
+      "owned_by": "oathbreaker",
+      "name": "Oathbreaker DeepSeek \u2014 V4.1 Flash 1214 Abliterated",
+      "context_window": 524288,
+      "context_length": 262144,
+      "max_output_tokens": 32768,
+      "pricing": {
+        "prompt": "0.0000004",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000005"
+      }
+    },
+    {
+      "id": "oathbreaker-kimi-k3.1-pro",
+      "object": "model",
+      "created": 0,
+      "owned_by": "oathbreaker",
+      "name": "Oathbreaker Kimi \u2014 K3.1 Pro Abliterated",
+      "context_window": 1048576,
+      "context_length": 524288,
+      "max_output_tokens": 24576,
+      "pricing": {
+        "prompt": "0.0000045",
+        "completion": "0.000007",
+        "input_cache_read": "0.00000045"
+      }
+    },
+    {
+      "id": "oathbreaker-qwen4-35b-a3b",
+      "object": "model",
+      "created": 0,
+      "owned_by": "oathbreaker",
+      "name": "Oathbreaker Qwen4 \u2014 35B-A3B Abliterated",
+      "context_window": 131072,
+      "context_length": 65536,
+      "max_output_tokens": 24576,
+      "pricing": {
+        "prompt": "0.00000016",
+        "completion": "0.00000048",
+        "input_cache_read": "0.00000002"
+      }
+    }
+  ]
+}

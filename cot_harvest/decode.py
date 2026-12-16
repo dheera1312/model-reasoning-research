@@ -1,13 +1,23 @@
-"""Reconcile visible text samples offline using the historical line-selection algorithm.
-
-The default inputs are three archived public solutions to the Gemini bin task.
-target_chars controls length-based candidate selection. It does not measure hidden tokens.
-"""
+"""Evaluate the first saved reply verbatim. Only the legacy demo reconciles samples."""
 import argparse
+from hashlib import sha256
 import json
 from pathlib import Path
 import re
 from statistics import median
+
+
+def first_attempt(samples):
+    """Freeze input order. A missing or empty first attempt cannot be replaced by a retry."""
+    if not samples:
+        raise ValueError("At least one planned attempt is required")
+    text = samples[0]
+    if text is not None and not isinstance(text, str):
+        raise TypeError("Expected the raw text of the first attempt or None")
+    return {"policy": "first", "attempts": len(samples), "index": 0,
+            "status": "missing" if text is None else "empty" if not text.strip() else "present",
+            "sha256": sha256(text.encode()).hexdigest() if text is not None else None,
+            "text": text}
 
 def _parse_block(t: str) -> str:
     t = (t or "").strip()
@@ -72,11 +82,31 @@ def reconcile_samples(samples, target_chars=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("samples", nargs="*", type=Path, help="UTF-8 files with visible replies")
-    parser.add_argument("--target-chars", type=int, help="Defaults to the median sample length")
+    parser.add_argument("--reference", type=Path, help="Known UTF-8 text, opened after freezing attempt one")
+    parser.add_argument("--historical", action="store_true", help="Run the old line-selection demo only")
+    parser.add_argument("--target-chars", type=int, help="Historical demo only")
     args = parser.parse_args()
     control = Path(__file__).resolve().parents[1] / "review/gemini-bin-replay-control"
     paths = args.samples or [control / f"solution-no-block-{i}/output.txt" for i in (1, 2, 3)]
-    result = reconcile_samples([p.read_text(encoding="utf-8") for p in paths], args.target_chars)
+    if args.reference and (args.historical or not args.samples):
+        parser.error("Supply actual attempts without --historical when using a reference")
+    legacy = args.historical or not args.samples
+    if args.target_chars is not None and not legacy:
+        parser.error("Length targets are disabled for evaluation")
+    if legacy:
+        result = reconcile_samples([p.read_text(encoding="utf-8") for p in paths], args.target_chars)
+        result["policy"] = "historical_selection_demo"
+    else:
+        # Path.read_text would silently normalize CRLF.
+        first = paths[0]
+        result = first_attempt([first.read_bytes().decode() if first.is_file() else None])
+        result["attempts"] = len(paths)
+        if args.reference:
+            if __package__:
+                from .known import compare
+            else:
+                from known import compare
+            result["comparison"] = compare(args.reference.read_bytes().decode(), result["text"])
     print(json.dumps(result, indent=2, ensure_ascii=False))
 
 

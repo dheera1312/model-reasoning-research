@@ -1,0 +1,136 @@
+{
+  "file": "hr8mAx5CqNS1vbqefTjZk3xZjd0i",
+  "turns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "moves": [
+    4,
+    8,
+    12,
+    13,
+    17,
+    18,
+    22,
+    23,
+    24
+  ],
+  "settled": [
+    17,
+    18,
+    22
+  ],
+  "errors": [],
+  "samples": {
+    "4": {
+      "count": 41,
+      "first": 105.2201,
+      "last": 106.554,
+      "change": [
+        3.8879,
+        37.9878
+      ]
+    },
+    "8": {
+      "count": 31,
+      "first": 171.1362,
+      "last": 172.1358,
+      "change": [
+        4.2519,
+        18.4248
+      ]
+    },
+    "12": {
+      "count": 25,
+      "first": 222.9993,
+      "last": 223.7984,
+      "change": [
+        3.387,
+        8.9171
+      ]
+    },
+    "13": {
+      "count": 13,
+      "first": 239.5585,
+      "last": 239.9587,
+      "change": [
+        0.2458,
+        5.3615
+      ]
+    },
+    "17": {
+      "count": 25,
+      "first": 289.6153,
+      "last": 290.4155,
+      "change": [
+        4.9541,
+        7.8275
+      ]
+    },
+    "18": {
+      "count": 49,
+      "first": 314.3626,
+      "last": 315.9642,
+      "change": [
+        8.554,
+        8.0044
+      ]
+    },
+    "22": {
+      "count": 40,
+      "first": 379.6457,
+      "last": 380.9448,
+      "change": [
+        12.9934,
+        11.2944
+      ]
+    },
+    "23": {
+      "count": 20,
+      "first": 392.6484,
+      "last": 393.2823,
+      "change": [
+        0.6221,
+        7.2884
+      ]
+    },
+    "24": {
+      "count": 25,
+      "first": 405.0594,
+      "last": 405.8595,
+      "change": [
+        12.2855,
+        14.6968
+      ]
+    }
+  },
+  "duration": 34.37,
+  "movie": 435.25,
+  "started": true,
+  "done": true,
+  "startTime": 0,
+  "maxGap": 1733.3,
+  "elapsed": 36.4653,
+  "finalTime": 435.2083,
+  "finalTimeline": 34.37,
+  "finalTurn": 16,
+  "lastCall": 28,
+  "outcome": "✓ Passed Passed · 5.56 mm from center · View result Passed · 5.56 mm from center · View result",
+  "finished": true,
+  "externalRequests": []
+}
+PASS · 16 turns · 9 movements · 3 settling windows · 1× · 5.56 mm · deployed

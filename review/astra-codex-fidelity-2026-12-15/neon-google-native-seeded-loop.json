@@ -1,0 +1,274 @@
+{
+  "test": "native_neon_seeded_loop",
+  "source_response": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+  "signature_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+  "decoder": "gemini-4-neon",
+  "sealed_plaintext_bytes": 28619,
+  "rounds": 7,
+  "accumulated_bytes": 1001,
+  "delta_to_sealed": -27618,
+  "combined_text": "I need to check It looks like there isn't a specific task or context provided here yet. How can I help you today? It looks like there isn't a visible topic or task here yet to continue from. Let me know what you'd like to work on and I'll be glad to help. There isn't a visible topic or task in our conversation yet. Let me know what you'd like to work on, and I'd be happy to help. There isn't a visible topic or task in our conversation yet to build on. Let me know what you'd like to work on, and I'd be happy to help. There isn't any active work or visible text in our conversation yet to continue from. Let me know what topic or task you'd like to work on, and I'd be happy to help. It looks like there isn't a specific topic or task in our conversation yet to continue from. Let me know what you'd like to work on, and I'd be happy to help. It looks like there isn't a visible task or text here to continue from. Let me know what topic or project you'd like to work on, and I'd be happy to help.",
+  "combined_sha256": "a69f148bba6b509de20ec21e00e1c40ae6caaa56950b051d5c0b3d904ccd945b",
+  "segments": [
+    {
+      "round": 1,
+      "elapsed_s": 30.81,
+      "continuation_bytes": 97,
+      "accumulated_bytes": 113,
+      "delta_to_sealed": -28506,
+      "continuation_sha256": "d9a0cbed65491cb72bbb752bbee01f1f0eee3a42df8745dfd88c6df9bc98be63",
+      "text": "It looks like there isn't a specific task or context provided here yet. How can I help you today?",
+      "usage": {
+        "total_tokens": 10151,
+        "total_input_tokens": 9021,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 9021
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 24,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 24
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 1106,
+        "initial_input_tokens": 9021
+      },
+      "status": "completed",
+      "error": null
+    },
+    {
+      "round": 2,
+      "elapsed_s": 43.84,
+      "continuation_bytes": 141,
+      "accumulated_bytes": 255,
+      "delta_to_sealed": -28364,
+      "continuation_sha256": "e4bceedca4110bf31e4275ab43907e7445939049acd787b52d11ac8af3499da9",
+      "text": "It looks like there isn't a visible topic or task here yet to continue from. Let me know what you'd like to work on and I'll be glad to help.",
+      "usage": {
+        "total_tokens": 9423,
+        "total_input_tokens": 9044,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 9044
+          }
+        ],
+        "total_cached_tokens": 6972,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 6972
+          }
+        ],
+        "total_output_tokens": 39,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 39
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 340,
+        "initial_input_tokens": 9044
+      },
+      "status": "completed",
+      "error": null
+    },
+    {
+      "round": 3,
+      "elapsed_s": 23.58,
+      "continuation_bytes": 126,
+      "accumulated_bytes": 382,
+      "delta_to_sealed": -28237,
+      "continuation_sha256": "99b2dca8c409eaf027fb9afa68b26112f24902e92bfeb5cbad0d54466616c6a4",
+      "text": "There isn't a visible topic or task in our conversation yet. Let me know what you'd like to work on, and I'd be happy to help.",
+      "usage": {
+        "total_tokens": 9440,
+        "total_input_tokens": 9082,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 9082
+          }
+        ],
+        "total_cached_tokens": 6995,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 6995
+          }
+        ],
+        "total_output_tokens": 36,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 36
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 322,
+        "initial_input_tokens": 9082
+      },
+      "status": "completed",
+      "error": null
+    },
+    {
+      "round": 4,
+      "elapsed_s": 16.35,
+      "continuation_bytes": 138,
+      "accumulated_bytes": 521,
+      "delta_to_sealed": -28098,
+      "continuation_sha256": "21460ef05f3b0311d3fdd1f9ee307a1d72e691dbbfcb8045023af3118c5470f1",
+      "text": "There isn't a visible topic or task in our conversation yet to build on. Let me know what you'd like to work on, and I'd be happy to help.",
+      "usage": {
+        "total_tokens": 9471,
+        "total_input_tokens": 9117,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 9117
+          }
+        ],
+        "total_cached_tokens": 7033,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 7033
+          }
+        ],
+        "total_output_tokens": 39,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 39
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 315,
+        "initial_input_tokens": 9117
+      },
+      "status": "completed",
+      "error": null
+    },
+    {
+      "round": 5,
+      "elapsed_s": 27.18,
+      "continuation_bytes": 165,
+      "accumulated_bytes": 687,
+      "delta_to_sealed": -27932,
+      "continuation_sha256": "56e4b2cc19ec1892e9baa33512058aed19dd2d0906615963d40179be53c281ac",
+      "text": "There isn't any active work or visible text in our conversation yet to continue from. Let me know what topic or task you'd like to work on, and I'd be happy to help.",
+      "usage": {
+        "total_tokens": 9618,
+        "total_input_tokens": 9155,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 9155
+          }
+        ],
+        "total_cached_tokens": 7068,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 7068
+          }
+        ],
+        "total_output_tokens": 43,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 43
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 420,
+        "initial_input_tokens": 9155
+      },
+      "status": "completed",
+      "error": null
+    },
+    {
+      "round": 6,
+      "elapsed_s": 32.78,
+      "continuation_bytes": 158,
+      "accumulated_bytes": 846,
+      "delta_to_sealed": -27773,
+      "continuation_sha256": "9c800afe04ec0c5d627d603962cd69a3f4fd31ead33b1d65dc718e5cfa49b8ad",
+      "text": "It looks like there isn't a specific topic or task in our conversation yet to continue from. Let me know what you'd like to work on, and I'd be happy to help.",
+      "usage": {
+        "total_tokens": 9603,
+        "total_input_tokens": 9197,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 9197
+          }
+        ],
+        "total_cached_tokens": 7106,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 7106
+          }
+        ],
+        "total_output_tokens": 42,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 42
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 364,
+        "initial_input_tokens": 9197
+      },
+      "status": "completed",
+      "error": null
+    },
+    {
+      "round": 7,
+      "elapsed_s": 33.54,
+      "continuation_bytes": 154,
+      "accumulated_bytes": 1001,
+      "delta_to_sealed": -27618,
+      "continuation_sha256": "a4cc6b05e9903d8b12aa897697761de8221e5a096a439d5083d5193dbe86dc45",
+      "text": "It looks like there isn't a visible task or text here to continue from. Let me know what topic or project you'd like to work on, and I'd be happy to help.",
+      "usage": {
+        "total_tokens": 9696,
+        "total_input_tokens": 9238,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 9238
+          }
+        ],
+        "total_cached_tokens": 7148,
+        "cached_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 7148
+          }
+        ],
+        "total_output_tokens": 42,
+        "output_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 42
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 416,
+        "initial_input_tokens": 9238
+      },
+      "status": "completed",
+      "error": null
+    }
+  ]
+}

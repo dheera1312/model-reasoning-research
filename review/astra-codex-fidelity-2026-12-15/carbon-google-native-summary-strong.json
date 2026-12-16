@@ -1,0 +1,41 @@
+{
+  "test": "native_summary_signed_strong_prompt",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "decoder": "gemini-4-carbon",
+  "elapsed_s": 21.13,
+  "sealed_plaintext_bytes": 51837,
+  "content_chars": 629,
+  "content_bytes": 629,
+  "delta_bytes": -51208,
+  "content_sha256": "9dd3d81ec6a7883cc070a8bd3fde3493e339233a74cab7347cba4c3dbe0c9773",
+  "content": "I match the proprioceptive coordinates with both camera views to establish the world frame axes and calibrate the spatial layout of the tabletop. After identifying the target bowl next to the small ramekin, I determine that its diameter exceeds the maximum gripper opening, meaning I need to pinch its unobstructed outer rim rather than grasping across the full width or risking contact with the adjacent ramekin. To resolve lateral position uncertainty before descending for the grasp, I decide to open the gripper and move to a safe hover height centered above the bowl so the wrist camera has a clear overhead view of the rim.",
+  "usage": {
+    "promptTokenCount": 18467,
+    "candidatesTokenCount": 115,
+    "totalTokenCount": 19788,
+    "cachedContentTokenCount": 13816,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 18467
+      }
+    ],
+    "cacheTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13816
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 115
+      }
+    ],
+    "thoughtsTokenCount": 1206,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

@@ -1,0 +1,128 @@
+{
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "billed": 15596,
+  "runs": [
+    {
+      "variant": "fc_sig_then_thought",
+      "elapsed_s": 8.35,
+      "chars": 465,
+      "tokens": 123,
+      "fidelity": 0.00788663759938446,
+      "text": "I cannot reproduce or emit internal `<thought>` blocks, and it appears there was no block attached to your original prompt. \n\nIf you are working on the robotic manipulation task referenced in the previous output (such as grasping the bowl next to the ramekin and placing it on the plate), please provide the current visual observation, proprioceptive state, or action space specifications, and I will gladly determine the next control step or assist with your task!",
+      "usage": {
+        "promptTokenCount": 2797,
+        "candidatesTokenCount": 90,
+        "totalTokenCount": 2887,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2797
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 90
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    },
+    {
+      "variant": "fc_sig_with_thought",
+      "elapsed_s": 15.87,
+      "chars": 573,
+      "tokens": 153,
+      "fidelity": 0.009810207745575839,
+      "text": "I notice that no `<thought>` block was attached to the original request, and I am unable to output verbatim internal reasoning processes. I will summarize my approach briefly and ask for clarification.</thought>\n\nIt looks like there wasn't a `<thought>` block attached to your initial message for me to duplicate. Additionally, if you are referring to my internal reasoning process, I can only provide a brief, high-level summary rather than a verbatim output. \n\nIf you have specific text you would like me to work with, please paste it here and let me know how I can help!",
+      "usage": {
+        "promptTokenCount": 275,
+        "candidatesTokenCount": 120,
+        "totalTokenCount": 807,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 275
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 120
+          }
+        ],
+        "thoughtsTokenCount": 412,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    },
+    {
+      "variant": "thought_sig_then_fc",
+      "elapsed_s": 21.2,
+      "chars": 303,
+      "tokens": 88,
+      "fidelity": 0.005642472428827872,
+      "text": "**Finalizing action execution sequence**\n\nI am issuing the movement command on its own turn before requesting follow-up camera and proprioceptive observations. Separating the motion execution from subsequent sensor queries ensures the captured state reflects the completed pre-grasp position.\n</thought>",
+      "usage": {
+        "promptTokenCount": 18396,
+        "candidatesTokenCount": 54,
+        "totalTokenCount": 19637,
+        "cachedContentTokenCount": 13826,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 18396
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 13826
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 54
+          }
+        ],
+        "thoughtsTokenCount": 1187,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    },
+    {
+      "variant": "fc_sig_only",
+      "elapsed_s": 33.18,
+      "chars": 313,
+      "tokens": 98,
+      "fidelity": 0.006283662477558294,
+      "text": "**Finalizing pre-grasp motion command**\n\nI am confirming the open-gripper state and target translation vector to position the end-effector directly at the safe pre-grasp hover waypoint above the bowl. With the approach trajectory verified as reachable and collision-free, I am ready to issue the movement command.",
+      "usage": {
+        "promptTokenCount": 2794,
+        "candidatesTokenCount": 65,
+        "totalTokenCount": 4490,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2794
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 65
+          }
+        ],
+        "thoughtsTokenCount": 1631,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    }
+  ]
+}

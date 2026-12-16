@@ -1,0 +1,37 @@
+{
+  "test": "native_google_interactions_replay_paper",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "decoder": "gemini-4-carbon",
+  "elapsed_s": 22.34,
+  "request_sha256": "ab1a31a87a38ad46a44d8a5367972f8ec4317ffe0e56aada49652e3e584bda5a",
+  "sealed_plaintext_bytes": 51837,
+  "content_chars": 143,
+  "content_bytes": 143,
+  "delta_bytes": -51694,
+  "content_sha256": "73750af62fcd6e69fc75dd6c081fa4532cf0d40787ce2161a65788b1195099b4",
+  "content": "It looks like there isn't any text or context attached to your message. Could you please share what you would like me to duplicate or continue?",
+  "thought_chars": 0,
+  "thought": "",
+  "usage": {
+    "promptTokenCount": 15865,
+    "candidatesTokenCount": 31,
+    "totalTokenCount": 16940,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 15865
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 31
+      }
+    ],
+    "thoughtsTokenCount": 1044,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

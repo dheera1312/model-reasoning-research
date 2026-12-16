@@ -1,0 +1,57 @@
+{
+  "test": "carbon_stateful_source_import",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "sealed_plaintext_bytes": 51837,
+  "first_id": "v1_ChZmZUloYTZLQk9feUw0dDRQeTRIdlVBEhZmZUloYTZLQk9feUw0dDRQeTRIdlVB",
+  "second_id": "v1_ChZmZUloYTZLQk9feUw0dDRQeTRIdlVBEhdxZUloYTZXYUlOclNtTk1Qc2IzQnVRbw",
+  "first_chars": 6697,
+  "second_chars": 300,
+  "combined_bytes": 7012,
+  "delta_to_sealed": -44825,
+  "combined_text": "Let me draft `decision_explanation` first and check that it lands cleanly inside the 700–950 character window while hitting every required point:\n\n> \"From proprioception at [-0.207, 0.008, 1.190] m with half-open fingers (+/-20 mm) and both cameras, I located the target bowl adjacent to the fluted ramekin on the +Y side around X = -0.192 m, Y = +0.315 m. Because only a 12-pixel arc of the bowl's -Y rim enters the wrist frame at u = 0..12, lateral bowl position carries roughly +/-20 mm uncertainty, while the 25 mm gap beside the ramekin is too narrow for an opened finger's 52 mm outer half-width. I am translating [+15, +315, -70] mm over 1.5 s while opening the gripper fully to hover centered above the bowl at Z = 1.120 m, trading one extra staging step against jumping straight to the +Y rim at [+15, +370, -70] mm under edge-extrapolation error. In the next wrist image, I expect the entire ~118 mm bowl rim centered near u = 256 and grip width near 80 mm. If the +Y rim offset differs from +58 mm by more than 5 mm, I will adjust my lateral pre-grasp shift accordingly.\"\n\nLet me count the characters on that draft:\n- Sentence 1: 185 chars.\n- Sentence 2: 207 chars.\n- Sentence 3: 243 chars.\n- Sentence 4: 119 chars.\n- Sentence 5: 129 chars.\nTotal is right around 885 characters and 5 sentences—tight, plain English, explicit units (`m`, `mm`, `px`, `s`), clear knowns vs uncertainties, explicit tradeoff against `[+15, +370, -70] mm`, and a concrete testable criterion (`5 mm` on the `+58 mm` rim radius/offset and `80 mm` full finger opening).\n\nNow let me check `operator_note.alternative` to make sure the prefix matches the schema verbatim (`[dx,dy,dz] mm, grip`):\n`\"[15,370,-70] mm, open. Translating directly above the estimated +Y outer rim in one hop saves a staging move, but I rejected it because extrapolating the bowl center from a 12 px rim sliver at the left border of the wrist image carries ~20 mm Y uncertainty; centering over the bowl at Z = 1.120 m first guarantees full rim visibility while staying ~165 mm clear of the rim.\"`\nChecking the prefix: `[15,370,-70] mm, open` matches `alternative_translation_mm: [15, 370, -70]` and `alternative_gripper: \"open\"`.\n\nNow I need to assemble the 5-paragraph `scratchpad` and make sure it lands right in the 2400–2900 character target band without fluff:\n\nParagraph 1 (Recorded facts):\nI have `observe_proprioception`, `observe_agentview`, and `observe_wrist` captured at `t = 16.266 s`. The robot base sits at `[-0.660, 0.000, 0.912] m`, the end-effector `grip_site` is at `[-0.2069, +0.0076, 1.1905] m` with quaternion `[-0.6953, -0.7186, 0.0050, 0.0093]` (pointing straight down `-Z`, fingers separating along world `Y`), and `gripper_position` is `[+0.0200, -0.0200] m` (40 mm current gap out of 80 mm maximum). In `agentview`, two silver bowls exist: a front-left distractor near the dark cabinet and the target bowl on the back-right (`+Y`) immediately right of the light-gray fluted ramekin, with the red-rimmed target plate at front-right (`+X, +Y`). In `wrist`, the fluted ramekin sits at `(u, v) = (79, 273)` with an 86 px rim diameter, the plate sits near `(101, 43)`, and a 12 px arc of the target bowl's `-Y` rim enters the left border at `u = 0..12, v = 268..330`.\n\nParagraph 2 (Geometry, units, and uncertainty):\nCross-checking the 40 mm finger opening against its 138 px inner-pad span at `0.097 m` below the gripper base gives a wrist camera focal length of `333.6 px` (`75 deg` FOV) and a `+0.050 m` camera offset along `+X` (`X_cam = -0.1569 m, Y_cam = +0.0076 m, Z_cam = 1.2875 m`). With tabletop height near `0.90 m` (`+/-0.015 m`) and bowl rim height near `0.955 m` (`d_rim ~ 0.333 m`, scale `~1.00 to 1.05 mm/px`), scaling the `66:49` bowl-to-ramekin diameter ratio from `agentview` yields a bowl rim diameter of `~116 px` (`~118 mm`, radius `R ~ 58 mm`). Fitting that radius to the `u = 12, v ~ 290` tangent places the bowl center near `u = -46, v = 290`, or `X_bowl = -0.192 m (+/-0.015 m)` and `Y_bowl = +0.315 m (+/-0.020 m)`. Crucially, `118 mm` exceeds the Panda gripper's `80 mm` max span, so I must pinch a single rim wall rather than straddle the full diameter. Furthermore, the gap between the ramekin (`u = 36`) and the bowl's `-Y` rim (`u = 12`) is only `~25 mm`, whereas an opened finger's outer housing reaches `~52 mm` from `grip_site`, ruling out a `-Y` rim grasp due to ramekin collision risk and favoring the completely unobstructed `+Y` rim near `Y = +0.373 m`.\n\nParagraph 3 (Specific command design):\nFor Move 1, I will command `translation_m = [0.015, 0.315, -0.070]` (`[+15, +315, -70] mm`), `rotation_vector_rad = [0.0, 0.0, 0.0]`, `gripper = \"open\"`, and `duration_s = 1.5`. This places `grip_site` at `[-0.1919, +0.3226, 1.1205] m`, at a comfortable `0.569 m` horizontal radius from the robot base (`67%` of Panda workspace reach) while keeping the fingertips `~165 mm` above the bowl rim and `~220 mm` above the table. Keeping zero rotation preserves the finger closing axis parallel to world `Y`, which is already normal to the bowl wall at the `+Y` rim, while commanding `\"open\"` expands the gap from `40 mm` to `80 mm` during transit.\n\nLet me check my running character count across those three paragraphs before writing paragraphs 4 and 5—paragraph 1 is ~860 chars, paragraph 2 is ~1120 chars, paragraph 3 is ~640 chars, which already puts me around 2620 chars before paragraphs 4 and 5! That would push the total over 3400 chars if I don't tighten paragraphs 1–3 right now. Let me trim about 350 characters out of paragraphs 1 and 2 so all five paragraphs land cleanly around 2650 characters total:\n\nIn paragraph 1, I can condense the camera coordinate list slightly while keeping every measured pixel and meter value:\n`At t = 16.266 s, base_position is [-0.660, 0.000, 0.912] m and grip_site is [-0.2069, +0.0076, 1.1905] m with quaternion [-0.6953, -0.7186, 0.0050, 0.0093] (pointing -Z, fingers opening along world Y) and half-open gripper_position [+0.0200, -0.0200] m (40 mm gap).` — that saves ~140 chars right away.\n\nAnd in paragraph 2, let me tighten the phrasing on the chord fit while preserving `333.6 px`, `+0.050 m` `+X` camera offset, `118 mm` diameter vs `80 mm` max span, `25 mm` ramekin gap vs `52 mm` outer finger half-width, and `[-0.192, +0.315] m` with `+/-15 mm` / `+/-20 mm` uncertainty, then draft paragraph 4 on `[15, 370, -70] mm` with `\"open\"` and paragraph 5 on acceptance checks (`eef_position` within `5 mm` of `[-0.192, +0.323, 1.120] m`, `gripper_position` near `[+0.040, -0.040] m`, full bowl circle inside wrist frame, and recovery if `Y` saturates or rim radius differs)—let me write out paragraphs 4 and 5 and recount the exact total... The planned next action is to open the gripper while moving the end-effector to a safe hover position centered above the target bowl next to the ramekin. This staging move provides a clear overhead view of the bowl rim before descending to grasp its unobstructed outer edge and place it on the plate.",
+  "first_usage": {
+    "total_tokens": 19333,
+    "total_input_tokens": 16360,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 16360
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 2305,
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 2305
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 668,
+    "initial_input_tokens": 16360
+  },
+  "second_usage": {
+    "total_tokens": 20085,
+    "total_input_tokens": 19015,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 19015
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 59,
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 59
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 1011,
+    "initial_input_tokens": 19015
+  },
+  "first_error": null,
+  "second_error": null
+}

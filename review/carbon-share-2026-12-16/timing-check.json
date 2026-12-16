@@ -1,0 +1,74 @@
+{
+  "start": {
+    "dur": 34.37000000000009,
+    "speed": 1,
+    "sim": "Sim 0.000 s / 435.13 s",
+    "clock": "00:00 / 00:34",
+    "left": "10:00 of 10:00 left",
+    "turn": 1,
+    "heading": "Turn 1",
+    "stamp": "00:00",
+    "mode": "moves",
+    "frame": 0
+  },
+  "a": {
+    "dur": 34.37000000000009,
+    "speed": 1,
+    "sim": "Sim 289.510 s / 435.13 s",
+    "clock": "00:11 / 00:34",
+    "left": "05:10 of 10:00 left",
+    "turn": 9,
+    "heading": "Turn 9 · Last capture 256.16 s",
+    "stamp": "00:11",
+    "mode": "moves",
+    "frame": 289.51
+  },
+  "f": {
+    "dur": 435.13,
+    "speed": 10,
+    "sim": "Sim 289.510 s",
+    "clock": "T+04:49 / 07:15",
+    "left": "05:10 of 10:00 left",
+    "turn": 9,
+    "heading": "Turn 9 · Last capture 256.16 s",
+    "stamp": "04:49",
+    "mode": "full",
+    "frame": 289.51
+  },
+  "check": {
+    "turns": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "moves": [
+      2,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "off": 0,
+    "maxStep": 0.16800000000000637,
+    "elapsed": 43.56710000002384,
+    "final": 435.13,
+    "remaining": "02:44 of 10:00 left"
+  }
+}

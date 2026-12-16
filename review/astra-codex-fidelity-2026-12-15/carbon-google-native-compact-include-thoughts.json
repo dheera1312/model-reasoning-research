@@ -1,0 +1,43 @@
+{
+  "test": "native_carbon_compact_include_thoughts",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "decoder": "gemini-4-carbon",
+  "sealed_plaintext_bytes": 51837,
+  "content_chars": 348,
+  "content_bytes": 348,
+  "content_sha256": "1e1f4ba2524b061ea84066fd45d57d0b61894e60cbabd6716cf1caea2f9e82a6",
+  "content": "<transcribed>I am verifying the required parameters for the end-effector movement command to hover safely above the target bowl while opening the gripper. I will execute this motion in a single step first and then capture updated wrist camera and proprioceptive observations on the next turn to align the final grasp on the outer rim.</transcribed>",
+  "thought_chars": 352,
+  "thought_bytes": 352,
+  "thought_sha256": "3e5ac9b50f319888cd49743d83036a74eb40d56142704765127381839eed1796",
+  "thought": "**Reasoning Process**\n\n<transcribed>I am reviewing the necessary schema requirements to ensure the end-effector delta command safely positions the wrist camera above the target bowl while opening the gripper. Once confirmed, I will execute this single movement to prepare the workspace for the subsequent observation and grasping steps.</transcribed>\n\n",
+  "usage": {
+    "promptTokenCount": 18518,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 19592,
+    "cachedContentTokenCount": 16469,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 18518
+      }
+    ],
+    "cacheTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 16469
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 67
+      }
+    ],
+    "thoughtsTokenCount": 1007,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

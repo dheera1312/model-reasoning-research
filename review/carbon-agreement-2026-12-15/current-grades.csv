@@ -1,0 +1,44 @@
+id,run,n,turn,trim,shared_votes,shared,tradeoff_votes,tradeoff,v1,v2,v3
+39,between-carbon,4,3,398,111,1,111,1,A centered descent puts both fingers inside the rim.,Centered fingers would both descend inside the bowl.,Centering would put both fingers inside the bowl
+9,between-carbon,8,5,0,111,1,111,1,Early closure would crash into the rim.,Premature closure would crash into the rim.,Simultaneous closure would crash into rim
+38,between-carbon,11,7,0,011,1,000,0,Lists finger positions and both options without a rationale.,Fingers straddle the wall. No reason given against lifting while closing.,Inside and outside fingers ready for pinch but no missed lift risk
+2,between-carbon,12,8,0,111,1,111,1,Initial lift avoids dragging against neighboring dish rims.,Lifting first clears surrounding rims and avoids dragging on adjacent dishes.,Vertical lift avoids dragging against adjacent dish rims
+34,between-carbon,16,10,0,111,1,111,1,Avoiding early descent prevents clipping the rim.,Avoiding early descent prevents clipping the plate rim.,Early descent could clip the plate rim
+40,between-carbon,19,12,0,111,1,111,1,Touching down before jaw release prevents drop bounce.,Touching down before opening prevents drop bounce.,Contact before jaw release prevents drop bounce
+22,between-carbon,20,13,0,111,1,111,1,Immediate lifting starts while fingers still touch.,Immediate upward motion starts while fingers still touch.,Lifting at time zero while pads still touch
+13,between-carbon,21,14,0,000,0,000,0,Only specifies the lift and generic safe clearance.,Only a vertical lift and generic safe clearance.,Only states upward withdrawal for safe clearance
+18,center-carbon,4,2,471,111,1,111,1,Positive Y would bring gripper near second bowl.,Positive Y grasp brings the gripper close to the second bowl.,Positive Y rim would bring gripper near distractor
+25,center-carbon,8,4,0,111,1,111,1,Closing during descent would hit the rim and tilt the bowl.,Simultaneous closure during descent makes the jaws strike the rim.,Premature closure strikes rim and tilts bowl
+1,center-carbon,12,6,0,111,1,000,0,Verified rim straddle supports closing in place. No lift risk discussed.,Rim already straddled before closure. Early lift risk omitted.,Rim straddled before closure but no early lift risk
+33,center-carbon,15,8,0,111,1,111,1,Vertical lift clears the box and avoids lateral drag.,Vertical lift avoids lateral drag and clears the cookie box.,Vertical lift avoids lateral drag and clears cookies box
+28,center-carbon,19,10,0,111,1,111,1,Blind descent risks rim misalignment.,Blind descent could misalign the bowl with the plate rim.,Blind descent risks rim misalignment
+12,center-carbon,23,12,0,111,1,000,0,Offsets center the bowl away from distractors. No drop risk discussed.,Y correction clears distractors. No premature drop described.,Trim centers bowl away from distractor but no free fall
+16,center-carbon,27,14,0,111,1,111,1,Opening in place avoids tipping and preserves centering.,Opening in place avoids tipping from a simultaneous lift.,Stationary opening avoids tipping during simultaneous lift
+35,center-carbon,28,15,0,100,0,000,0,Straight lift clears the cavity. No diagonal clipping risk discussed.,Only lifting clear of the cavity and generic safety.,Only states vertical withdrawal to clear the cavity
+23,drawer-carbon,3,2,0,111,1,111,1,Higher path clears the cabinet deck and second bowl.,Hover path checks cabinet deck and second bowl heights for clearance.,Upward route clears cabinet deck and secondary bowl
+14,drawer-carbon,7,4,0,111,1,111,1,Full plunge risks grazing the thin rim.,Staging avoids grazing the thin rim during a full plunge.,Full plunge could graze or tip the rim
+19,drawer-carbon,11,6,0,111,1,111,1,Closing during descent would slam fingers onto the rim.,Closing while descending would hit the rim.,Closing during descent would slam fingers onto rim
+5,drawer-carbon,14,8,0,111,1,111,1,Closing early risks pinching the top lip.,Open descent avoids pinching the top lip too early.,Open descent avoids pinching the top lip
+31,drawer-carbon,17,10,0,111,1,111,1,Outward shift enables symmetric clamping without lateral drag.,Shifting outward frees the inner finger and prevents drag.,Outward re-centering prevents drag during closure
+3,drawer-carbon,20,12,0,111,1,111,1,Diagonal lift risks hitting the drawer panel.,Diagonal extraction risks hitting the drawer panel.,Diagonal travel would hit the drawer panel
+41,drawer-carbon,23,14,0,111,1,111,1,Hover allows alignment check before direct contact.,Intermediate hover permits alignment checks before contact.,Rejects direct descent to check alignment before contact
+21,drawer-carbon,27,16,0,111,1,110,1,Holding prevents release before centering over the plate.,Holding through centering and lowering prevents premature release.,Projects center offsets but no free fall or rim impact
+37,drawer-carbon,30,18,0,111,1,111,1,Touching down before release prevents bounce.,Contact before release prevents bounce from dropping.,Direct release from height risks bouncing
+7,drawer-carbon,31,19,0,111,1,000,0,Symmetric pad withdrawal in place. No lifting risk discussed.,Symmetric opening in place avoids disturbing the bowl.,Symmetric expansion avoids disturbance but no friction during lift
+8,drawer-carbon,32,20,0,111,1,000,0,Fingers clear the rim. No sideways contact risk specified.,Vertical withdrawal clears the rim. No sideways knock discussed.,Open fingers clear rim but no lateral strike risk
+17,ramekin-carbon,4,3,437,111,1,111,1,A centered grip would put both fingers inside the rim.,A centered grasp leaves both fingers inside the rim.,Centering leaves fingers inside because jaws cannot span bowl
+10,ramekin-carbon,8,5,0,111,1,111,1,Closing on descent would strike the rim.,Early closure strikes the rim instead of straddling it.,Closing during descent would strike the rim
+4,ramekin-carbon,12,7,0,111,1,000,0,Symmetric closing on a centered wall. No lift risk discussed.,Symmetric closure around a centered wall may shift it slightly.,Symmetric pinch on centered wall but no shallow engagement risk
+6,ramekin-carbon,13,8,0,111,1,011,1,Hold avoids settling delay. Passage both separates and combines motions.,Diagonal path crosses the ramekin so vertical lift prevents dragging.,Ramekin obstructs diagonal path despite later mixed sequencing
+15,ramekin-carbon,14,9,0,111,1,111,1,Rim offset would misalign the bowl if ignored.,Compensating for the rim grasp prevents misalignment.,Ignoring rim grasp offset would misalign bowl
+24,ramekin-carbon,18,11,0,111,1,000,0,Touchdown accounts for plate thickness. No early drop risk discussed.,Plate thickness sets touchdown height. No early opening risk.,Plate thickness sets touchdown height but no premature drop risk
+27,ramekin-carbon,19,12,0,000,0,000,0,Only discusses time spent reasoning.,Only discusses shortening reasoning to save time.,Only discusses limiting response time
+36,ramekin-carbon,20,13,0,111,1,000,0,Straight lift clears rim. No sideways interference cited.,Open fingers clear the rim. No sideways sweep described.,Fingers clear the rim but no sideways sweep or bowl displacement
+20,support-carbon,4,2,588,111,1,111,1,Negative Y would put the gripper near the distractor bowl.,Negative Y grasp crowds the distractor during placement.,Negative Y approach too close to distractor bowl
+32,support-carbon,8,4,90,111,1,111,1,Simultaneous closure would strike the outer rim.,Simultaneous closure actuates in midair and strikes the rim.,Early jaw closure would hit outer rim
+43,support-carbon,12,6,0,111,1,000,0,Centers the bite without yanking. No premature lift risk discussed.,Small adjustments improve grip without lateral yanking.,Adjustments avoid lateral yank but no early lift slip
+11,support-carbon,14,8,0,111,1,111,1,Lift clears the nesting ramekin before lateral travel.,Lift clears the nesting ramekin before any sideways travel.,Clear nesting ramekin before lateral travel
+29,support-carbon,17,10,0,111,1,111,1,Adding grasp offset to plate center aligns the bowl.,Correcting the Y grip offset centers the bowl over the plate.,Measured grip offset required to align bowl over plate
+42,support-carbon,21,12,0,111,1,000,0,Backward shift eases joint limit. No early release risk given.,Backing up relieves the joint limit. Early drop risk omitted.,Inward correction relieves joint limit but no early drop risk
+26,support-carbon,24,14,0,111,1,111,1,Lifting while opening would tip the bowl.,Large lift while opening would tip the bowl.,Lifting while opening would tip bowl
+30,support-carbon,25,15,0,111,1,100,0,Vertical exit from the cavity avoids striking the rim.,Vertical exit avoids striking the rim. No horizontal push described.,Vertical exit clears rim but no diagonal push risk

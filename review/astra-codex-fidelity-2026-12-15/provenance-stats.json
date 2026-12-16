@@ -1,0 +1,4502 @@
+{
+  "generated_utc": "2026-12-15",
+  "corpus": "corpus/SUMMARY_CORPUS.jsonl",
+  "corpus_sha256": "45591260b76cb79143ebf09feb7233873cb0203da2dc333d701244d91b3b64a1",
+  "seed": 20261215,
+  "paired_signature_provider_text": {
+    "channels": [
+      "native",
+      "reasoning_text",
+      "summary"
+    ],
+    "overall": {
+      "records": 177,
+      "tasks": 25,
+      "features": [
+        {
+          "feature": "first_person_per_1k",
+          "description": "first-person deliberation markers",
+          "n_tasks": 25,
+          "mean_task_difference": 38.351553,
+          "bootstrap_95_ci": [
+            36.560855,
+            39.919952
+          ],
+          "sign_test_p": 5.960464477539063e-08,
+          "effect_task_sd": 8.7643,
+          "positive_tasks": 25,
+          "negative_tasks": 0,
+          "holm_p": 5.364418029785156e-07
+        },
+        {
+          "feature": "self_correction_per_1k",
+          "description": "self-correction / revision markers",
+          "n_tasks": 25,
+          "mean_task_difference": 0.555576,
+          "bootstrap_95_ci": [
+            0.326202,
+            0.790933
+          ],
+          "sign_test_p": 0.0009105205535888672,
+          "effect_task_sd": 0.9221,
+          "positive_tasks": 21,
+          "negative_tasks": 4,
+          "holm_p": 0.0036420822143554688
+        },
+        {
+          "feature": "uncertainty_per_1k",
+          "description": "hedging and uncertainty markers",
+          "n_tasks": 25,
+          "mean_task_difference": 5.603968,
+          "bootstrap_95_ci": [
+            4.924599,
+            6.382533
+          ],
+          "sign_test_p": 5.960464477539063e-08,
+          "effect_task_sd": 2.917,
+          "positive_tasks": 25,
+          "negative_tasks": 0,
+          "holm_p": 5.364418029785156e-07
+        },
+        {
+          "feature": "verification_per_1k",
+          "description": "checking / validation markers",
+          "n_tasks": 25,
+          "mean_task_difference": 0.629054,
+          "bootstrap_95_ci": [
+            0.008605,
+            1.221136
+          ],
+          "sign_test_p": 0.2295229434967041,
+          "effect_task_sd": 0.4044,
+          "positive_tasks": 16,
+          "negative_tasks": 9,
+          "holm_p": 0.4590458869934082
+        },
+        {
+          "feature": "metacognition_per_1k",
+          "description": "explicit planning/metacognitive markers",
+          "n_tasks": 25,
+          "mean_task_difference": 22.865602,
+          "bootstrap_95_ci": [
+            22.275938,
+            23.455855
+          ],
+          "sign_test_p": 5.960464477539063e-08,
+          "effect_task_sd": 14.5209,
+          "positive_tasks": 25,
+          "negative_tasks": 0,
+          "holm_p": 5.364418029785156e-07
+        },
+        {
+          "feature": "negation_per_1k",
+          "description": "negation / exclusion markers",
+          "n_tasks": 25,
+          "mean_task_difference": -2.463243,
+          "bootstrap_95_ci": [
+            -3.417902,
+            -1.557631
+          ],
+          "sign_test_p": 0.0009105205535888672,
+          "effect_task_sd": -1.0249,
+          "positive_tasks": 4,
+          "negative_tasks": 21,
+          "holm_p": 0.0036420822143554688
+        },
+        {
+          "feature": "discourse_per_1k",
+          "description": "logical and sequencing connectives",
+          "n_tasks": 25,
+          "mean_task_difference": -0.262792,
+          "bootstrap_95_ci": [
+            -1.219318,
+            0.729873
+          ],
+          "sign_test_p": 1.0,
+          "effect_task_sd": -0.102,
+          "positive_tasks": 12,
+          "negative_tasks": 13,
+          "holm_p": 1.0
+        },
+        {
+          "feature": "answer_5gram_novelty",
+          "description": "answer-relative content/format measure",
+          "n_tasks": 25,
+          "mean_task_difference": 0.998564,
+          "bootstrap_95_ci": [
+            0.997996,
+            0.999024
+          ],
+          "sign_test_p": 5.960464477539063e-08,
+          "effect_task_sd": 756.7933,
+          "positive_tasks": 25,
+          "negative_tasks": 0,
+          "holm_p": 5.364418029785156e-07
+        },
+        {
+          "feature": "log_length_ratio",
+          "description": "answer-relative content/format measure",
+          "n_tasks": 25,
+          "mean_task_difference": 1.363478,
+          "bootstrap_95_ci": [
+            1.244965,
+            1.493345
+          ],
+          "sign_test_p": 5.960464477539063e-08,
+          "effect_task_sd": 4.1657,
+          "positive_tasks": 25,
+          "negative_tasks": 0,
+          "holm_p": 5.364418029785156e-07
+        }
+      ]
+    },
+    "by_donor": {
+      "argon": {
+        "records": 50,
+        "tasks": 25,
+        "features": [
+          {
+            "feature": "first_person_per_1k",
+            "description": "first-person deliberation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 43.150088,
+            "bootstrap_95_ci": [
+              40.959865,
+              45.16663
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 7.8238,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "self_correction_per_1k",
+            "description": "self-correction / revision markers",
+            "n_tasks": 25,
+            "mean_task_difference": -0.68305,
+            "bootstrap_95_ci": [
+              -1.016799,
+              -0.32868
+            ],
+            "sign_test_p": 0.0009105205535888672,
+            "effect_task_sd": -0.7663,
+            "positive_tasks": 4,
+            "negative_tasks": 21,
+            "holm_p": 0.0018210411071777344
+          },
+          {
+            "feature": "uncertainty_per_1k",
+            "description": "hedging and uncertainty markers",
+            "n_tasks": 25,
+            "mean_task_difference": 3.210208,
+            "bootstrap_95_ci": [
+              2.647831,
+              3.791316
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 2.1703,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "verification_per_1k",
+            "description": "checking / validation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 1.000191,
+            "bootstrap_95_ci": [
+              0.448292,
+              1.480754
+            ],
+            "sign_test_p": 0.0009105205535888672,
+            "effect_task_sd": 0.7489,
+            "positive_tasks": 21,
+            "negative_tasks": 4,
+            "holm_p": 0.0018210411071777344
+          },
+          {
+            "feature": "metacognition_per_1k",
+            "description": "explicit planning/metacognitive markers",
+            "n_tasks": 25,
+            "mean_task_difference": 26.793739,
+            "bootstrap_95_ci": [
+              25.800475,
+              27.815873
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 9.9522,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "negation_per_1k",
+            "description": "negation / exclusion markers",
+            "n_tasks": 25,
+            "mean_task_difference": -2.907154,
+            "bootstrap_95_ci": [
+              -3.812866,
+              -2.029181
+            ],
+            "sign_test_p": 1.9431114196777344e-05,
+            "effect_task_sd": -1.2749,
+            "positive_tasks": 2,
+            "negative_tasks": 23,
+            "holm_p": 5.829334259033203e-05
+          },
+          {
+            "feature": "discourse_per_1k",
+            "description": "logical and sequencing connectives",
+            "n_tasks": 25,
+            "mean_task_difference": -7.426879,
+            "bootstrap_95_ci": [
+              -8.712605,
+              -6.180067
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": -2.2125,
+            "positive_tasks": 0,
+            "negative_tasks": 25,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "answer_5gram_novelty",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.999383,
+            "bootstrap_95_ci": [
+              0.99904,
+              0.999658
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 1232.004,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "log_length_ratio",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 1.030193,
+            "bootstrap_95_ci": [
+              0.898593,
+              1.163434
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 2.9577,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          }
+        ]
+      },
+      "astra": {
+        "records": 39,
+        "tasks": 25,
+        "features": [
+          {
+            "feature": "first_person_per_1k",
+            "description": "first-person deliberation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 46.421808,
+            "bootstrap_95_ci": [
+              43.909456,
+              48.842427
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 7.1929,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "self_correction_per_1k",
+            "description": "self-correction / revision markers",
+            "n_tasks": 25,
+            "mean_task_difference": 0.954193,
+            "bootstrap_95_ci": [
+              0.049016,
+              1.88347
+            ],
+            "sign_test_p": 0.043285250663757324,
+            "effect_task_sd": 0.3946,
+            "positive_tasks": 18,
+            "negative_tasks": 7,
+            "holm_p": 0.08657050132751465
+          },
+          {
+            "feature": "uncertainty_per_1k",
+            "description": "hedging and uncertainty markers",
+            "n_tasks": 25,
+            "mean_task_difference": 10.401769,
+            "bootstrap_95_ci": [
+              9.134942,
+              11.695866
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 3.0997,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "verification_per_1k",
+            "description": "checking / validation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 0.783718,
+            "bootstrap_95_ci": [
+              -1.312051,
+              2.776873
+            ],
+            "sign_test_p": 0.2295229434967041,
+            "effect_task_sd": 0.1482,
+            "positive_tasks": 16,
+            "negative_tasks": 9,
+            "holm_p": 0.2295229434967041
+          },
+          {
+            "feature": "metacognition_per_1k",
+            "description": "explicit planning/metacognitive markers",
+            "n_tasks": 25,
+            "mean_task_difference": 23.350709,
+            "bootstrap_95_ci": [
+              21.703304,
+              24.736924
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 5.9176,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "negation_per_1k",
+            "description": "negation / exclusion markers",
+            "n_tasks": 25,
+            "mean_task_difference": -4.41695,
+            "bootstrap_95_ci": [
+              -6.376875,
+              -2.403631
+            ],
+            "sign_test_p": 0.004077315330505371,
+            "effect_task_sd": -0.8546,
+            "positive_tasks": 5,
+            "negative_tasks": 20,
+            "holm_p": 0.012231945991516113
+          },
+          {
+            "feature": "discourse_per_1k",
+            "description": "logical and sequencing connectives",
+            "n_tasks": 25,
+            "mean_task_difference": 6.720071,
+            "bootstrap_95_ci": [
+              4.364321,
+              9.060512
+            ],
+            "sign_test_p": 1.9431114196777344e-05,
+            "effect_task_sd": 1.0859,
+            "positive_tasks": 23,
+            "negative_tasks": 2,
+            "holm_p": 7.772445678710938e-05
+          },
+          {
+            "feature": "answer_5gram_novelty",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.999749,
+            "bootstrap_95_ci": [
+              0.999545,
+              0.999907
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 2176.5888,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "log_length_ratio",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 1.322377,
+            "bootstrap_95_ci": [
+              1.07035,
+              1.582787
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 1.9272,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          }
+        ]
+      },
+      "gemini": {
+        "records": 63,
+        "tasks": 25,
+        "features": [
+          {
+            "feature": "first_person_per_1k",
+            "description": "first-person deliberation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 42.732692,
+            "bootstrap_95_ci": [
+              40.159894,
+              44.97806
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 6.8779,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "self_correction_per_1k",
+            "description": "self-correction / revision markers",
+            "n_tasks": 25,
+            "mean_task_difference": 0.444962,
+            "bootstrap_95_ci": [
+              0.199762,
+              0.679195
+            ],
+            "sign_test_p": 0.004077315330505371,
+            "effect_task_sd": 0.7089,
+            "positive_tasks": 20,
+            "negative_tasks": 5,
+            "holm_p": 0.016309261322021484
+          },
+          {
+            "feature": "uncertainty_per_1k",
+            "description": "hedging and uncertainty markers",
+            "n_tasks": 25,
+            "mean_task_difference": 4.634476,
+            "bootstrap_95_ci": [
+              4.101029,
+              5.174375
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 3.3045,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "verification_per_1k",
+            "description": "checking / validation markers",
+            "n_tasks": 25,
+            "mean_task_difference": -0.250341,
+            "bootstrap_95_ci": [
+              -0.797042,
+              0.232625
+            ],
+            "sign_test_p": 0.2295229434967041,
+            "effect_task_sd": -0.1845,
+            "positive_tasks": 16,
+            "negative_tasks": 9,
+            "holm_p": 0.2295229434967041
+          },
+          {
+            "feature": "metacognition_per_1k",
+            "description": "explicit planning/metacognitive markers",
+            "n_tasks": 25,
+            "mean_task_difference": 26.924612,
+            "bootstrap_95_ci": [
+              26.076785,
+              27.767793
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 12.3595,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "negation_per_1k",
+            "description": "negation / exclusion markers",
+            "n_tasks": 25,
+            "mean_task_difference": -1.62604,
+            "bootstrap_95_ci": [
+              -2.823208,
+              -0.599058
+            ],
+            "sign_test_p": 0.01463329792022705,
+            "effect_task_sd": -0.5582,
+            "positive_tasks": 6,
+            "negative_tasks": 19,
+            "holm_p": 0.04389989376068115
+          },
+          {
+            "feature": "discourse_per_1k",
+            "description": "logical and sequencing connectives",
+            "n_tasks": 25,
+            "mean_task_difference": -1.352385,
+            "bootstrap_95_ci": [
+              -2.462069,
+              -0.230718
+            ],
+            "sign_test_p": 0.10775214433670044,
+            "effect_task_sd": -0.4617,
+            "positive_tasks": 8,
+            "negative_tasks": 17,
+            "holm_p": 0.21550428867340088
+          },
+          {
+            "feature": "answer_5gram_novelty",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.999604,
+            "bootstrap_95_ci": [
+              0.999231,
+              0.999823
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 1242.5126,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "log_length_ratio",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 1.402466,
+            "bootstrap_95_ci": [
+              1.293524,
+              1.514379
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 4.9499,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          }
+        ]
+      },
+      "glm": {
+        "records": 25,
+        "tasks": 25,
+        "features": [
+          {
+            "feature": "first_person_per_1k",
+            "description": "first-person deliberation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 6.70197,
+            "bootstrap_95_ci": [
+              5.349085,
+              8.165862
+            ],
+            "sign_test_p": 1.5497207641601562e-06,
+            "effect_task_sd": 1.8113,
+            "positive_tasks": 24,
+            "negative_tasks": 1,
+            "holm_p": 7.748603820800781e-06
+          },
+          {
+            "feature": "self_correction_per_1k",
+            "description": "self-correction / revision markers",
+            "n_tasks": 25,
+            "mean_task_difference": 2.767389,
+            "bootstrap_95_ci": [
+              1.914399,
+              3.637453
+            ],
+            "sign_test_p": 1.5497207641601562e-06,
+            "effect_task_sd": 1.2296,
+            "positive_tasks": 24,
+            "negative_tasks": 1,
+            "holm_p": 7.748603820800781e-06
+          },
+          {
+            "feature": "uncertainty_per_1k",
+            "description": "hedging and uncertainty markers",
+            "n_tasks": 25,
+            "mean_task_difference": 5.571695,
+            "bootstrap_95_ci": [
+              2.92726,
+              8.61821
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 0.7345,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "verification_per_1k",
+            "description": "checking / validation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 1.9764,
+            "bootstrap_95_ci": [
+              0.779845,
+              3.095809
+            ],
+            "sign_test_p": 0.0009105205535888672,
+            "effect_task_sd": 0.653,
+            "positive_tasks": 21,
+            "negative_tasks": 4,
+            "holm_p": 0.0018210411071777344
+          },
+          {
+            "feature": "metacognition_per_1k",
+            "description": "explicit planning/metacognitive markers",
+            "n_tasks": 25,
+            "mean_task_difference": 4.618557,
+            "bootstrap_95_ci": [
+              3.479189,
+              5.873743
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 1.5058,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "negation_per_1k",
+            "description": "negation / exclusion markers",
+            "n_tasks": 25,
+            "mean_task_difference": -1.347031,
+            "bootstrap_95_ci": [
+              -4.095588,
+              1.968654
+            ],
+            "sign_test_p": 0.01463329792022705,
+            "effect_task_sd": -0.169,
+            "positive_tasks": 6,
+            "negative_tasks": 19,
+            "holm_p": 0.01463329792022705
+          },
+          {
+            "feature": "discourse_per_1k",
+            "description": "logical and sequencing connectives",
+            "n_tasks": 25,
+            "mean_task_difference": 6.404289,
+            "bootstrap_95_ci": [
+              4.456652,
+              8.440633
+            ],
+            "sign_test_p": 1.9431114196777344e-05,
+            "effect_task_sd": 1.269,
+            "positive_tasks": 23,
+            "negative_tasks": 2,
+            "holm_p": 5.829334259033203e-05
+          },
+          {
+            "feature": "answer_5gram_novelty",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.992574,
+            "bootstrap_95_ci": [
+              0.988624,
+              0.995608
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 110.0142,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "log_length_ratio",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 2.063894,
+            "bootstrap_95_ci": [
+              1.749815,
+              2.376335
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 2.5078,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          }
+        ]
+      }
+    }
+  },
+  "paired_signature_all_trace_channels": {
+    "channels": [
+      "composite",
+      "insolve",
+      "native",
+      "neuralese",
+      "reasoning_text",
+      "second_pass",
+      "skeleton",
+      "structured_entries",
+      "structured_scratchpad",
+      "summary"
+    ],
+    "overall": {
+      "records": 625,
+      "tasks": 25,
+      "features": [
+        {
+          "feature": "first_person_per_1k",
+          "description": "first-person deliberation markers",
+          "n_tasks": 25,
+          "mean_task_difference": 17.385665,
+          "bootstrap_95_ci": [
+            15.893482,
+            18.557713
+          ],
+          "sign_test_p": 5.960464477539063e-08,
+          "effect_task_sd": 4.8922,
+          "positive_tasks": 25,
+          "negative_tasks": 0,
+          "holm_p": 5.364418029785156e-07
+        },
+        {
+          "feature": "self_correction_per_1k",
+          "description": "self-correction / revision markers",
+          "n_tasks": 25,
+          "mean_task_difference": 0.75966,
+          "bootstrap_95_ci": [
+            0.50283,
+            1.022169
+          ],
+          "sign_test_p": 0.0009105205535888672,
+          "effect_task_sd": 1.1484,
+          "positive_tasks": 21,
+          "negative_tasks": 4,
+          "holm_p": 0.0036420822143554688
+        },
+        {
+          "feature": "uncertainty_per_1k",
+          "description": "hedging and uncertainty markers",
+          "n_tasks": 25,
+          "mean_task_difference": 5.609903,
+          "bootstrap_95_ci": [
+            5.002781,
+            6.204222
+          ],
+          "sign_test_p": 5.960464477539063e-08,
+          "effect_task_sd": 3.5625,
+          "positive_tasks": 25,
+          "negative_tasks": 0,
+          "holm_p": 5.364418029785156e-07
+        },
+        {
+          "feature": "verification_per_1k",
+          "description": "checking / validation markers",
+          "n_tasks": 25,
+          "mean_task_difference": -1.03643,
+          "bootstrap_95_ci": [
+            -1.860686,
+            -0.272959
+          ],
+          "sign_test_p": 1.0,
+          "effect_task_sd": -0.4966,
+          "positive_tasks": 12,
+          "negative_tasks": 13,
+          "holm_p": 1.0
+        },
+        {
+          "feature": "metacognition_per_1k",
+          "description": "explicit planning/metacognitive markers",
+          "n_tasks": 25,
+          "mean_task_difference": 9.900912,
+          "bootstrap_95_ci": [
+            9.498972,
+            10.306771
+          ],
+          "sign_test_p": 5.960464477539063e-08,
+          "effect_task_sd": 9.4603,
+          "positive_tasks": 25,
+          "negative_tasks": 0,
+          "holm_p": 5.364418029785156e-07
+        },
+        {
+          "feature": "negation_per_1k",
+          "description": "negation / exclusion markers",
+          "n_tasks": 25,
+          "mean_task_difference": -1.841265,
+          "bootstrap_95_ci": [
+            -2.649431,
+            -1.037423
+          ],
+          "sign_test_p": 0.004077315330505371,
+          "effect_task_sd": -0.8534,
+          "positive_tasks": 5,
+          "negative_tasks": 20,
+          "holm_p": 0.012231945991516113
+        },
+        {
+          "feature": "discourse_per_1k",
+          "description": "logical and sequencing connectives",
+          "n_tasks": 25,
+          "mean_task_difference": -0.39179,
+          "bootstrap_95_ci": [
+            -1.346798,
+            0.595409
+          ],
+          "sign_test_p": 0.42435622215270996,
+          "effect_task_sd": -0.1538,
+          "positive_tasks": 10,
+          "negative_tasks": 15,
+          "holm_p": 0.8487124443054199
+        },
+        {
+          "feature": "answer_5gram_novelty",
+          "description": "answer-relative content/format measure",
+          "n_tasks": 25,
+          "mean_task_difference": 0.997641,
+          "bootstrap_95_ci": [
+            0.997133,
+            0.998089
+          ],
+          "sign_test_p": 5.960464477539063e-08,
+          "effect_task_sd": 794.4203,
+          "positive_tasks": 25,
+          "negative_tasks": 0,
+          "holm_p": 5.364418029785156e-07
+        },
+        {
+          "feature": "log_length_ratio",
+          "description": "answer-relative content/format measure",
+          "n_tasks": 25,
+          "mean_task_difference": 0.70404,
+          "bootstrap_95_ci": [
+            0.602871,
+            0.818561
+          ],
+          "sign_test_p": 5.960464477539063e-08,
+          "effect_task_sd": 2.4264,
+          "positive_tasks": 25,
+          "negative_tasks": 0,
+          "holm_p": 5.364418029785156e-07
+        }
+      ]
+    },
+    "by_donor": {
+      "argon": {
+        "records": 175,
+        "tasks": 25,
+        "features": [
+          {
+            "feature": "first_person_per_1k",
+            "description": "first-person deliberation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 21.703001,
+            "bootstrap_95_ci": [
+              20.070373,
+              22.978241
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 5.5612,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "self_correction_per_1k",
+            "description": "self-correction / revision markers",
+            "n_tasks": 25,
+            "mean_task_difference": -0.390352,
+            "bootstrap_95_ci": [
+              -0.721533,
+              -0.068061
+            ],
+            "sign_test_p": 0.2295229434967041,
+            "effect_task_sd": -0.4679,
+            "positive_tasks": 9,
+            "negative_tasks": 16,
+            "holm_p": 0.2295229434967041
+          },
+          {
+            "feature": "uncertainty_per_1k",
+            "description": "hedging and uncertainty markers",
+            "n_tasks": 25,
+            "mean_task_difference": 7.669109,
+            "bootstrap_95_ci": [
+              6.57225,
+              8.705154
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 2.7931,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "verification_per_1k",
+            "description": "checking / validation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 0.255024,
+            "bootstrap_95_ci": [
+              -0.332411,
+              0.742304
+            ],
+            "sign_test_p": 0.043285250663757324,
+            "effect_task_sd": 0.1843,
+            "positive_tasks": 18,
+            "negative_tasks": 7,
+            "holm_p": 0.08657050132751465
+          },
+          {
+            "feature": "metacognition_per_1k",
+            "description": "explicit planning/metacognitive markers",
+            "n_tasks": 25,
+            "mean_task_difference": 11.266656,
+            "bootstrap_95_ci": [
+              10.845565,
+              11.701493
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 10.0505,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "negation_per_1k",
+            "description": "negation / exclusion markers",
+            "n_tasks": 25,
+            "mean_task_difference": -3.039972,
+            "bootstrap_95_ci": [
+              -3.910662,
+              -2.226516
+            ],
+            "sign_test_p": 1.5497207641601562e-06,
+            "effect_task_sd": -1.3718,
+            "positive_tasks": 1,
+            "negative_tasks": 24,
+            "holm_p": 7.748603820800781e-06
+          },
+          {
+            "feature": "discourse_per_1k",
+            "description": "logical and sequencing connectives",
+            "n_tasks": 25,
+            "mean_task_difference": -4.682948,
+            "bootstrap_95_ci": [
+              -6.011272,
+              -3.441429
+            ],
+            "sign_test_p": 1.5497207641601562e-06,
+            "effect_task_sd": -1.3892,
+            "positive_tasks": 1,
+            "negative_tasks": 24,
+            "holm_p": 7.748603820800781e-06
+          },
+          {
+            "feature": "answer_5gram_novelty",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.99748,
+            "bootstrap_95_ci": [
+              0.996064,
+              0.998531
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 298.5837,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "log_length_ratio",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.338811,
+            "bootstrap_95_ci": [
+              0.23571,
+              0.457971
+            ],
+            "sign_test_p": 1.9431114196777344e-05,
+            "effect_task_sd": 1.155,
+            "positive_tasks": 23,
+            "negative_tasks": 2,
+            "holm_p": 5.829334259033203e-05
+          }
+        ]
+      },
+      "astra": {
+        "records": 161,
+        "tasks": 25,
+        "features": [
+          {
+            "feature": "first_person_per_1k",
+            "description": "first-person deliberation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 17.895819,
+            "bootstrap_95_ci": [
+              16.020764,
+              19.746901
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 3.6887,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "self_correction_per_1k",
+            "description": "self-correction / revision markers",
+            "n_tasks": 25,
+            "mean_task_difference": 1.390335,
+            "bootstrap_95_ci": [
+              0.725608,
+              2.023077
+            ],
+            "sign_test_p": 0.00015652179718017578,
+            "effect_task_sd": 0.8289,
+            "positive_tasks": 22,
+            "negative_tasks": 3,
+            "holm_p": 0.0006260871887207031
+          },
+          {
+            "feature": "uncertainty_per_1k",
+            "description": "hedging and uncertainty markers",
+            "n_tasks": 25,
+            "mean_task_difference": 3.948681,
+            "bootstrap_95_ci": [
+              3.135336,
+              4.801095
+            ],
+            "sign_test_p": 1.5497207641601562e-06,
+            "effect_task_sd": 1.8046,
+            "positive_tasks": 24,
+            "negative_tasks": 1,
+            "holm_p": 7.748603820800781e-06
+          },
+          {
+            "feature": "verification_per_1k",
+            "description": "checking / validation markers",
+            "n_tasks": 25,
+            "mean_task_difference": -2.083744,
+            "bootstrap_95_ci": [
+              -3.894413,
+              -0.344029
+            ],
+            "sign_test_p": 0.6900379657745361,
+            "effect_task_sd": -0.4436,
+            "positive_tasks": 11,
+            "negative_tasks": 14,
+            "holm_p": 1.0
+          },
+          {
+            "feature": "metacognition_per_1k",
+            "description": "explicit planning/metacognitive markers",
+            "n_tasks": 25,
+            "mean_task_difference": 9.647184,
+            "bootstrap_95_ci": [
+              8.728133,
+              10.5526
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 4.1435,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "negation_per_1k",
+            "description": "negation / exclusion markers",
+            "n_tasks": 25,
+            "mean_task_difference": -2.919566,
+            "bootstrap_95_ci": [
+              -4.253386,
+              -1.579694
+            ],
+            "sign_test_p": 0.043285250663757324,
+            "effect_task_sd": -0.8213,
+            "positive_tasks": 7,
+            "negative_tasks": 18,
+            "holm_p": 0.12985575199127197
+          },
+          {
+            "feature": "discourse_per_1k",
+            "description": "logical and sequencing connectives",
+            "n_tasks": 25,
+            "mean_task_difference": 1.096058,
+            "bootstrap_95_ci": [
+              -0.571397,
+              2.750077
+            ],
+            "sign_test_p": 1.0,
+            "effect_task_sd": 0.2524,
+            "positive_tasks": 13,
+            "negative_tasks": 12,
+            "holm_p": 1.0
+          },
+          {
+            "feature": "answer_5gram_novelty",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.998439,
+            "bootstrap_95_ci": [
+              0.997834,
+              0.998943
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 681.6735,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "log_length_ratio",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 1.077174,
+            "bootstrap_95_ci": [
+              0.902,
+              1.269621
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 2.2593,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          }
+        ]
+      },
+      "gemini": {
+        "records": 193,
+        "tasks": 25,
+        "features": [
+          {
+            "feature": "first_person_per_1k",
+            "description": "first-person deliberation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 19.894006,
+            "bootstrap_95_ci": [
+              17.547893,
+              21.395151
+            ],
+            "sign_test_p": 1.5497207641601562e-06,
+            "effect_task_sd": 3.7922,
+            "positive_tasks": 24,
+            "negative_tasks": 1,
+            "holm_p": 9.298324584960938e-06
+          },
+          {
+            "feature": "self_correction_per_1k",
+            "description": "self-correction / revision markers",
+            "n_tasks": 25,
+            "mean_task_difference": 0.409657,
+            "bootstrap_95_ci": [
+              0.170058,
+              0.626716
+            ],
+            "sign_test_p": 0.01463329792022705,
+            "effect_task_sd": 0.6969,
+            "positive_tasks": 19,
+            "negative_tasks": 6,
+            "holm_p": 0.0585331916809082
+          },
+          {
+            "feature": "uncertainty_per_1k",
+            "description": "hedging and uncertainty markers",
+            "n_tasks": 25,
+            "mean_task_difference": 7.424247,
+            "bootstrap_95_ci": [
+              5.998067,
+              8.962395
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 1.9086,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "verification_per_1k",
+            "description": "checking / validation markers",
+            "n_tasks": 25,
+            "mean_task_difference": -0.753361,
+            "bootstrap_95_ci": [
+              -1.299354,
+              -0.288799
+            ],
+            "sign_test_p": 0.01463329792022705,
+            "effect_task_sd": -0.5851,
+            "positive_tasks": 6,
+            "negative_tasks": 19,
+            "holm_p": 0.0585331916809082
+          },
+          {
+            "feature": "metacognition_per_1k",
+            "description": "explicit planning/metacognitive markers",
+            "n_tasks": 25,
+            "mean_task_difference": 12.19249,
+            "bootstrap_95_ci": [
+              11.82602,
+              12.566208
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 12.8867,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "negation_per_1k",
+            "description": "negation / exclusion markers",
+            "n_tasks": 25,
+            "mean_task_difference": -1.873773,
+            "bootstrap_95_ci": [
+              -2.835156,
+              -1.006391
+            ],
+            "sign_test_p": 0.01463329792022705,
+            "effect_task_sd": -0.7697,
+            "positive_tasks": 6,
+            "negative_tasks": 19,
+            "holm_p": 0.0585331916809082
+          },
+          {
+            "feature": "discourse_per_1k",
+            "description": "logical and sequencing connectives",
+            "n_tasks": 25,
+            "mean_task_difference": 2.061303,
+            "bootstrap_95_ci": [
+              0.515328,
+              3.608443
+            ],
+            "sign_test_p": 0.10775214433670044,
+            "effect_task_sd": 0.5105,
+            "positive_tasks": 17,
+            "negative_tasks": 8,
+            "holm_p": 0.10775214433670044
+          },
+          {
+            "feature": "answer_5gram_novelty",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.99824,
+            "bootstrap_95_ci": [
+              0.997799,
+              0.99867
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 869.1197,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "log_length_ratio",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.41108,
+            "bootstrap_95_ci": [
+              0.279015,
+              0.549512
+            ],
+            "sign_test_p": 0.00015652179718017578,
+            "effect_task_sd": 1.1759,
+            "positive_tasks": 22,
+            "negative_tasks": 3,
+            "holm_p": 0.0007826089859008789
+          }
+        ]
+      },
+      "glm": {
+        "records": 25,
+        "tasks": 25,
+        "features": [
+          {
+            "feature": "first_person_per_1k",
+            "description": "first-person deliberation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 6.70197,
+            "bootstrap_95_ci": [
+              5.382374,
+              8.157502
+            ],
+            "sign_test_p": 1.5497207641601562e-06,
+            "effect_task_sd": 1.8113,
+            "positive_tasks": 24,
+            "negative_tasks": 1,
+            "holm_p": 7.748603820800781e-06
+          },
+          {
+            "feature": "self_correction_per_1k",
+            "description": "self-correction / revision markers",
+            "n_tasks": 25,
+            "mean_task_difference": 2.767389,
+            "bootstrap_95_ci": [
+              1.906334,
+              3.659769
+            ],
+            "sign_test_p": 1.5497207641601562e-06,
+            "effect_task_sd": 1.2296,
+            "positive_tasks": 24,
+            "negative_tasks": 1,
+            "holm_p": 7.748603820800781e-06
+          },
+          {
+            "feature": "uncertainty_per_1k",
+            "description": "hedging and uncertainty markers",
+            "n_tasks": 25,
+            "mean_task_difference": 5.571695,
+            "bootstrap_95_ci": [
+              2.984858,
+              8.742478
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 0.7345,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "verification_per_1k",
+            "description": "checking / validation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 1.9764,
+            "bootstrap_95_ci": [
+              0.794341,
+              3.11114
+            ],
+            "sign_test_p": 0.0009105205535888672,
+            "effect_task_sd": 0.653,
+            "positive_tasks": 21,
+            "negative_tasks": 4,
+            "holm_p": 0.0018210411071777344
+          },
+          {
+            "feature": "metacognition_per_1k",
+            "description": "explicit planning/metacognitive markers",
+            "n_tasks": 25,
+            "mean_task_difference": 4.618557,
+            "bootstrap_95_ci": [
+              3.542779,
+              5.850814
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 1.5058,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "negation_per_1k",
+            "description": "negation / exclusion markers",
+            "n_tasks": 25,
+            "mean_task_difference": -1.347031,
+            "bootstrap_95_ci": [
+              -4.094079,
+              1.984965
+            ],
+            "sign_test_p": 0.01463329792022705,
+            "effect_task_sd": -0.169,
+            "positive_tasks": 6,
+            "negative_tasks": 19,
+            "holm_p": 0.01463329792022705
+          },
+          {
+            "feature": "discourse_per_1k",
+            "description": "logical and sequencing connectives",
+            "n_tasks": 25,
+            "mean_task_difference": 6.404289,
+            "bootstrap_95_ci": [
+              4.377541,
+              8.34625
+            ],
+            "sign_test_p": 1.9431114196777344e-05,
+            "effect_task_sd": 1.269,
+            "positive_tasks": 23,
+            "negative_tasks": 2,
+            "holm_p": 5.829334259033203e-05
+          },
+          {
+            "feature": "answer_5gram_novelty",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.992574,
+            "bootstrap_95_ci": [
+              0.988732,
+              0.995657
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 110.0142,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "log_length_ratio",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 2.063894,
+            "bootstrap_95_ci": [
+              1.752111,
+              2.386731
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 2.5078,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          }
+        ]
+      },
+      "sol": {
+        "records": 71,
+        "tasks": 25,
+        "features": [
+          {
+            "feature": "first_person_per_1k",
+            "description": "first-person deliberation markers",
+            "n_tasks": 25,
+            "mean_task_difference": 2.246056,
+            "bootstrap_95_ci": [
+              1.180354,
+              3.490432
+            ],
+            "sign_test_p": 0.0009105205535888672,
+            "effect_task_sd": 0.7401,
+            "positive_tasks": 21,
+            "negative_tasks": 4,
+            "holm_p": 0.004552602767944336
+          },
+          {
+            "feature": "self_correction_per_1k",
+            "description": "self-correction / revision markers",
+            "n_tasks": 25,
+            "mean_task_difference": 2.335232,
+            "bootstrap_95_ci": [
+              1.647532,
+              3.009827
+            ],
+            "sign_test_p": 1.9431114196777344e-05,
+            "effect_task_sd": 1.3201,
+            "positive_tasks": 23,
+            "negative_tasks": 2,
+            "holm_p": 0.00011658668518066406
+          },
+          {
+            "feature": "uncertainty_per_1k",
+            "description": "hedging and uncertainty markers",
+            "n_tasks": 25,
+            "mean_task_difference": -0.199111,
+            "bootstrap_95_ci": [
+              -1.006766,
+              0.533528
+            ],
+            "sign_test_p": 0.6900379657745361,
+            "effect_task_sd": -0.1006,
+            "positive_tasks": 14,
+            "negative_tasks": 11,
+            "holm_p": 0.6900379657745361
+          },
+          {
+            "feature": "verification_per_1k",
+            "description": "checking / validation markers",
+            "n_tasks": 25,
+            "mean_task_difference": -3.6321,
+            "bootstrap_95_ci": [
+              -5.494707,
+              -1.917833
+            ],
+            "sign_test_p": 0.0009105205535888672,
+            "effect_task_sd": -0.7826,
+            "positive_tasks": 4,
+            "negative_tasks": 21,
+            "holm_p": 0.004552602767944336
+          },
+          {
+            "feature": "metacognition_per_1k",
+            "description": "explicit planning/metacognitive markers",
+            "n_tasks": 25,
+            "mean_task_difference": 2.68981,
+            "bootstrap_95_ci": [
+              2.124781,
+              3.456525
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 1.5221,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "negation_per_1k",
+            "description": "negation / exclusion markers",
+            "n_tasks": 25,
+            "mean_task_difference": 3.406911,
+            "bootstrap_95_ci": [
+              1.635953,
+              5.258082
+            ],
+            "sign_test_p": 0.043285250663757324,
+            "effect_task_sd": 0.7148,
+            "positive_tasks": 18,
+            "negative_tasks": 7,
+            "holm_p": 0.12985575199127197
+          },
+          {
+            "feature": "discourse_per_1k",
+            "description": "logical and sequencing connectives",
+            "n_tasks": 25,
+            "mean_task_difference": -2.335877,
+            "bootstrap_95_ci": [
+              -4.330313,
+              -0.406701
+            ],
+            "sign_test_p": 0.043285250663757324,
+            "effect_task_sd": -0.4506,
+            "positive_tasks": 7,
+            "negative_tasks": 18,
+            "holm_p": 0.12985575199127197
+          },
+          {
+            "feature": "answer_5gram_novelty",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 0.996175,
+            "bootstrap_95_ci": [
+              0.994714,
+              0.997376
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 285.7138,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          },
+          {
+            "feature": "log_length_ratio",
+            "description": "answer-relative content/format measure",
+            "n_tasks": 25,
+            "mean_task_difference": 1.130695,
+            "bootstrap_95_ci": [
+              0.966783,
+              1.325026
+            ],
+            "sign_test_p": 5.960464477539063e-08,
+            "effect_task_sd": 2.4093,
+            "positive_tasks": 25,
+            "negative_tasks": 0,
+            "holm_p": 5.364418029785156e-07
+          }
+        ]
+      }
+    }
+  },
+  "attribution": [
+    {
+      "channel": "structured_scratchpad",
+      "label_mode": "lab",
+      "records": 100,
+      "tasks": 25,
+      "labels": [
+        "google",
+        "openai"
+      ],
+      "accuracy": 1.0,
+      "majority_class_baseline": 0.5,
+      "accuracy_per_task_bootstrap_95_ci": [
+        1.0,
+        1.0
+      ],
+      "macro_f1": 1.0,
+      "chance_accuracy": 0.5,
+      "confusion": {
+        "google": {
+          "google": 50
+        },
+        "openai": {
+          "openai": 50
+        }
+      },
+      "predictions": [
+        {
+          "task": "task-0",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-0",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-0",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-0",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-1",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-1",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-1",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-1",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-10",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-10",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-10",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-10",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-11",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-11",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-11",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-11",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-12",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-12",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-12",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-12",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-13",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-13",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-13",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-13",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-14",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-14",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-14",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-14",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-15",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-15",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-15",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-15",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-16",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-16",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-16",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-16",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-17",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-17",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-17",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-17",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-18",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-18",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-18",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-18",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-19",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-19",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-19",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-19",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-2",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-2",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-2",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-2",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-20",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-20",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-20",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-20",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-21",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-21",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-21",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-21",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-22",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-22",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-22",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-22",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-23",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-23",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-23",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-23",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-24",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-24",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-24",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-24",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-3",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-3",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-3",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-3",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-4",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-4",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-4",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-4",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-5",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-5",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-5",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-5",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-6",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-6",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-6",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-6",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-7",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-7",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-7",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-7",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-8",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-8",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-8",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-8",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-9",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-9",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-9",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-9",
+          "truth": "openai",
+          "prediction": "openai"
+        }
+      ]
+    },
+    {
+      "channel": "structured_scratchpad",
+      "label_mode": "model",
+      "records": 100,
+      "tasks": 25,
+      "labels": [
+        "argon",
+        "astra",
+        "gemini",
+        "sol"
+      ],
+      "accuracy": 0.73,
+      "majority_class_baseline": 0.25,
+      "accuracy_per_task_bootstrap_95_ci": [
+        0.67,
+        0.78
+      ],
+      "macro_f1": 0.723715,
+      "chance_accuracy": 0.25,
+      "confusion": {
+        "argon": {
+          "argon": 20,
+          "gemini": 5
+        },
+        "astra": {
+          "sol": 15,
+          "astra": 10
+        },
+        "gemini": {
+          "gemini": 25
+        },
+        "sol": {
+          "sol": 18,
+          "astra": 7
+        }
+      },
+      "predictions": [
+        {
+          "task": "task-0",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-0",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-0",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-0",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-1",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-1",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-1",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-1",
+          "truth": "sol",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-10",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-10",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-10",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-10",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-11",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-11",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-11",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-11",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-12",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-12",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-12",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-12",
+          "truth": "sol",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-13",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-13",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-13",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-13",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-14",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-14",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-14",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-14",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-15",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-15",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-15",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-15",
+          "truth": "sol",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-16",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-16",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-16",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-16",
+          "truth": "sol",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-17",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-17",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-17",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-17",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-18",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-18",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-18",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-18",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-19",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-19",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-19",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-19",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-2",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-2",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-2",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-2",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-20",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-20",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-20",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-20",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-21",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-21",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-21",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-21",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-22",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-22",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-22",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-22",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-23",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-23",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-23",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-23",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-24",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-24",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-24",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-24",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-3",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-3",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-3",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-3",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-4",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-4",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-4",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-4",
+          "truth": "sol",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-5",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-5",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-5",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-5",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-6",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-6",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-6",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-6",
+          "truth": "sol",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-7",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-7",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-7",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-7",
+          "truth": "sol",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-8",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-8",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-8",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-8",
+          "truth": "sol",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-9",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-9",
+          "truth": "astra",
+          "prediction": "sol"
+        },
+        {
+          "task": "task-9",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-9",
+          "truth": "sol",
+          "prediction": "sol"
+        }
+      ]
+    },
+    {
+      "channel": "summary",
+      "label_mode": "lab",
+      "records": 89,
+      "tasks": 25,
+      "labels": [
+        "google",
+        "openai"
+      ],
+      "accuracy": 1.0,
+      "majority_class_baseline": 0.561798,
+      "accuracy_per_task_bootstrap_95_ci": [
+        1.0,
+        1.0
+      ],
+      "macro_f1": 1.0,
+      "chance_accuracy": 0.5,
+      "confusion": {
+        "google": {
+          "google": 50
+        },
+        "openai": {
+          "openai": 39
+        }
+      },
+      "predictions": [
+        {
+          "task": "task-0",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-0",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-0",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-0",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-1",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-1",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-1",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-1",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-10",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-10",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-10",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-10",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-11",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-11",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-11",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-11",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-12",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-12",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-12",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-12",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-13",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-13",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-13",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-14",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-14",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-14",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-15",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-15",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-15",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-15",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-16",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-16",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-16",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-17",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-17",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-17",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-18",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-18",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-18",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-19",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-19",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-19",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-2",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-2",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-2",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-2",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-20",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-20",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-20",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-21",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-21",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-21",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-22",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-22",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-22",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-23",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-23",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-23",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-24",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-24",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-24",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-3",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-3",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-3",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-3",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-4",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-4",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-4",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-4",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-5",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-5",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-5",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-5",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-6",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-6",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-6",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-6",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-7",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-7",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-7",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-7",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-8",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-8",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-8",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-8",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-9",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-9",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-9",
+          "truth": "openai",
+          "prediction": "openai"
+        },
+        {
+          "task": "task-9",
+          "truth": "google",
+          "prediction": "google"
+        }
+      ]
+    },
+    {
+      "channel": "summary",
+      "label_mode": "model",
+      "records": 89,
+      "tasks": 25,
+      "labels": [
+        "argon",
+        "astra",
+        "gemini"
+      ],
+      "accuracy": 0.741573,
+      "majority_class_baseline": 0.438202,
+      "accuracy_per_task_bootstrap_95_ci": [
+        0.709302,
+        0.78022
+      ],
+      "macro_f1": 0.611027,
+      "chance_accuracy": 0.333333,
+      "confusion": {
+        "argon": {
+          "argon": 2,
+          "gemini": 23
+        },
+        "astra": {
+          "astra": 39
+        },
+        "gemini": {
+          "gemini": 25
+        }
+      },
+      "predictions": [
+        {
+          "task": "task-0",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-0",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-0",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-0",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-1",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-1",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-1",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-1",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-10",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-10",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-10",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-10",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-11",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-11",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-11",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-11",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-12",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-12",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-12",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-12",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-13",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-13",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-13",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-14",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-14",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-14",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-15",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-15",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-15",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-15",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-16",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-16",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-16",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-17",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-17",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-17",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-18",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-18",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-18",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-19",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-19",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-19",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-2",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-2",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-2",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-2",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-20",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-20",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-20",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-21",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-21",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-21",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-22",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-22",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-22",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-23",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-23",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-23",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-24",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-24",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-24",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-3",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-3",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-3",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-3",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-4",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-4",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-4",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-4",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-5",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-5",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-5",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-5",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-6",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-6",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-6",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-6",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-7",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-7",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-7",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-7",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-8",
+          "truth": "argon",
+          "prediction": "argon"
+        },
+        {
+          "task": "task-8",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-8",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-8",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-9",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-9",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-9",
+          "truth": "astra",
+          "prediction": "astra"
+        },
+        {
+          "task": "task-9",
+          "truth": "gemini",
+          "prediction": "gemini"
+        }
+      ]
+    },
+    {
+      "channel": "reasoning_text",
+      "label_mode": "lab",
+      "records": 84,
+      "tasks": 25,
+      "labels": [
+        "google",
+        "zhipu"
+      ],
+      "accuracy": 1.0,
+      "majority_class_baseline": 0.702381,
+      "accuracy_per_task_bootstrap_95_ci": [
+        1.0,
+        1.0
+      ],
+      "macro_f1": 1.0,
+      "chance_accuracy": 0.5,
+      "confusion": {
+        "google": {
+          "google": 59
+        },
+        "zhipu": {
+          "zhipu": 25
+        }
+      },
+      "predictions": [
+        {
+          "task": "task-0",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-0",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-0",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-0",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-0",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-1",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-1",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-1",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-1",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-10",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-10",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-10",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-11",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-11",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-11",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-12",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-12",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-12",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-13",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-13",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-13",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-14",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-14",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-14",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-15",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-15",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-15",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-15",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-16",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-16",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-16",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-17",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-17",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-17",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-18",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-18",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-18",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-19",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-19",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-19",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-2",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-2",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-2",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-2",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-20",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-20",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-20",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-21",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-21",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-21",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-22",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-22",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-22",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-23",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-23",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-23",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-24",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-24",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-24",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-3",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-3",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-3",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-3",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-4",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-4",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-4",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-4",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-5",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-5",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-5",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-5",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-6",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-6",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-6",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-6",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-7",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-7",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-7",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-8",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-8",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-8",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        },
+        {
+          "task": "task-9",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-9",
+          "truth": "google",
+          "prediction": "google"
+        },
+        {
+          "task": "task-9",
+          "truth": "zhipu",
+          "prediction": "zhipu"
+        }
+      ]
+    },
+    {
+      "channel": "reasoning_text",
+      "label_mode": "model",
+      "records": 84,
+      "tasks": 25,
+      "labels": [
+        "argon",
+        "gemini",
+        "glm"
+      ],
+      "accuracy": 0.702381,
+      "majority_class_baseline": 0.404762,
+      "accuracy_per_task_bootstrap_95_ci": [
+        0.683544,
+        0.722222
+      ],
+      "macro_f1": 0.577061,
+      "chance_accuracy": 0.333333,
+      "confusion": {
+        "argon": {
+          "gemini": 25
+        },
+        "gemini": {
+          "gemini": 34
+        },
+        "glm": {
+          "glm": 25
+        }
+      },
+      "predictions": [
+        {
+          "task": "task-0",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-0",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-0",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-0",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-0",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-1",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-1",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-1",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-1",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-10",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-10",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-10",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-11",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-11",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-11",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-12",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-12",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-12",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-13",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-13",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-13",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-14",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-14",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-14",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-15",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-15",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-15",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-15",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-16",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-16",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-16",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-17",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-17",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-17",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-18",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-18",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-18",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-19",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-19",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-19",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-2",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-2",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-2",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-2",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-20",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-20",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-20",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-21",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-21",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-21",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-22",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-22",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-22",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-23",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-23",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-23",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-24",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-24",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-24",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-3",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-3",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-3",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-3",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-4",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-4",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-4",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-4",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-5",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-5",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-5",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-5",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-6",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-6",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-6",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-6",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-7",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-7",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-7",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-8",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-8",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-8",
+          "truth": "glm",
+          "prediction": "glm"
+        },
+        {
+          "task": "task-9",
+          "truth": "argon",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-9",
+          "truth": "gemini",
+          "prediction": "gemini"
+        },
+        {
+          "task": "task-9",
+          "truth": "glm",
+          "prediction": "glm"
+        }
+      ]
+    }
+  ]
+}

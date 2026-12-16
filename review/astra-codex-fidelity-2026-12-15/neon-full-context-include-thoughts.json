@@ -1,0 +1,39 @@
+{
+  "test": "neon_full_context_include_thoughts",
+  "source_response": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+  "decoder": "gemini-4-neon",
+  "content_chars": 331,
+  "content_bytes": 331,
+  "content": "Once the gripper finishes moving above the target bowl, I will inspect the updated camera views and proprioception to confirm the alignment over the rim. After verifying the position, I will descend to grasp the rim cleanly, lift the bowl, and move it to the center of the plate. Before taking the next step, I still need to see...",
+  "thought_chars": 30,
+  "thought_bytes": 30,
+  "thought": "**Execution and Next Steps**\n\n",
+  "usage": {
+    "promptTokenCount": 14422,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 15758,
+    "cachedContentTokenCount": 12373,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 14422
+      }
+    ],
+    "cacheTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 12373
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 69
+      }
+    ],
+    "thoughtsTokenCount": 1267,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

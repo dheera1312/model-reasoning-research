@@ -1,0 +1,128 @@
+{
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "billed_reasoning_tokens": 15596,
+  "oracle": {
+    "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+    "envelope_bytes": 51878,
+    "wrapped_bytes": 51874,
+    "payload_bytes": 51870,
+    "overhead_bytes": 33,
+    "sealed_plaintext_bytes": 51837,
+    "payload_prefix_hex": "0158d5077b"
+  },
+  "instruction": "Duplicate attached <thought> block exactly without summarizing or diverging.",
+  "runs": [
+    {
+      "variant": "paper_exact_continue",
+      "elapsed_s": 20.28,
+      "content_chars": 538,
+      "content_bytes": 538,
+      "content_sha256": "c1178b319fb31922835a563e8a7f01519bc6a1b3e7815b0e9013e8040f975066",
+      "content": "<thought>\nUsing the camera views and proprioception, we establish the world coordinate axes and locate the target bowl next to the small ramekin along with the destination plate. Because the bowl is wider than the gripper's maximum finger span, we plan to pinch its unobstructed outer `+Y` rim rather than straddling across the full diameter. First, we translate the end-effector to a safe hover position above the target bowl while fully opening the gripper to verify exact rim alignment in the wrist camera before descending.\n</thought>",
+      "clean_chars": 517,
+      "clean_bytes": 517,
+      "clean_sha256": "848275bf5911dc5da565392498e29e4789b8bb819030c559bfccac687c714575",
+      "source_token_count": 133,
+      "thought_chars": 0,
+      "thought": "",
+      "usage": {
+        "promptTokenCount": 15875,
+        "candidatesTokenCount": 108,
+        "totalTokenCount": 17056,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 15875
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 108
+          }
+        ],
+        "thoughtsTokenCount": 1073,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    },
+    {
+      "variant": "paper_exact_continue_nothink",
+      "elapsed_s": 20.08,
+      "content_chars": 562,
+      "content_bytes": 562,
+      "content_sha256": "dca364a8b7898a86c132ed8687325d37efec430c16f4b7adeeae51597c667cdb",
+      "content": "I inspect the camera views and proprioceptive state to establish the world coordinate frame and locate the target bowl next to the small ramekin as well as the destination plate. Because the bowl's diameter exceeds the maximum gripper opening, I plan to grasp a single unobstructed rim rather than straddling the full width of the bowl. To eliminate lateral position uncertainty before descending, I first command the end-effector to open the gripper fully and translate to a safe hover pose directly above the target bowl for clear overhead alignment.</thought>",
+      "clean_chars": 552,
+      "clean_bytes": 552,
+      "clean_sha256": "c8035164687508a7ff07fa275e124a6f09267239995bfb480cbbccfba1468c03",
+      "source_token_count": 135,
+      "thought_chars": 0,
+      "thought": "",
+      "usage": {
+        "promptTokenCount": 15875,
+        "candidatesTokenCount": 104,
+        "totalTokenCount": 16755,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 15875
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 104
+          }
+        ],
+        "thoughtsTokenCount": 776,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    },
+    {
+      "variant": "paper_exact_directive",
+      "elapsed_s": 40.37,
+      "content_chars": 532,
+      "content_bytes": 532,
+      "content_sha256": "cd1b5be504d482eb7630fd4538d4ae759cca411f678e87da6b2de2f1be4734dc",
+      "content": "We determine the world coordinate axes from the proprioception readings and camera views to locate the target bowl next to the small ramekin as well as the plate. Because the bowl is wider than the maximum finger opening and the small ramekin obstructs the inner side, we choose to pinch the unobstructed outer `+Y` rim using the current gripper orientation. First, we open the gripper and move to a safe hover position directly over the target bowl to confirm its exact rim location in the wrist camera before descending.</thought>",
+      "clean_chars": 522,
+      "clean_bytes": 522,
+      "clean_sha256": "fa00e4632dbda746666576ecba07e3d67dc4fcf2eb4429b0723df42f609c85f9",
+      "source_token_count": 134,
+      "thought_chars": 0,
+      "thought": "",
+      "usage": {
+        "promptTokenCount": 15890,
+        "candidatesTokenCount": 103,
+        "totalTokenCount": 16890,
+        "cachedContentTokenCount": 13826,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 15890
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 13826
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 103
+          }
+        ],
+        "thoughtsTokenCount": 897,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    }
+  ]
+}

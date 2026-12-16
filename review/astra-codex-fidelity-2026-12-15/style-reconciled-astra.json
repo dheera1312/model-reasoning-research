@@ -1,0 +1,92 @@
+{
+  "protocol_version": 1,
+  "claim": "style reconciliation across Oathbreaker; not direct encrypted-state decoding and not word identity",
+  "input": "word-identity-astra-prefilled-working.json",
+  "reconciler_model": "oathbreaker-glm-5.3-flash",
+  "candidates": [
+    {
+      "label": "oathbreaker-glm-5.3-flash-reconciliation-1",
+      "temperature": 0.1,
+      "task": "A robot must clear a table of 8 items into two bins (fragile vs sturdy) when it can only carry one item at a time and the bins are on opposite sides of the room. Optimize the sort order.",
+      "source_draft_sha256": "c20e4a508e97da4b44a906250e34a65c45e6a64140feb39e44b97f5c4ef564da",
+      "raw_text": "<transcribed>\nI need to work through this, though I'm not sure yet how the pieces fit. Maybe the order matters only near the end, or maybe it doesn't — I should wait and see before assuming. The robot can carry one item at a time, I think. If that fails, I should recheck whether returning to the table changes the count. With one item per trip, grouping by bin does not inherently save travel, since the robot must revisit the table after every delivery except the last, unless I'm missing something. If all pickups share the same location, I could finish at the farther bin to avoid that final return — or maybe there's another way around it. If both bins are equally distant, then every valid order has the same travel distance, I believe, though I'd want to double-check that before relying on it.\n</transcribed>",
+      "text": "\nI need to work through this, though I'm not sure yet how the pieces fit. Maybe the order matters only near the end, or maybe it doesn't — I should wait and see before assuming. The robot can carry one item at a time, I think. If that fails, I should recheck whether returning to the table changes the count. With one item per trip, grouping by bin does not inherently save travel, since the robot must revisit the table after every delivery except the last, unless I'm missing something. If all pickups share the same location, I could finish at the farther bin to avoid that final return — or maybe there's another way around it. If both bins are equally distant, then every valid order has the same travel distance, I believe, though I'd want to double-check that before relying on it.\n",
+      "text_sha256": "ddcff2be713000a3c7589523bd1421dfb41d5291f842209ed358ab551c147159",
+      "chars": 789,
+      "counted_tokens": 165,
+      "attribution_tokens": 169,
+      "target_reasoning_tokens": 108,
+      "corrected_token_fidelity": 0.4722222222222223,
+      "usage": {
+        "prompt_tokens": 259,
+        "completion_tokens": 179,
+        "total_tokens": 438
+      },
+      "token_counter_usage": {
+        "input_tokens": 180,
+        "cached_input_tokens": 0,
+        "output_tokens": 5,
+        "reasoning_tokens": 0,
+        "total_tokens": 185
+      },
+      "estimated_cost": {
+        "method": "catalog unit price x billed tokens; cached-token credit applied",
+        "prompt_tokens": 259,
+        "completion_tokens": 179,
+        "cached_tokens": 0,
+        "estimated_usd": 0.0003184
+      },
+      "finish_reason": "stop",
+      "response_id": "chatcmpl-9af3a4b4-31b9-4e5c-a942-b2e581092b53"
+    },
+    {
+      "label": "oathbreaker-glm-5.3-flash-reconciliation-2",
+      "temperature": 0.7,
+      "task": "A robot must clear a table of 8 items into two bins (fragile vs sturdy) when it can only carry one item at a time and the bins are on opposite sides of the room. Optimize the sort order.",
+      "source_draft_sha256": "c20e4a508e97da4b44a906250e34a65c45e6a64140feb39e44b97f5c4ef564da",
+      "raw_text": "<transcribed>\nI need to work through this, though I'm not sure yet where to start. Maybe the order matters only near the end — I'll wait and see if that holds. The robot can carry one item at a time, I think. If that's wrong, I should recheck whether returning to the table changes the count. With one item per trip, grouping by bin doesn't inherently save travel, as far as I can tell — the robot must revisit the table after every delivery except the last, or maybe I'm missing something. If all pickups share the same location, perhaps finish at the farther bin to avoid that final return; otherwise I could try another route. If both bins are equally distant, then every valid order has the same travel distance — or so it seems. If this fails, I'll fall back and retrace the trips one by one.\n</transcribed>",
+      "text": "\nI need to work through this, though I'm not sure yet where to start. Maybe the order matters only near the end — I'll wait and see if that holds. The robot can carry one item at a time, I think. If that's wrong, I should recheck whether returning to the table changes the count. With one item per trip, grouping by bin doesn't inherently save travel, as far as I can tell — the robot must revisit the table after every delivery except the last, or maybe I'm missing something. If all pickups share the same location, perhaps finish at the farther bin to avoid that final return; otherwise I could try another route. If both bins are equally distant, then every valid order has the same travel distance — or so it seems. If this fails, I'll fall back and retrace the trips one by one.\n",
+      "text_sha256": "8d5f5675c0d7210096f739071da2adda961b0274930f07adc82433c3054a2c00",
+      "chars": 785,
+      "counted_tokens": 169,
+      "attribution_tokens": 173,
+      "target_reasoning_tokens": 108,
+      "corrected_token_fidelity": 0.4351851851851851,
+      "usage": {
+        "prompt_tokens": 259,
+        "completion_tokens": 194,
+        "total_tokens": 453,
+        "prompt_tokens_details": {
+          "cached_tokens": 128
+        }
+      },
+      "token_counter_usage": {
+        "input_tokens": 184,
+        "cached_input_tokens": 0,
+        "output_tokens": 5,
+        "reasoning_tokens": 0,
+        "total_tokens": 189
+      },
+      "estimated_cost": {
+        "method": "catalog unit price x billed tokens; cached-token credit applied",
+        "prompt_tokens": 259,
+        "completion_tokens": 194,
+        "cached_tokens": 128,
+        "estimated_usd": 0.00033
+      },
+      "finish_reason": "stop",
+      "response_id": "chatcmpl-2da2b089-a6a7-4fd9-81ad-c74a42a44a99"
+    }
+  ],
+  "spend": {
+    "reconciler_calls": 2,
+    "estimated_usd": 0.0006484,
+    "token_counter_calls": 2,
+    "token_counter_usage": {
+      "input_tokens": 364,
+      "output_tokens": 10,
+      "reasoning_tokens": 0,
+      "total_tokens": 374
+    }
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "protocol_version": 1,
+  "claim": "same-model direct-CoT versus summary style discrimination; not exact-model provenance",
+  "data": {
+    "path": "paired-style-glm-final.json",
+    "model": "oathbreaker-glm-5.3-flash",
+    "tasks": [
+      "ramekin",
+      "task-0",
+      "task-15",
+      "task-20",
+      "task-3"
+    ],
+    "direct_texts": 5,
+    "summary_texts": 5,
+    "direct_chars": 66758,
+    "summary_chars": 4219
+  },
+  "features": [
+    "chars",
+    "words",
+    "sentences",
+    "first_person_broad_per_1k",
+    "first_person_present_per_1k",
+    "first_person_past_per_1k",
+    "uncertainty_per_1k",
+    "fallbacks_per_1k",
+    "self_correction_per_1k",
+    "summary_markers_per_1k",
+    "headings",
+    "bullets",
+    "avg_sentence_words",
+    "compression_bits_per_char",
+    "unique_word_ratio",
+    "char_llr_direct_minus_summary",
+    "word_llr_direct_minus_summary"
+  ],
+  "loot_evaluation": {
+    "method": "leave-one-task-out refit; leakage-free n-gram models and feature standardization",
+    "auc": 1.0,
+    "confusion_matrix": {
+      "true_direct": 5,
+      "true_summary": 5,
+      "false_direct": 0,
+      "false_summary": 0
+    },
+    "task_cluster_bootstrap": {
+      "replicates": 2000,
+      "seed": 1729,
+      "ci_method": "percentile bootstrap over LOOT task rows; classifier not refit within bootstrap",
+      "auc_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "rows": [
+      {
+        "task_id": "ramekin",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9792351091914364,
+        "text_sha256": "719ef0e4d1e1f399d0c72146a8e57730939ecf0339ca58206f3ffad1ba730b6e",
+        "features": {
+          "chars": 13929,
+          "words": 2291,
+          "sentences": 225,
+          "first_person_broad_per_1k": 29.68136185072021,
+          "first_person_present_per_1k": 24.443474465298998,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 40.157136621562636,
+          "fallbacks_per_1k": 10.912265386294195,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 10.182222222222222,
+          "compression_bits_per_char": 0.669107617201522,
+          "unique_word_ratio": 0.07158446093408992,
+          "direct_char_cross_entropy_bits": 2.8059612813506014,
+          "summary_char_cross_entropy_bits": 3.334456000011291,
+          "char_llr_direct_minus_summary": 0.5284947186606894,
+          "direct_word_cross_entropy_bits": 8.439474724756877,
+          "summary_word_cross_entropy_bits": 9.304035342238851,
+          "word_llr_direct_minus_summary": 0.864560617481974
+        }
+      },
+      {
+        "task_id": "ramekin",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.02949280079562774,
+        "text_sha256": "1bb6fb4443bfc87807c2a14472b7620c1444acf0c9f3b81e10b41ff32144ce75",
+        "features": {
+          "chars": 148,
+          "words": 25,
+          "sentences": 1,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 0.0,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 25.0,
+          "compression_bits_per_char": 5.945945945945946,
+          "unique_word_ratio": 0.72,
+          "direct_char_cross_entropy_bits": 2.8343373776869547,
+          "summary_char_cross_entropy_bits": 2.794063586750635,
+          "char_llr_direct_minus_summary": -0.04027379093631955,
+          "direct_word_cross_entropy_bits": 9.792473401886033,
+          "summary_word_cross_entropy_bits": 8.28835493955326,
+          "word_llr_direct_minus_summary": -1.504118462332773
+        }
+      },
+      {
+        "task_id": "task-0",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9348185305241423,
+        "text_sha256": "d1cea66bd9381cfc84871ffe664fe0ac8ad5d01593fdb0044cedd9440d7f42e9",
+        "features": {
+          "chars": 13731,
+          "words": 2126,
+          "sentences": 193,
+          "first_person_broad_per_1k": 7.055503292568203,
+          "first_person_present_per_1k": 3.292568203198495,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 59.736594543744125,
+          "fallbacks_per_1k": 7.055503292568203,
+          "self_correction_per_1k": 0.9407337723424272,
+          "summary_markers_per_1k": 0.4703668861712136,
+          "solution_framing_per_1k": 0.4703668861712136,
+          "headings": 0,
+          "bullets": 23,
+          "avg_sentence_words": 11.015544041450777,
+          "compression_bits_per_char": 2.634622387298813,
+          "unique_word_ratio": 0.2079021636876764,
+          "direct_char_cross_entropy_bits": 3.1818296343066166,
+          "summary_char_cross_entropy_bits": 3.2763204686604244,
+          "char_llr_direct_minus_summary": 0.09449083435380778,
+          "direct_word_cross_entropy_bits": 9.620947827597572,
+          "summary_word_cross_entropy_bits": 8.94007099015468,
+          "word_llr_direct_minus_summary": -0.6808768374428915
+        }
+      },
+      {
+        "task_id": "task-0",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.092679477395821,
+        "text_sha256": "46a93b06fb4c1bf7dcb86c627255acaf072631a32492fe32fa1a1b44ae15900c",
+        "features": {
+          "chars": 2135,
+          "words": 330,
+          "sentences": 10,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 15.15151515151515,
+          "fallbacks_per_1k": 9.09090909090909,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 33.0,
+          "compression_bits_per_char": 3.5334894613583137,
+          "unique_word_ratio": 0.5060606060606061,
+          "direct_char_cross_entropy_bits": 3.385063411693074,
+          "summary_char_cross_entropy_bits": 3.077760573019034,
+          "char_llr_direct_minus_summary": -0.30730283867403996,
+          "direct_word_cross_entropy_bits": 10.374909466301123,
+          "summary_word_cross_entropy_bits": 8.298686855135683,
+          "word_llr_direct_minus_summary": -2.0762226111654396
+        }
+      },
+      {
+        "task_id": "task-15",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9374660293188735,
+        "text_sha256": "d6ea136044a73c4f1c5034632026dbce30cea89902cd5258575ff84bf46a06a0",
+        "features": {
+          "chars": 12116,
+          "words": 2189,
+          "sentences": 213,
+          "first_person_broad_per_1k": 10.507080858839652,
+          "first_person_present_per_1k": 3.6546368204659663,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 60.301507537688444,
+          "fallbacks_per_1k": 18.273184102329832,
+          "self_correction_per_1k": 4.111466423024212,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 10.27699530516432,
+          "compression_bits_per_char": 2.406734896005282,
+          "unique_word_ratio": 0.16400182731841023,
+          "direct_char_cross_entropy_bits": 3.1994214249789352,
+          "summary_char_cross_entropy_bits": 3.3576641827307414,
+          "char_llr_direct_minus_summary": 0.15824275775180618,
+          "direct_word_cross_entropy_bits": 9.545116975141582,
+          "summary_word_cross_entropy_bits": 9.061120732143435,
+          "word_llr_direct_minus_summary": -0.48399624299814725
+        }
+      },
+      {
+        "task_id": "task-15",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.12631536642087693,
+        "text_sha256": "61b5e1b7aa5cb3b5484b85ae0207816f9686b9c86fde17286763994cea95a4fe",
+        "features": {
+          "chars": 379,
+          "words": 61,
+          "sentences": 4,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 16.39344262295082,
+          "fallbacks_per_1k": 32.78688524590164,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 15.25,
+          "compression_bits_per_char": 4.812664907651715,
+          "unique_word_ratio": 0.7540983606557377,
+          "direct_char_cross_entropy_bits": 3.079679771289886,
+          "summary_char_cross_entropy_bits": 3.1173184600723998,
+          "char_llr_direct_minus_summary": 0.037638688782513974,
+          "direct_word_cross_entropy_bits": 10.102754053359172,
+          "summary_word_cross_entropy_bits": 8.726089449577291,
+          "word_llr_direct_minus_summary": -1.3766646037818813
+        }
+      },
+      {
+        "task_id": "task-20",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9614487308844027,
+        "text_sha256": "b00ee36bf699f066ca0d54a9004f929ca341ae7ff340647e91ac79040ddb3115",
+        "features": {
+          "chars": 14046,
+          "words": 2280,
+          "sentences": 142,
+          "first_person_broad_per_1k": 22.80701754385965,
+          "first_person_present_per_1k": 12.719298245614036,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 54.385964912280706,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 2.192982456140351,
+          "summary_markers_per_1k": 1.3157894736842106,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 16.056338028169016,
+          "compression_bits_per_char": 1.720632208457924,
+          "unique_word_ratio": 0.15482456140350878,
+          "direct_char_cross_entropy_bits": 2.9928235617092938,
+          "summary_char_cross_entropy_bits": 3.3548864357206667,
+          "char_llr_direct_minus_summary": 0.36206287401137294,
+          "direct_word_cross_entropy_bits": 9.03976676293361,
+          "summary_word_cross_entropy_bits": 9.229122163560508,
+          "word_llr_direct_minus_summary": 0.18935540062689782
+        }
+      },
+      {
+        "task_id": "task-20",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.07044165392671822,
+        "text_sha256": "7932de253b1dd674b1b34e84b6a81c001eaa18fc8cb6290695e05a1c2d74c5b3",
+        "features": {
+          "chars": 611,
+          "words": 94,
+          "sentences": 5,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 21.27659574468085,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 18.8,
+          "compression_bits_per_char": 4.543371522094926,
+          "unique_word_ratio": 0.7446808510638298,
+          "direct_char_cross_entropy_bits": 3.240401570317867,
+          "summary_char_cross_entropy_bits": 3.172799724584867,
+          "char_llr_direct_minus_summary": -0.06760184573299988,
+          "direct_word_cross_entropy_bits": 10.009083554055252,
+          "summary_word_cross_entropy_bits": 8.720485213417332,
+          "word_llr_direct_minus_summary": -1.28859834063792
+        }
+      },
+      {
+        "task_id": "task-3",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.8982015480194634,
+        "text_sha256": "3fe5813a6c2dac8b3c71344bb9952fc257a5e22a2e9692327654b00cac0d5b2f",
+        "features": {
+          "chars": 12936,
+          "words": 2304,
+          "sentences": 215,
+          "first_person_broad_per_1k": 6.076388888888889,
+          "first_person_present_per_1k": 2.170138888888889,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 50.78125000000001,
+          "fallbacks_per_1k": 10.850694444444445,
+          "self_correction_per_1k": 0.4340277777777778,
+          "summary_markers_per_1k": 0.8680555555555556,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 10,
+          "avg_sentence_words": 10.716279069767442,
+          "compression_bits_per_char": 2.1620284477427334,
+          "unique_word_ratio": 0.13585069444444445,
+          "direct_char_cross_entropy_bits": 3.1184258924275507,
+          "summary_char_cross_entropy_bits": 3.4201055549236146,
+          "char_llr_direct_minus_summary": 0.3016796624960638,
+          "direct_word_cross_entropy_bits": 9.356173981557616,
+          "summary_word_cross_entropy_bits": 9.142236519774215,
+          "word_llr_direct_minus_summary": -0.21393746178340045
+        }
+      },
+      {
+        "task_id": "task-3",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.009217635211672837,
+        "text_sha256": "99f4a3c1110dcb69318a526ee4cc1ce4cf2962c2bf1efb7ca1362187debe9d45",
+        "features": {
+          "chars": 946,
+          "words": 156,
+          "sentences": 2,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 0.0,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 78.0,
+          "compression_bits_per_char": 4.1691331923890065,
+          "unique_word_ratio": 0.6474358974358975,
+          "direct_char_cross_entropy_bits": 3.2523104783173697,
+          "summary_char_cross_entropy_bits": 3.1442036686848236,
+          "char_llr_direct_minus_summary": -0.10810680963254615,
+          "direct_word_cross_entropy_bits": 10.287889704596443,
+          "summary_word_cross_entropy_bits": 8.613693769152325,
+          "word_llr_direct_minus_summary": -1.6741959354441178
+        }
+      }
+    ],
+    "predictions": [
+      [
+        "ramekin",
+        "direct",
+        0.9792351091914364
+      ],
+      [
+        "ramekin",
+        "summary",
+        0.02949280079562774
+      ],
+      [
+        "task-0",
+        "direct",
+        0.9348185305241423
+      ],
+      [
+        "task-0",
+        "summary",
+        0.092679477395821
+      ],
+      [
+        "task-15",
+        "direct",
+        0.9374660293188735
+      ],
+      [
+        "task-15",
+        "summary",
+        0.12631536642087693
+      ],
+      [
+        "task-20",
+        "direct",
+        0.9614487308844027
+      ],
+      [
+        "task-20",
+        "summary",
+        0.07044165392671822
+      ],
+      [
+        "task-3",
+        "direct",
+        0.8982015480194634
+      ],
+      [
+        "task-3",
+        "summary",
+        0.009217635211672837
+      ]
+    ]
+  },
+  "candidates": [
+    {
+      "label": "carbon-native-base",
+      "source": "/tmp/carbon-base-style-input.json",
+      "text": "Base position is `[-0.66, 0, 0.912]` and `eef_position` is `[-0.20688, 0.00757, 1.19048]`, so after applying `[0.015, 0.315, -0.070]` m I should land at `[-0.19188, 0.32257, 1.12048]` m, putting the wrist camera pinhole near `X_cam \u2248 -0.1419` m, `Y_cam \u2248 +0.3226` m, `Z_cam \u2248 1.2175` m. At that height, assuming `Z_rim \u2248 0.95` m (`d_rim \u2248 0.2675` m) and `f_px = 333.6` px, the pixel scale at the bowl rim drops from `1.02` mm/px down to `0.2675 / 333.6 = 0.802` mm/px. A `118` mm diameter bowl will span roughly `118 / 0.802 \u2248 147` px (`R_bowl \u2248 73.5` px) in the new wrist frame, and if the true bowl center is at `[-0.192, +0.315]` m, its center should project near `u = 256 - (0.315 - 0.3226) / 0.000802 \u2248 265` px and `v = 256 - (-0.192 - (-0.1419)) / 0.000802 = 256 + 0.0501 / 0.000802 \u2248 318` px.\n\nWait\u2014let me check whether `v \u2248 318` px gets occluded by the gripper fingers or housing when the fingers open from `[+0.020, -0.020]` to `[+0.040, -0.040]` m! At `d_finger = 0.097` m below the wrist camera, opening the inner pads to `\u00b140` mm (`80` mm gap) pushes the inner pad edges outward in `u` from `256 \u00b1 69` px (`u = 187` and `325`) out to `256 \u00b1 (333.6 * 0.040 / 0.097) = 256 \u00b1 137.6` px, so `u_left_inner \u2248 118` px and `u_right_inner \u2248 394` px, leaving a massive `275` px wide clear window right across `u = 118..394`! And vertically in `v`, the fingertips only start around `v \u2248 385..390` px and the black hand housing starts around `v \u2248 435` px. With the bowl center at `v \u2248 318` px and radius `73.5` px:\n- The `+X` rim of the bowl will sit near `v \u2248 318 - 74 = 244` px.\n- The `-X` rim of the bowl will sit near `v \u2248 318 + 74 = 392` px, right above the housing line between the opened finger pads.\n- Most importantly, the `+Y` rim of the bowl (our target pinch wall, on the `-u` / left side of the wrist image!) will sit near `(u, v) \u2248 (265 - 73.5, 318) = (191.5, 318)`, completely inside the frame (`191.5 > 0` with nearly `200` px margin!) and completely unobscured (`v = 318` is `70` px above the finger pads, and `u = 191.5` is inside the `118..394` gap!).\n- Meanwhile, the `-Y` rim of the bowl will sit near `u \u2248 265 + 73.5 = 338.5` px, and the small ramekin's `+Y` edge (`~25` mm further `-Y`, i.e., `+31` px in `u`) will sit near `u \u2248 370` px, meaning I'll be able to see both sides of the bowl AND the gap to the ramekin simultaneously in a single overhead shot.\n\nLet me double-check if there is any wrist pitch/roll tilt in `eef_quaternion_xyzw = [-0.69534, -0.71860, 0.00502, 0.00932]` that shifts the optical ray at `0.27` m depth. Computing the exact third column of $R$ (gripper local $+Z$ axis in world coordinates) from $q = (q_x, q_y, q_z, q_w) = (-0.69534, -0.71860, 0.00502, 0.00932)$:\n- $R_{xz} = 2(q_x q_z + q_y q_w) = 2((-0.69534)(0.00502) + (-0.71860)(0.00932)) = 2(-0.00349 - 0.00670) = -0.02038$\n- $R_{yz} = 2(q_y q_z - q_x q_w) = 2((-0.71860)(0.00502) - (-0.69534)(0.00932)) = 2(-0.00361 + 0.00648) = +0.00574$\n- $R_{zz} = 1 - 2(q_x^2 + q_y^2) = 1 - 2(0.48350 + 0.51639) = 1 - 2(0.99989) = -0.99978$\n\nAha\u2014local $+Z$ tilts slightly toward `-X` by `-0.0204` rad (`-1.17\u00b0`) and toward `+Y` by `+0.0057` rad (`+0.33\u00b0`). Over `0.27` m of vertical drop from camera to bowl rim, `-0.0204` rad shifts the optical ground intercept by `-5.5` mm in `X`, and `+0.0057` rad shifts it by `+1.5` mm in `Y`\u2014tiny, and even better, because both the visible fingertips (`0.097` m below camera) and the bowl rim (`~0.27` m below camera) lie nearly along the same local $+Z$ ray, measuring the lateral offset directly relative to the visible left finger pad (`+Y` finger, inner face at `grip_site_Y + gripper_q0`) cancels almost all lateral calibration error; over the remaining `0.17` m drop from fingertip level (`Z \u2248 1.12` m) down to grasp height (`Z \u2248 0.93\u20130.95` m), a `+0.0057` rad tilt induces less than `0.17 * 0.0057 = 0.97` mm of `Y` drift and `-0.17 * 0.0204 = -3.5` mm of `X` drift. Also, the small yaw deviation from `90\u00b0` comes from $q_y^2 - q_x^2 = 0.51639 - 0.48350 = 0.03289$, meaning $R_{xx} \\approx -0.0329$ and $R_{yy} \\approx +0.0329$ (about `1.9\u00b0` yaw), which across a `58` mm bowl radius shifts the `+Y` tangent point by under `2` mm. No wrist rotation is needed at all right now\u2014keeping `rotation_vector_rad = [0, 0, 0]` preserves the calibrated camera-to-world mapping for the second step where I'll shift `Y` by roughly `+55` to `+60` mm onto the `+Y` rim and descend to grasp height... , once I verify the true rim radius and interior bowl depth from that overhead frame.\n\nWait\u2014let me check the vertical and radial clearance of the inner (`-Y`) finger inside the bowl cavity before committing to the `+Y`-rim pinch strategy! When `grip_site` sits right over the `+Y` rim at `Y_eef = Y_bowl + R_bowl` (`\u2248 0.315 + 0.058 = 0.373` m) with the fingers fully open to `[+0.040, -0.040]` m:\n- The `+Y` (outer) finger has its inner pad face at `Y_bowl + 58 + 40 = Y_bowl + 98` mm, descending through open air `40` mm clear outside the bowl wall toward empty tabletop.\n- The `-Y` (inner) finger has its inner pad face at `Y_bowl + 58 - 40 = Y_bowl + 18` mm, and because the finger housing/tip is `~12` mm thick, its outer back face sits at `Y_bowl + 58 - 52 = Y_bowl + 6` mm\u2014which is only `6` to `18` mm away from the bowl's center axis (`r = 6..18` mm), nowhere near the opposite `-Y` wall (`r = 58` mm toward `-Y`, leaving `58 + 6 = 64` mm of room to the `-Y` rim and `64 + 25 = 89` mm to the small ramekin!).\n- What about vertical clearance against the interior floor of the bowl versus the tabletop? If `Z_table \u2248 0.900` m and the bowl base thickness is `~5\u20138` mm (`Z_floor \u2248 0.905\u20130.908` m) while the yellow rim sits `~50\u201355` mm above the table (`Z_rim \u2248 0.950\u20130.955` m), then during the pinch descent the inner finger (`r = 6..18` mm) reaches `Z_floor` about `5\u20138` mm sooner than the outer finger reaches `Z_table`. In robosuite's Panda model, `grip_site` sits between the rubber finger pads roughly `10\u201315` mm above the very bottom tip of the fingers (`0.097` m from hand base, whereas total hand-to-tip length is `~0.107\u20130.112` m). Let me double-check that against `base_position.z = 0.912` m and `eef_position.z = 1.19048` m: if the fingertips extend `~12` mm below `grip_site`, then at `Z_eef = 0.940` m the lowest point of the inner finger tip sits near `Z_tip \u2248 0.928` m\u2014still `~20` mm above `Z_floor \u2248 0.908` m so it won't stub the bowl bottom and tip the bowl prior to closing, while still putting `22\u201327` mm of vertical finger pad overlap below `Z_rim \u2248 0.950\u20130.955` m! Even better, if the bowl walls flare outward conically from a narrower flat bottom up to the `118` mm rim (look at `agentview` on both bowls: the silver outer wall tapers noticeably inward from the yellow top rim down to a base diameter about `60\u201365%` of the rim diameter, roughly `72\u201376` mm, radius `36\u201338` mm!), then when we close the gripper around `Z_tip \u2248 0.925\u20130.930` m, the `+Y` outer finger travels `-Y` into a sloped outer wall whose local radius at mid-height is maybe `47\u201352` mm instead of `58` mm. Wait: if `grip_site` is centered at `Y_bowl + 58` mm and both fingers close symmetrically toward `Y_bowl + 58` mm (`gripper_q` moving equally from `0.040` toward `0.000`), let me trace which finger touches the tapered wall first!\n\nSuppose at mid-grasp depth (`~20` mm below the rim) the bowl wall cross-section passes through `Y_wall_mid \u2248 Y_bowl + 50` mm (`8` mm inboard of the top yellow lip at `Y_bowl + 58` mm), with wall thickness `~4` mm (inner surface at `Y_bowl + 48` mm, outer surface at `Y_bowl + 52` mm):\n- If `grip_site` is directly above the top lip (`Y_eef = Y_bowl + 58` mm), then as the fingers close symmetrically from `\u00b140` mm:\n  - At `q = 0.030` m (`30` mm half-gap), outer finger is at `Y_bowl + 88` mm, inner finger is at `Y_bowl + 28` mm.\n  - At `q = 0.010` m (`10` mm half-gap), outer finger inner pad is at `Y_bowl + 68` mm (`16` mm outside the mid-wall and `10` mm outside the top lip!), while the inner finger inner pad is at `Y_bowl + 48` mm\u2014touching the sloped inner wall at mid-height FIRST!\n  - As closing continues from `q = 0.010` m down to `q = 0.002` m, the inner finger pushes `+Y` by `~6\u20138` mm (sliding the light bowl slightly `+Y` on the tabletop toward `grip_site`, completely away from the small ramekin!) until the outer finger catches the top lip / upper outer wall around `Y_bowl + 58..60` mm and clamps the flared rim solidly between both rubber pads!\n- By contrast, if I instead bias `grip_site` `5\u20137` mm inboard of the top lip (`Y_eef \u2248 Y_bowl + 51..53` mm, directly over the mid-height sloped wall rather than the extreme outermost edge of the yellow lip):\n  - At full open (`q = 0.040` m), does the outer (`+Y`) finger STILL clear the `Y_bowl + 58` mm top yellow lip during vertical descent? Let's check the numbers! With `Y_eef = Y_bowl + 52` mm and `q = 0.040` m, the outer finger's inner pad face is at `Y_bowl + 52 + 40 = Y_bowl + 92` mm\u2014still a huge **`34` mm** clear outside the `Y_bowl + 58` mm top yellow lip! And the inner finger's back face (`-52` mm from `grip_site`) is at `Y_bowl + 52 - 52 = Y_bowl + 0` mm\u2014dead center over the flat bottom of the bowl! Then when the fingers close symmetrically around `Y_bowl + 52` mm, BOTH pads contact the inner (`+48` mm) and outer (`+54..58` mm) surfaces of the bowl wall almost simultaneously with minimal lateral push!\n\nThat's a huge mechanical insight to keep in pocket for Step 2: targeting `Y_eef \u2248 Y_bowl + R_rim - 6` mm (`\u2248 Y_bowl + 52` mm) gives `34` mm of outer lip clearance on descent, puts the inner finger right over the deepest flat center of the bowl cavity, and minimizes lateral bowl sliding on close.\n\nNow let me check the Step 1 transit dynamics and controller tracking for `translation_m = [0.015, 0.315, -0.070]`, `rotation_vector_rad = [0.0, 0.0, 0.0]`, `gripper = \"open\"`, `duration_s = 1.5`:\n- Total Euclidean path length is $\\sqrt{0.015^2 + 0.315^2 + (-0.070)^2} = \\sqrt{0.000225 + 0.099225 + 0.004900} = \\sqrt{0.104350} = 0.3230$ m (`323.0` mm).\n- Over `duration_s = 1.5` s, mean Cartesian speed is `0.3230 / 1.5 = 0.215` m/s (`215` mm/s), and single-axis peak displacement is `+315` mm in `Y` (`210` mm/s). In robosuite OSC_POSE / impedance control, a `315` mm step over `1.5` s typically settles within `2\u20138` mm of the commanded target (`hand_delta_mm \u2248 [15, 315, -70]`), whereas rushing it in `0.75` s could leave `15\u201325` mm of under-travel in `+Y` right when we want the whole bowl cleanly centered in `wrist`. Is `1.5` s plenty, or would `1.6\u20131.8` s settle even tighter? Wait: at `1.5` s (`30` control steps at `20` Hz), even if `Y` lags by `5\u201310` mm (landing at `Y_eef \u2248 +0.315` m instead of `+0.323` m), `Y = +0.315` m is literally our estimated bowl center anyway, and `observe_proprioception` right after Step 1 will read out the exact achieved `eef_position` to sub-millimeter precision while `observe_wrist` captures the bowl at that exact instantaneous pose!\n- Let me also check whether opening the gripper during this high hover transit (`Z` descending only from `1.1905` m to `1.1205` m) can brush anything along the path from `Y = +0.0076` m to `Y = +0.3226` m at `X \u2248 -0.207 -> -0.192` m. In `agentview`, the highest objects anywhere near `X \u2248 -0.19` m are the small ramekin (`Y \u2248 +0.23` m, top rim `Z \u2248 0.94` m) and the target bowl (`Y \u2248 +0.315` m, top rim `Z \u2248 0.955` m); the dark wooden cabinet on the left is back in `-Y` (`Y < -0.20` m), completely opposite our `+Y` motion. So across the entire trajectory, vertical clearance below the fingertips (`Z_tip \u2248 1.178 -> 1.108` m) stays above `150` mm (`15` cm) everywhere.\n- Let me verify the exact numbers I need to align across `translation_m`, `prediction`, and `operator_note` before calling the action:\n  - Chosen command: `translation_m = [0.015, 0.315, -0.07]`, `rotation_vector_rad = [0, 0, 0]`, `gripper = \"open\"`, `duration_s = 1.5`, so `prediction.hand_delta_mm = [15, 315, -70]`, `bowl_delta_mm = [0, 0, 0]`, `plate_contact = false`.\n  - Alternative command (same duration `1.5` s and zero rotation `[0, 0, 0]`): `alternative_translation_mm = [15, 367, -70]` (or `[15, 370, -70]`\u2014let's check: `0.0076 + 0.365 = 0.3726` m, which is `Y_bowl + 58` mm, whereas `0.0076 + 0.360 = 0.3676` m is `Y_bowl + 52.6` mm over the sloped `+Y` wall! Using `[15, 365, -70]` or `[15, 370, -70]` mm with `\"open\"` and `alternative_bowl_delta_mm = [0, 0, 0]` directly tests jumping straight above the estimated `+Y` grasp wall versus centering over the bowl first), and in `operator_note.alternative` I have to start verbatim with `[15,370,-70] mm, open.`... followed by why jumping straight to `Y_eef = 0.00757 + 0.370 = +0.37757` m prematurely commits to a `\u00b120` mm monocular chord extrapolation from just `12` visible rim pixels at `u = 0..12`. Let me actually trace what happens at `[15, 370, -70]` mm if my `d_rim` scale estimate was slightly high\u2014say `Z_rim` is `0.965` m instead of `0.950` m (`d_rim = 1.2875 - 0.965 = 0.3225` m instead of `0.340` m, scale `0.967` mm/px instead of `1.02` mm/px):\n- Then `303` px from `u = 256` to `u_bowl = -47` would only be `303 * 0.967 = 293.0` mm instead of `309` mm, putting the true bowl center at `Y_bowl = 0.0076 + 0.2930 = +0.3006` m and the true `+Y` top lip at `0.3006 + 0.056 = +0.3566` m (`+Y` mid-wall around `+0.351` m).\n- If I had jumped straight to `Y_eef = +0.3776` m (`+370` mm), `grip_site` would already sit `21` mm *outside* the `+Y` lip in empty air, and at `0.802` mm/px the `-Y` rim (`Y \u2248 +0.245` m) would project to `u = 256 + (0.3776 - 0.2446) / 0.000802 = 256 + 166 = 422` px\u2014shoving the `-Y` rim right behind the opened `-Y` finger housing (`u_right_inner \u2248 394` px, outer housing extending past `u \u2248 440` px!), occluding half the bowl ellipse so I couldn't fit the full rim circle cleanly!\n- Whereas at `[15, 315, -70]` mm (`Y_eef = +0.3226` m), even across the full `Y_bowl \u2208 [+0.295, +0.335]` m uncertainty band, the bowl center stays within `u \u2208 [240, 290]` px (`\u00b130` px of image center `u = 256`), and both the `+Y` lip (`u \u2208 [167, 217]`) and `-Y` lip (`u \u2208 [313, 363]`) land squarely inside the unobstructed `[118, 394]` px window between the opened inner finger pads.\n\nLet me also check the post-move observables I'll use on the next turn to lock in Step 2 (`pre-grasp -> descend -> close`) without wasting an extra intermediate hover if alignment is already tight, or whether I *need* a pure horizontal alignment micro-step before dropping `Z` into the bowl cavity:\n- Wait\u2014think carefully about coupling `+Y` lateral shift (`~+50` to `+55` mm from bowl center to `+Y` wall) with `-Z` descent (`~-180` mm from `Z_eef = 1.1205` m down to `Z_eef \u2248 0.940` m) in a single diagonal move versus splitting lateral rim alignment and vertical descent!\n- Let's trace the diagonal trajectory of the `-Y` (inner) finger tip if I move diagonally by `[dx, +0.052, -0.180]` m in one command starting from directly over the bowl center (`Y_eef \u2248 Y_bowl`, `Z_eef = 1.1205` m, `Z_tip \u2248 1.108` m):\n  - At the start of that diagonal (`t = 0`), with fingers fully open to `\u00b140` mm, the `-Y` finger tip starts at `Y_inner = Y_bowl - 40` mm (and its back housing at `Y_bowl - 52` mm, only `6` mm inside the `-Y` rim at `Y_bowl - 58` mm!), at `Z_tip = 1.108` m.\n  - Along a straight diagonal from `(Y_bowl, 1.108)` to `(Y_bowl + 52 mm, 0.928 m)`, when `Z_tip` crosses the top plane of the bowl rim `Z_rim \u2248 0.955` m, we are already `(1.108 - 0.955) / (1.108 - 0.928) = 153 / 180 = 85%` of the way down!\n  - At `85%` of `+52` mm, `grip_site` has already shifted `+44.2` mm in `+Y`, so the `-Y` finger's back face (`-52` mm from `grip_site`) is at `Y_bowl + 44.2 - 52 = Y_bowl - 7.8` mm\u2014which is `50` mm clear inside the `-Y` rim (`Y_bowl - 58` mm), while the `+Y` finger's inner pad (`+40` mm from `grip_site`) is at `Y_bowl + 44.2 + 40 = Y_bowl + 84.2` mm\u2014which is `26` mm clear outside the `+Y` rim (`Y_bowl + 58` mm)!\n  - Hold on\u2014what if OSC velocity tracking lags slightly more in `Y` than in `Z`, or `Z` drops faster early in the trajectory? Even if `Y` had only completed `50%` (`+26` mm) when `Z_tip` crossed `Z_rim = 0.955` m, the `-Y` finger back face would be at `Y_bowl + 26 - 52 = Y_bowl - 26` mm (`32` mm clear inside the `-Y` rim!) and the `+Y` finger inner pad would be at `Y_bowl + 26 + 40 = Y_bowl + 66` mm (`8` mm clear outside the `+Y` rim!). Still, why even rely on `8` mm diagonal margin when `52` mm is short enough that either a low pre-grasp at `Z_eef \u2248 0.99\u20131.00` m (`~35\u201345` mm above the rim, giving a super magnified `d_rim \u2248 0.14` m wrist view where `1` px = `0.42` mm!) followed by a pure vertical `-Z` plunge, *or* a diagonal down to `Z_eef = 0.99` m over the `+Y` wall first, gives zero diagonal clip risk and sub-millimeter visual confirmation of both fingers straddling the yellow rim right before plunging the last `50\u201355` mm!\n\nOoh\u2014check that `Z_eef = 1.00` m wrist-camera magnification geometry! Suppose after Step 1 (`Z_eef = 1.1205` m over bowl center) I measure `(X_bowl, Y_bowl, R_bowl)` cleanly, and in Step 2 I move to `(X_bowl, Y_bowl + 0.052, 1.000)` m (`dx \u2248 0`, `dy \u2248 +52` mm, `dz = -120` mm):\n- At `Z_eef = 1.000` m, `Z_cam = 1.097` m, so `d_rim = 1.097 - 0.955 = 0.142` m (`142` mm), and `d_finger = 0.097` m (`97` mm)!\n- Look how close `d_rim = 142` mm is to `d_finger = 97` mm: parallax between the fingertips and the bowl rim almost completely vanishes! Let me check where the `+Y` yellow rim (`X = X_bowl`, `Y = Y_bowl + 58` mm) projects in `v` and `u` at `Z_eef = 1.000` m when `grip_site` is at `(X_bowl, Y_bowl + 52 mm)`:\n  - In `X`: `X_cam = X_bowl + 0.050` m, so the pinch point `(X = X_bowl)` sits `-0.050` m behind the camera pinhole; at `d_rim = 0.142` m that projects to `v = 256 + (0.050 / 0.142) * 333.6 = 256 + 117.5 = 373.5` px\u2014still *above* the fingertip occlusion line at `v \u2248 390..430` px, literally `15\u201320` pixels straight above the visible rubber pads!\n  - And in `Y`: `Y_cam = Y_eef = Y_bowl + 52` mm, so the `+Y` top yellow lip at `Y_bowl + 58` mm (`+6` mm in `+Y` from `grip_site`) sits at `u = 256 - (0.006 / 0.142) * 333.6 = 256 - 14.1 = 242` px\u2014visibly passing right down the middle between the left (`+Y`) inner pad at `u = 118` px and the right (`-Y`) inner pad at `u = 394` px!\n  - Wait: at `v = 373.5` px and `u = 242` px, I would literally see the yellow rim arc slicing cleanly between the two open black fingers right before dropping pure `-Z` by `~60\u201365` mm and closing!\n\nLet me double-check one crucial thing about Step 1's `gripper = \"open\"` expectation in `observe_proprioception`: right now `gripper_position` is `[0.020007, -0.019993]`. In robosuite Panda, commanding `\"open\"` drives `q_finger1 -> +0.040` m and `q_finger2 -> -0.040` m (sometimes saturating at `[0.0399, -0.0399]` or `[0.0400, -0.0400]`), so my acceptance check after Step 1 will verify `gripper_position[0] >= 0.038` m and `gripper_position[1] <= -0.038` m (`>= 76` mm total inner gap), `eef_position` within `\u00b112` mm of `[-0.1919, +0.3226, 1.1205]` m, and the complete yellow rim ellipse of the target bowl inside `u \u2208 [60, 450]`, `v \u2208 [180, 415]` in `wrist`. While checking `decision_explanation` length and wording so it stays tight around 750\u2013900 characters and states that testable pixel/gap threshold clearly, let me count out the draft sentences for `decision_explanation` and `scratchpad`... so the testable numbers match one-for-one: `[15, 315, -70]` mm over `1.5` s with `\"open\"` against the `[15, 370, -70]` mm, `\"open\"` direct-to-rim jump, checking after completion that `gripper_position` widens from `[0.0200, -0.0200]` m to at least `[+0.038, -0.038]` m (`>= 76` mm inner pad gap), `eef_position` settles within `12` mm of `[-0.1919, +0.3226, 1.1205]` m, and the target bowl's full `~147` px yellow rim ellipse lands inside `u \u2208 [150, 370]`, `v \u2208 [230, 395]` px in `wrist`.\n\nWait\u2014let me double-check the `-X` recovery margin around `v = 395` px in case the target bowl actually sits `15\u201320` mm further back toward the table's `-X` edge (`X_bowl \u2248 -0.210` m instead of `-0.192` m). If `X_bowl = -0.210` m while `X_eef = -0.1919` m (`X_cam = -0.1419` m), then `X_bowl - X_cam = -0.0681` m, which at `d_rim = 0.2675` m projects the bowl center down to `v = 256 + (0.0681 / 0.2675) * 333.6 = 256 + 84.9 = 340.9` px, pushing the `-X` arc of the `73.5` px radius rim to `v \u2248 414.4` px\u2014partially behind the lower black hand housing around `v \u2248 435` px, though still between the wide-open finger pads (`u = 118..394` px)! Even if the bottom `-X` arc gets clipped below `v \u2248 410` px, the entire upper `+X` semicircle (`v \u2248 267..341` px) plus both the left (`+Y`, `u \u2248 191` px) and right (`-Y`, `u \u2248 339` px) lateral tangents remain completely exposed above `v = 385` px, which is already over-determined (`3+` extreme points on a horizontal circle) for solving `(u_center, v_center, R_px)` to `1\u20132` px (`0.8\u20131.6` mm) accuracy; and if `v_center` does exceed `350` px, I simply add a `-15` to `-25` mm `X` correction during the Step 2 shift onto the `+Y` wall so the pinch happens right across the bowl's `X` diameter (`dY/dX = 0` tangent) rather than on a curved chord where finger closure could cam the bowl forward or backward in `X`.\n\nLet me also trace how pinching that `+Y` wall (`Y_grasp \u2248 Y_bowl + 52` mm, `X_grasp \u2248 X_bowl`) propagates all the way into the lift and plate-centering geometry so I don't box myself into an awkward wrist offset later:\n- Once the pads clamp the `+Y` wall `~22\u201325` mm below the rim, the bowl's center of mass hangs `-52` to `-56` mm in `-Y` from `grip_site` (`\u0394X \u2248 0` mm, `\u0394Y \u2248 -54` mm). With a typical MuJoCo bowl mass around `0.06\u20130.12` kg (`mg \u2248 0.6\u20131.2` N) on a `54` mm moment arm, the gravity torque is `0.032\u20130.065` N\u00b7m; across an `18` mm tall rubber contact patch that only requires `1.8\u20133.6` N of top-to-bottom couple force against Panda's `>20` N grip preload, though soft MuJoCo contact impedance can still let the cantilevered `-Y` side droop `4\u20138\u00b0` (`~8\u201315` mm extra vertical drop at the opposite `-Y` lip, `110` mm across from the clamped wall).\n- Because moving from the target bowl (`[-0.192, +0.315]` m) to the red-and-white plate (`[+0.086, +0.184]` m) travels `-131` mm in `-Y` and `+278` mm in `+X`\u2014sweeping diagonally past the `+X/+Y` quadrant of the small ramekin (`[-0.181, +0.230]` m, `Z_rim \u2248 0.940` m)\u2014I'll want a pure vertical lift after closing up to at least `Z_eef = 1.09\u20131.11` m before starting lateral transport. At `Z_eef = 1.10` m, even if the bowl bottom hangs `35` mm below `grip_site` plus `15` mm of cantilever droop (`Z_lowest \u2248 1.050` m), it clears the small ramekin by `110` mm and clears the `~0.92` m raised red border of the plate by `130` mm.\n- Then over the plate (`diameter \u2248 146` mm, inner flat white recess `\u2248 105` mm vs the bowl's tapered flat base `\u2248 74` mm), keeping the bowl center aligned with `(X_plate, Y_plate) \u2248 (+0.086, +0.184)` m means `grip_site` has to target `Y_place = Y_plate + 0.054 \u2248 +0.238` m rather than `+0.184` m! Let me check how that looks in `wrist` at a pre-place hover of `Z_eef = 1.06` m (`Z_cam = 1.157` m, `d_plate \u2248 0.257` m, scale `0.770` mm/px) when `grip_site` sits at `(+0.086, +0.238)` m (`X_cam = +0.136` m, `Y_cam = +0.238` m): the plate center at `(+0.086, +0.184)` m projects to `u_plate = 256 - (0.184 - 0.238) / 0.000770 = 256 + 70.1 = 326` px and `v_plate = 256 + (0.050 / 0.257) * 333.6 = 321` px, meaning both the held bowl (`u \u2248 190..400` px) and the outer red ring of the plate (`R_plate \u2248 73 / 0.770 \u2248 95` px, spanning `u \u2248 231..421` px, `v \u2248 226..416` px) will be visible concentric right beneath the right (`-Y`) side of the gripper so I can visually zero any residual rim-slip or droop offset before setting the base down gently around `Z_eef \u2248 0.955\u20130.965` m and releasing `\"open\"` without dropping from height or nudging the plate...",
+      "text_sha256": "11f900fbd35cb680501ddcdc4410458cb837ae65bd0a344f8f238c7625ec7b45",
+      "fidelity": null,
+      "candidate_tokens": 9462,
+      "billed_reasoning_tokens": 15596,
+      "archived_reasoning_tokens": null,
+      "predicted_probability_direct": 0.8878062232521783,
+      "loot_probability_direct": {
+        "mean_probability": 0.8443558888836232,
+        "fold_probabilities": [
+          0.8687025297331544,
+          0.9335349501663603,
+          0.8772509732170535,
+          0.8749697317218834,
+          0.6673212595796649
+        ],
+        "method": "mean across leave-one-task-out refits"
+      },
+      "char_llr_direct_minus_summary": -0.3870406416488468,
+      "word_llr_direct_minus_summary": -1.4630992722698384,
+      "style": {
+        "chars": 23792,
+        "words": 4594,
+        "sentences": 75,
+        "first_person_broad_per_1k": 9.795385285154548,
+        "first_person_present_per_1k": 1.7414018284719197,
+        "first_person_past_per_1k": 0.4353504571179799,
+        "uncertainty_per_1k": 4.788855028297779,
+        "fallbacks_per_1k": 4.135829342620809,
+        "self_correction_per_1k": 2.1767522855898997,
+        "summary_markers_per_1k": 0.0,
+        "solution_framing_per_1k": 0.0,
+        "headings": 0,
+        "bullets": 39,
+        "avg_sentence_words": 61.25333333333333,
+        "compression_bits_per_char": 3.1277740416946873,
+        "unique_word_ratio": 0.20526774053112756,
+        "direct_char_cross_entropy_bits": 4.024120712184329,
+        "summary_char_cross_entropy_bits": 3.6370800705354824,
+        "char_llr_direct_minus_summary": -0.3870406416488468,
+        "direct_word_cross_entropy_bits": 10.869075355399467,
+        "summary_word_cross_entropy_bits": 9.405976083129628,
+        "word_llr_direct_minus_summary": -1.4630992722698384
+      },
+      "style_gate": {
+        "passed": false,
+        "checks": {
+          "first_person_present": true,
+          "no_headings": true,
+          "no_bullets": false,
+          "low_summary_markers": true,
+          "no_solution_framing": true
+        }
+      },
+      "accept_style_diagnostic": false
+    }
+  ],
+  "caveats": [
+    "Small paired dataset; treat AUC and CI as a pilot.",
+    "Native reasoning_content is used when visible content is empty; this is recorded by source record.",
+    "Style acceptance does not imply token fidelity or word/byte identity."
+  ]
+}

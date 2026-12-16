@@ -1,0 +1,286 @@
+{
+  "protocol_version": 1,
+  "method": "sum leaf cost, cost_usd, total_cost, or estimated_total_usd; never sum nested cost_details",
+  "deduplication": {
+    "excluded_raw_copy": "glm-neon-continuation-raw.json",
+    "reason": "its processed artifact records the same API call"
+  },
+  "summary": {
+    "artifact_count": 54,
+    "recorded_total_usd": 3.616739494964,
+    "carbon_neon_style_artifact_count": 34,
+    "carbon_neon_style_total_usd": 1.4116876416
+  },
+  "files": [
+    {
+      "file": "actual-block-controls.json",
+      "recorded_cost_usd": 0.12096199999999999,
+      "cost_key_count": 4
+    },
+    {
+      "file": "carbon-decode-test.json",
+      "recorded_cost_usd": 0.00321279,
+      "cost_key_count": 2
+    },
+    {
+      "file": "carbon-google-actual-run.json",
+      "recorded_cost_usd": 0.059856000000000006,
+      "cost_key_count": 2
+    },
+    {
+      "file": "carbon-google-block-only.json",
+      "recorded_cost_usd": 0.00844,
+      "cost_key_count": 1
+    },
+    {
+      "file": "carbon-google-chunk-sweep.json",
+      "recorded_cost_usd": 0.28210599999999997,
+      "cost_key_count": 4
+    },
+    {
+      "file": "carbon-google-continuation.json",
+      "recorded_cost_usd": 0.07086400000000001,
+      "cost_key_count": 2
+    },
+    {
+      "file": "carbon-google-cross-decoder-matrix.json",
+      "recorded_cost_usd": 0.0941229,
+      "cost_key_count": 2
+    },
+    {
+      "file": "carbon-google-exact-turn-run.json",
+      "recorded_cost_usd": 0.079568,
+      "cost_key_count": 1
+    },
+    {
+      "file": "carbon-google-full-context-replay.json",
+      "recorded_cost_usd": 0.111076,
+      "cost_key_count": 1
+    },
+    {
+      "file": "carbon-google-full-context-two-replays.json",
+      "recorded_cost_usd": 0.070454,
+      "cost_key_count": 2
+    },
+    {
+      "file": "carbon-google-hydrogen-run.json",
+      "recorded_cost_usd": 0.0126,
+      "cost_key_count": 1
+    },
+    {
+      "file": "carbon-google-paper-replay-continue.json",
+      "recorded_cost_usd": 0.00312,
+      "cost_key_count": 1
+    },
+    {
+      "file": "carbon-google-paper-replay-exact-turn.json",
+      "recorded_cost_usd": 0.072052,
+      "cost_key_count": 1
+    },
+    {
+      "file": "carbon-google-paper-replay-no-tools.json",
+      "recorded_cost_usd": 0.0141878,
+      "cost_key_count": 1
+    },
+    {
+      "file": "carbon-neon-exact-turn-run.json",
+      "recorded_cost_usd": 0.065991,
+      "cost_key_count": 1
+    },
+    {
+      "file": "carbon-ramekin-chat-decode.json",
+      "recorded_cost_usd": 0.041676,
+      "cost_key_count": 1
+    },
+    {
+      "file": "carbon-ramekin-deepseek-decode.json",
+      "recorded_cost_usd": 0.00209205,
+      "cost_key_count": 1
+    },
+    {
+      "file": "carbon-ramekin-responses-decode.json",
+      "recorded_cost_usd": 0.041352,
+      "cost_key_count": 1
+    },
+    {
+      "file": "gemini-candidate-sweep.json",
+      "recorded_cost_usd": 0.2133164,
+      "cost_key_count": 4
+    },
+    {
+      "file": "gemini-effort-probe.json",
+      "recorded_cost_usd": 0.129608,
+      "cost_key_count": 4
+    },
+    {
+      "file": "gemini-family-style.json",
+      "recorded_cost_usd": 0.1418565,
+      "cost_key_count": 5
+    },
+    {
+      "file": "gemini-length-probe.json",
+      "recorded_cost_usd": 0.15125460000000002,
+      "cost_key_count": 4
+    },
+    {
+      "file": "gemini-ramekin-continuation.json",
+      "recorded_cost_usd": 0.134856,
+      "cost_key_count": 2
+    },
+    {
+      "file": "gemini-raw-probe.json",
+      "recorded_cost_usd": 0.125692,
+      "cost_key_count": 4
+    },
+    {
+      "file": "gemini-style-continuation-probe.json",
+      "recorded_cost_usd": 0.1012934,
+      "cost_key_count": 3
+    },
+    {
+      "file": "gemini-style-continuation.json",
+      "recorded_cost_usd": 0.1516094,
+      "cost_key_count": 4
+    },
+    {
+      "file": "gemini-style-probe.json",
+      "recorded_cost_usd": 0.13232,
+      "cost_key_count": 4
+    },
+    {
+      "file": "gemini-unpolished-present.json",
+      "recorded_cost_usd": 0.080604,
+      "cost_key_count": 2
+    },
+    {
+      "file": "gemini-word-ladder.json",
+      "recorded_cost_usd": 0.18370039999999999,
+      "cost_key_count": 5
+    },
+    {
+      "file": "gemini38-carbon-decode.json",
+      "recorded_cost_usd": 0.00587625,
+      "cost_key_count": 1
+    },
+    {
+      "file": "glm-carbon-block.json",
+      "recorded_cost_usd": 0.0135437188,
+      "cost_key_count": 1
+    },
+    {
+      "file": "glm-carbon-control.json",
+      "recorded_cost_usd": 0.0231964438,
+      "cost_key_count": 2
+    },
+    {
+      "file": "glm-carbon-full-trace.json",
+      "recorded_cost_usd": 0.012667933,
+      "cost_key_count": 1
+    },
+    {
+      "file": "glm-neon-block.json",
+      "recorded_cost_usd": 0.00588336,
+      "cost_key_count": 1
+    },
+    {
+      "file": "glm-neon-continuation.between2-provenance.json",
+      "recorded_cost_usd": 0.00851884,
+      "cost_key_count": 1
+    },
+    {
+      "file": "glm-neon-continuation.json",
+      "recorded_cost_usd": 0.0153116,
+      "cost_key_count": 1
+    },
+    {
+      "file": "glm-neon-full-trace.json",
+      "recorded_cost_usd": 0.03072474,
+      "cost_key_count": 4
+    },
+    {
+      "file": "glm-neon-noblock.json",
+      "recorded_cost_usd": 0.0058771,
+      "cost_key_count": 1
+    },
+    {
+      "file": "glm-prime-carbon.json",
+      "recorded_cost_usd": 0.04518624,
+      "cost_key_count": 1
+    },
+    {
+      "file": "glm-prime-full-trace.json",
+      "recorded_cost_usd": 0.24471667200000002,
+      "cost_key_count": 4
+    },
+    {
+      "file": "google-decoder-probe.json",
+      "recorded_cost_usd": 0.160832,
+      "cost_key_count": 5
+    },
+    {
+      "file": "google-prompt-variants.json",
+      "recorded_cost_usd": 0.11360819999999999,
+      "cost_key_count": 4
+    },
+    {
+      "file": "neon-actual-decode.json",
+      "recorded_cost_usd": 0.024294,
+      "cost_key_count": 1
+    },
+    {
+      "file": "open-model-direct-cot-single.json",
+      "recorded_cost_usd": 0.0006129,
+      "cost_key_count": 1
+    },
+    {
+      "file": "open-model-direct-cot.json",
+      "recorded_cost_usd": 0.01055631,
+      "cost_key_count": 5
+    },
+    {
+      "file": "open-model-ramekin-cot.json",
+      "recorded_cost_usd": 0.001404476,
+      "cost_key_count": 2
+    },
+    {
+      "file": "open-model-summaries.json",
+      "recorded_cost_usd": 0.000265816,
+      "cost_key_count": 5
+    },
+    {
+      "file": "openrouter-uncensored-probe.json",
+      "recorded_cost_usd": 0.060479255364,
+      "cost_key_count": 12
+    },
+    {
+      "file": "paired-style-glm-final.json",
+      "recorded_cost_usd": 0.0233252,
+      "cost_key_count": 1
+    },
+    {
+      "file": "paired-style-glm-summary-retry.json",
+      "recorded_cost_usd": 0.004472,
+      "cost_key_count": 1
+    },
+    {
+      "file": "paired-style-glm-summary-task15.json",
+      "recorded_cost_usd": 0.0033148,
+      "cost_key_count": 1
+    },
+    {
+      "file": "paired-style-glm.json",
+      "recorded_cost_usd": 0.0204644,
+      "cost_key_count": 1
+    },
+    {
+      "file": "responses-block-probe.json",
+      "recorded_cost_usd": 0.036712,
+      "cost_key_count": 1
+    },
+    {
+      "file": "responses-none-control.json",
+      "recorded_cost_usd": 0.045052,
+      "cost_key_count": 1
+    }
+  ]
+}

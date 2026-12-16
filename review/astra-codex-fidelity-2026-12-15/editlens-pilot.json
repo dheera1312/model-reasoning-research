@@ -1,0 +1,32 @@
+{
+  "detector": "EditLens RoBERTa-large public Space",
+  "model": "pangram/editlens_roberta-large",
+  "window_chars": 1000,
+  "case": {
+    "donor": "astra",
+    "task": "task-0",
+    "channel": "summary"
+  },
+  "trace": {
+    "score": 0.99,
+    "label": "Fully AI-generated",
+    "bucket_probabilities": {
+      "Fully AI-generated": 0.9886370301246643,
+      "Heavily AI-edited": 0.008173881098628044,
+      "Lightly AI-edited": 0.0027290594298392534,
+      "Human-written": 0.0004600898246280849
+    }
+  },
+  "answer": {
+    "score": 1.0,
+    "label": "Fully AI-generated",
+    "bucket_probabilities": {
+      "Fully AI-generated": 0.9984976053237915,
+      "Heavily AI-edited": 0.001157392980530858,
+      "Lightly AI-edited": 0.00027314029284752905,
+      "Human-written": 0.00007183373236330194
+    }
+  },
+  "delta_trace_minus_answer": -0.01,
+  "note": "Single paired probe on the first 1,000 characters. Both texts are above the fully-AI threshold; this is anecdotal and not a provenance certificate. The public Space applies the model to at most 512 tokens."
+}

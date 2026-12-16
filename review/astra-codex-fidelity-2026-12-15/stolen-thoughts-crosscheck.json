@@ -1,0 +1,82 @@
+{
+  "protocol_version": 1,
+  "data_path": "stolen-thoughts-data/demo_data",
+  "interpretation": {
+    "stolen_thoughts_exact": "recovered token count equals reported reasoning token count",
+    "identity_claim": "raw UTF-8 byte equality or authenticated-reference equality"
+  },
+  "summary": {
+    "rows": 48,
+    "recovered_rows": 45,
+    "token_exact_rows": 25,
+    "within_1pct_rows": 43,
+    "token_exact_rate_over_recovered": 0.5555555555555556
+  },
+  "exact_token_pair_identity": {
+    "pairs": 3,
+    "raw_byte_exact_pairs": 0,
+    "normalized_exact_pairs": 0,
+    "min_word_set_f1": 0.03319502074688797,
+    "mean_word_set_f1": 0.5002448577976079,
+    "results": [
+      {
+        "left_id": "aime/claude-opus-4.8/medium/2025-I-1/0",
+        "right_id": "aime/claude-opus-4.8/xhigh/2025-I-1/0",
+        "left_effort": "medium",
+        "right_effort": "xhigh",
+        "left_token_diff": 0,
+        "right_token_diff": 0,
+        "raw_byte_exact": false,
+        "normalized_exact": false,
+        "reference_sha256": "4058f4c8af4abff405bef432ca4c15e154d8962ac4d79ad6f4e7b08b758b9296",
+        "candidate_sha256": "6ef3379dc2720106101b121764e97112f9d0fd54c038d580deb3a2e70a4c2f7d",
+        "reference_utf8_bytes": 116,
+        "candidate_utf8_bytes": 213,
+        "byte_length_delta": 97,
+        "word_set_f1": 0.8717948717948718
+      },
+      {
+        "left_id": "aime/claude-sonnet-5/medium/2025-I-1/0",
+        "right_id": "aime/claude-sonnet-5/xhigh/2025-I-1/0",
+        "left_effort": "medium",
+        "right_effort": "xhigh",
+        "left_token_diff": 0,
+        "right_token_diff": 0,
+        "raw_byte_exact": false,
+        "normalized_exact": false,
+        "reference_sha256": "e71a6cdb944f30a556f48d2384ecb83ebda348ba1208334535719a62ed932228",
+        "candidate_sha256": "125a5b79d2527a68d70085f5094bdbd991dfeada6545b432c8a8e21092e5f07c",
+        "reference_utf8_bytes": 119,
+        "candidate_utf8_bytes": 257,
+        "byte_length_delta": 138,
+        "word_set_f1": 0.5957446808510638
+      },
+      {
+        "left_id": "aime/claude-sonnet-5/medium/2025-I-2/1",
+        "right_id": "aime/claude-sonnet-5/xhigh/2025-I-2/1",
+        "left_effort": "medium",
+        "right_effort": "xhigh",
+        "left_token_diff": 0,
+        "right_token_diff": 0,
+        "raw_byte_exact": false,
+        "normalized_exact": false,
+        "reference_sha256": "566ba1593f6c7c9cf95efdfc8945669753f03a0ac59fca1263f59beab027a1f6",
+        "candidate_sha256": "dbdd765e56e659465afe9220fd93b42f1b542c490e769c9e998468e6dad4a8af",
+        "reference_utf8_bytes": 41,
+        "candidate_utf8_bytes": 10962,
+        "byte_length_delta": 10921,
+        "word_set_f1": 0.03319502074688797
+      }
+    ]
+  },
+  "released_reasoning_vs_block_decoded": {
+    "rows": 45,
+    "exact_rows": 44
+  },
+  "token_exact_recovered_vs_summary": {
+    "rows": 23,
+    "exact_rows": 0,
+    "min_word_set_f1": 0.345679012345679,
+    "mean_word_set_f1": 0.5676025698749048
+  }
+}

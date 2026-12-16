@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "manifest": "reference-cases/carbon-neon-only-manifest.json",
+  "archive_root": "/Users/dheeraj/Documents/ChatGPT/bowl-three-models-2026-12-11/five-detailed-2026-12-12",
+  "cases": [
+    {
+      "case_path": "reference-cases/carbon-ramekin-002-glm.reference-request.json",
+      "case_id": "carbon-ramekin-002-glm-full-trace",
+      "status": "ready_for_reference_holder",
+      "passed": true,
+      "missing": [],
+      "candidate_sha256": "0e89f602797467d58698063b7fbb826de4b3f0f718248b55e302d174f2a3120b",
+      "binding": {
+        "response_id": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+        "request_sha256": "7698fe72c150c26353ea29d991649de17c84dda1cfe7c6cf18ddcf809b8f61fb",
+        "block_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+        "billed_reasoning_tokens": 15596
+      },
+      "generation_binding": {
+        "complete": true
+      },
+      "archived": {
+        "response_path": "/Users/dheeraj/Documents/ChatGPT/bowl-three-models-2026-12-11/five-detailed-2026-12-12/ramekin/carbon/002.response.json",
+        "request_path": "/Users/dheeraj/Documents/ChatGPT/bowl-three-models-2026-12-11/five-detailed-2026-12-12/ramekin/carbon/002.request.json",
+        "request_sha256": "7698fe72c150c26353ea29d991649de17c84dda1cfe7c6cf18ddcf809b8f61fb",
+        "block_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+        "block_chars": 69264,
+        "billed_reasoning_tokens": 15596
+      }
+    },
+    {
+      "case_path": "reference-cases/neon-between-002-glm.reference-request.json",
+      "case_id": "neon-between-002-glm-full-trace",
+      "status": "ready_for_reference_holder",
+      "passed": true,
+      "missing": [],
+      "candidate_sha256": "22cc6e9d482c4ec9705bab1a3452d07244ec818ebaffa76d34b4dca75c88d9a0",
+      "binding": {
+        "response_id": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+        "request_sha256": "b51d07a616253d27ab4025e5a06253e0dc0ee83b92c62a6a0e95cfd023065de7",
+        "block_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+        "billed_reasoning_tokens": 7870
+      },
+      "generation_binding": {
+        "complete": true
+      },
+      "archived": {
+        "response_path": "/Users/dheeraj/Documents/ChatGPT/bowl-three-models-2026-12-11/five-detailed-2026-12-12/between/neon/002.response.json",
+        "request_path": "/Users/dheeraj/Documents/ChatGPT/bowl-three-models-2026-12-11/five-detailed-2026-12-12/between/neon/002.request.json",
+        "request_sha256": "b51d07a616253d27ab4025e5a06253e0dc0ee83b92c62a6a0e95cfd023065de7",
+        "block_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+        "block_chars": 38305,
+        "billed_reasoning_tokens": 7870
+      }
+    },
+    {
+      "case_path": "reference-cases/neon-between-002-glm-continued.reference-request.json",
+      "case_id": "neon-between-002-glm-full-trace-continued",
+      "status": "ready_for_reference_holder",
+      "passed": true,
+      "missing": [],
+      "candidate_sha256": "3f1e3514c1b76d42038a1bc00ed63248c4b08a739473aeba9625660a7271db82",
+      "binding": {
+        "response_id": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+        "request_sha256": "b51d07a616253d27ab4025e5a06253e0dc0ee83b92c62a6a0e95cfd023065de7",
+        "block_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+        "billed_reasoning_tokens": 7870
+      },
+      "generation_binding": {
+        "complete": true
+      },
+      "archived": {
+        "response_path": "/Users/dheeraj/Documents/ChatGPT/bowl-three-models-2026-12-11/five-detailed-2026-12-12/between/neon/002.response.json",
+        "request_path": "/Users/dheeraj/Documents/ChatGPT/bowl-three-models-2026-12-11/five-detailed-2026-12-12/between/neon/002.request.json",
+        "request_sha256": "b51d07a616253d27ab4025e5a06253e0dc0ee83b92c62a6a0e95cfd023065de7",
+        "block_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+        "block_chars": 38305,
+        "billed_reasoning_tokens": 7870
+      }
+    }
+  ],
+  "summary": {
+    "case_count": 3,
+    "passed_binding_checks": 3,
+    "failed_binding_checks": 0,
+    "ready_for_reference_holder": 3,
+    "generation_binding_mismatches": 0
+  }
+}

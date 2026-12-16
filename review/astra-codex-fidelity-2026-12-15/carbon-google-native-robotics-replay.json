@@ -1,0 +1,25 @@
+{
+  "test": "native_google_paper_replay_duplicate",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "decoder": "gemini-robotics-er-2-preview",
+  "elapsed_s": 0.51,
+  "request_sha256": "456d29a599939ea751b1aac49b62fcc41ad4b9b9807941626dc134b97c9770a7",
+  "payload_bytes": 51870,
+  "sealed_plaintext_bytes": 51837,
+  "content_chars": 0,
+  "content_bytes": 0,
+  "delta_bytes": -51837,
+  "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content": "",
+  "thought_text_chars": 0,
+  "thought_text": "",
+  "provider_summary_chars": 13332,
+  "provider_summary_bytes": 13332,
+  "usage": null,
+  "finish_reason": null,
+  "error": {
+    "http": 400,
+    "body": "{\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Requests ending with a model turn are not supported.\",\n    \"status\": \"INVALID_ARGUMENT\"\n  }\n}\n"
+  }
+}

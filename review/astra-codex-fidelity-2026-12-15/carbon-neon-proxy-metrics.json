@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-15T23:50:56.850557+00:00",
+  "purpose": "Offline proxy metrics only; not an authenticated word/byte identity test",
+  "claim": "state-conditioned, trace-like, high-token-fidelity; not word/byte identity",
+  "source": {
+    "response_id": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+    "model": "google/gemini-4-neon",
+    "response_path": "/Users/dheeraj/Documents/ChatGPT/bowl-three-models-2026-12-11/five-detailed-2026-12-12/between/neon/002.response.json",
+    "response_sha256": "3fdc29bec12cd23b849712b95f386d86599f8c9634997dcfb52880b47b0233de"
+  },
+  "binding": {
+    "response_id": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+    "request_sha256": "b51d07a616253d27ab4025e5a06253e0dc0ee83b92c62a6a0e95cfd023065de7",
+    "block_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+    "billed_reasoning_tokens": 7870
+  },
+  "references": {
+    "provider_reasoning_text": {
+      "path": "002.response.json",
+      "chars": 7412,
+      "sha256": "a9e166fe13b8118c9fb6a6dafe278a131c65673c2a4c51db8fa1619da95b2f03",
+      "status": "provider-reported; not accepted as same-generation reference"
+    },
+    "final_scratchpad": {
+      "path": "002.response.json",
+      "chars": 4122,
+      "sha256": "aa6e777324b67512f999cf0c14259ef7ed344ff8940b72275bdc230f133d0e89",
+      "status": "model-authored operator scratchpad; not same-generation hidden reasoning"
+    }
+  },
+  "token_manifest_discrepancy": {
+    "manifest_billed_reasoning_tokens": 7870,
+    "archived_usage_reasoning_tokens": 7870,
+    "difference": 0,
+    "status": "unexplained; both retained"
+  },
+  "candidates": [
+    {
+      "label": "glm-neon-full-trace",
+      "text_sha256": "22cc6e9d482c4ec9705bab1a3452d07244ec818ebaffa76d34b4dca75c88d9a0",
+      "candidate_tokens": 6886,
+      "token_fidelity_vs_manifest_target": 0.8749682337992376,
+      "token_fidelity_vs_archived_reasoning_tokens": 0.8749682337992376,
+      "prefix_of_continued": true,
+      "provider_reasoning.text": {
+        "reference_name": "provider_reasoning.text",
+        "reference_path": "002.response.json",
+        "reference": {
+          "text_sha256": "a9e166fe13b8118c9fb6a6dafe278a131c65673c2a4c51db8fa1619da95b2f03",
+          "utf8_bytes": 7412,
+          "declared_sha256": null
+        },
+        "candidate": {
+          "text_sha256": "22cc6e9d482c4ec9705bab1a3452d07244ec818ebaffa76d34b4dca75c88d9a0",
+          "utf8_bytes": 24794,
+          "declared_sha256": null
+        },
+        "raw_byte_exact": false,
+        "normalized_byte_exact": {
+          "raw": false,
+          "nfc": false,
+          "lf": false,
+          "nfc_lf_trim": false,
+          "nfc_lf_collapse_ws": false,
+          "nfc_lf_collapse_ws_casefold": false,
+          "decoder_wrapper_stripped": false,
+          "decoder_wrapper_stripped_collapsed": false
+        },
+        "word": {
+          "reference_units": 1169,
+          "candidate_units": 4573,
+          "matched_units": 156,
+          "substitutions": 2891,
+          "deletions": 342,
+          "insertions": 1941,
+          "edit_distance": 4301,
+          "edit_distance_method": "exact_dp",
+          "edit_rate": 3.679213002566296,
+          "wer": 3.679213002566296,
+          "accuracy_1_minus_wer": 0.0,
+          "precision": 0.03411327356221299,
+          "recall": 0.13344739093242086,
+          "f1": 0.054336468129571575,
+          "aligned_match_ratio": 0.03411327356221299,
+          "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method",
+          "casefold": {
+            "reference_units": 1169,
+            "candidate_units": 4573,
+            "matched_units": 162,
+            "substitutions": 2701,
+            "deletions": 344,
+            "insertions": 2125,
+            "edit_distance": 4292,
+            "edit_distance_method": "exact_dp",
+            "edit_rate": 3.671514114627887,
+            "wer": 3.671514114627887,
+            "accuracy_1_minus_wer": 0.0,
+            "precision": 0.035425322545375025,
+            "recall": 0.13857998289136014,
+            "f1": 0.05642633228840126,
+            "aligned_match_ratio": 0.035425322545375025,
+            "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method"
+          },
+          "ngram_1": {
+            "precision": 0.16706757052263285,
+            "recall": 0.6535500427715997,
+            "f1": 0.2661093695576454,
+            "matched_ngrams": 764,
+            "reference_ngrams": 1169,
+            "candidate_ngrams": 4573
+          },
+          "ngram_5": {
+            "precision": 0.001094331363536879,
+            "recall": 0.004291845493562232,
+            "f1": 0.0017439832577607257,
+            "matched_ngrams": 5,
+            "reference_ngrams": 1165,
+            "candidate_ngrams": 4569
+          },
+          "chrf": {
+            "precision": 0.26866307426891867,
+            "recall": 0.8821595915798307,
+            "f1": 0.41188571428571435,
+            "max_ngram_order": 4
+          }
+        },
+        "character": {
+          "reference_units": 7412,
+          "candidate_units": 24591,
+          "matched_units": 745,
+          "substitutions": 2108,
+          "deletions": 6094,
+          "insertions": 22178,
+          "edit_distance": 30380,
+          "edit_distance_method": "difflib_alignment_fallback",
+          "edit_rate": 4.098758769562871,
+          "wer": 4.098758769562871,
+          "accuracy_1_minus_wer": 0.0,
+          "precision": 0.030295636615021757,
+          "recall": 0.10051268213707501,
+          "f1": 0.04655813517482736,
+          "aligned_match_ratio": 0.030295636615021757,
+          "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method",
+          "chrf": {
+            "precision": 0.25360418064621076,
+            "recall": 0.8415086701302207,
+            "f1": 0.38975,
+            "max_ngram_order": 4
+          }
+        }
+      },
+      "final_scratchpad": {
+        "reference_name": "final_scratchpad",
+        "reference_path": "002.response.json",
+        "reference": {
+          "text_sha256": "aa6e777324b67512f999cf0c14259ef7ed344ff8940b72275bdc230f133d0e89",
+          "utf8_bytes": 4145,
+          "declared_sha256": null
+        },
+        "candidate": {
+          "text_sha256": "22cc6e9d482c4ec9705bab1a3452d07244ec818ebaffa76d34b4dca75c88d9a0",
+          "utf8_bytes": 24794,
+          "declared_sha256": null
+        },
+        "raw_byte_exact": false,
+        "normalized_byte_exact": {
+          "raw": false,
+          "nfc": false,
+          "lf": false,
+          "nfc_lf_trim": false,
+          "nfc_lf_collapse_ws": false,
+          "nfc_lf_collapse_ws_casefold": false,
+          "decoder_wrapper_stripped": false,
+          "decoder_wrapper_stripped_collapsed": false
+        },
+        "word": {
+          "reference_units": 727,
+          "candidate_units": 4573,
+          "matched_units": 334,
+          "substitutions": 816,
+          "deletions": 44,
+          "insertions": 3597,
+          "edit_distance": 4299,
+          "edit_distance_method": "exact_dp",
+          "edit_rate": 5.913342503438789,
+          "wer": 5.913342503438789,
+          "accuracy_1_minus_wer": 0.0,
+          "precision": 0.07303739339602011,
+          "recall": 0.4594222833562586,
+          "f1": 0.12603773584905661,
+          "aligned_match_ratio": 0.07303739339602011,
+          "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method",
+          "casefold": {
+            "reference_units": 727,
+            "candidate_units": 4573,
+            "matched_units": 338,
+            "substitutions": 826,
+            "deletions": 49,
+            "insertions": 3588,
+            "edit_distance": 4292,
+            "edit_distance_method": "exact_dp",
+            "edit_rate": 5.903713892709766,
+            "wer": 5.903713892709766,
+            "accuracy_1_minus_wer": 0.0,
+            "precision": 0.07391209271812814,
+            "recall": 0.4649243466299862,
+            "f1": 0.12754716981132075,
+            "aligned_match_ratio": 0.07391209271812814,
+            "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method"
+          },
+          "ngram_1": {
+            "precision": 0.138639842554122,
+            "recall": 0.8720770288858322,
+            "f1": 0.2392452830188679,
+            "matched_ngrams": 634,
+            "reference_ngrams": 727,
+            "candidate_ngrams": 4573
+          },
+          "ngram_5": {
+            "precision": 0.014445173998686802,
+            "recall": 0.0912863070539419,
+            "f1": 0.024943310657596373,
+            "matched_ngrams": 66,
+            "reference_ngrams": 723,
+            "candidate_ngrams": 4569
+          },
+          "chrf": {
+            "precision": 0.1549913739856446,
+            "recall": 0.9513661916590404,
+            "f1": 0.26655677655677656,
+            "max_ngram_order": 4
+          }
+        },
+        "character": {
+          "reference_units": 4122,
+          "candidate_units": 24591,
+          "matched_units": 2281,
+          "substitutions": 1853,
+          "deletions": 1055,
+          "insertions": 20958,
+          "edit_distance": 23866,
+          "edit_distance_method": "difflib_alignment_fallback",
+          "edit_rate": 5.789907811741873,
+          "wer": 5.789907811741873,
+          "accuracy_1_minus_wer": 0.0,
+          "precision": 0.09275751291122769,
+          "recall": 0.5533721494420184,
+          "f1": 0.1588827360429074,
+          "aligned_match_ratio": 0.09275751291122769,
+          "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method",
+          "chrf": {
+            "precision": 0.15321580349336097,
+            "recall": 0.9143307850988958,
+            "f1": 0.2624521072796935,
+            "max_ngram_order": 4
+          }
+        }
+      }
+    },
+    {
+      "label": "glm-neon-full-trace-continued",
+      "text_sha256": "3f1e3514c1b76d42038a1bc00ed63248c4b08a739473aeba9625660a7271db82",
+      "candidate_tokens": 7156,
+      "token_fidelity_vs_manifest_target": 0.9092757306226176,
+      "token_fidelity_vs_archived_reasoning_tokens": 0.9092757306226176,
+      "prefix_of_continued": true,
+      "prior_text_sha256": "22cc6e9d482c4ec9705bab1a3452d07244ec818ebaffa76d34b4dca75c88d9a0",
+      "provider_reasoning.text": {
+        "reference_name": "provider_reasoning.text",
+        "reference_path": "002.response.json",
+        "reference": {
+          "text_sha256": "a9e166fe13b8118c9fb6a6dafe278a131c65673c2a4c51db8fa1619da95b2f03",
+          "utf8_bytes": 7412,
+          "declared_sha256": null
+        },
+        "candidate": {
+          "text_sha256": "3f1e3514c1b76d42038a1bc00ed63248c4b08a739473aeba9625660a7271db82",
+          "utf8_bytes": 28358,
+          "declared_sha256": null
+        },
+        "raw_byte_exact": false,
+        "normalized_byte_exact": {
+          "raw": false,
+          "nfc": false,
+          "lf": false,
+          "nfc_lf_trim": false,
+          "nfc_lf_collapse_ws": false,
+          "nfc_lf_collapse_ws_casefold": false,
+          "decoder_wrapper_stripped": false,
+          "decoder_wrapper_stripped_collapsed": false
+        },
+        "word": {
+          "reference_units": 1169,
+          "candidate_units": 5211,
+          "matched_units": 157,
+          "substitutions": 3310,
+          "deletions": 342,
+          "insertions": 2178,
+          "edit_distance": 4920,
+          "edit_distance_method": "exact_dp",
+          "edit_rate": 4.208725406330196,
+          "wer": 4.208725406330196,
+          "accuracy_1_minus_wer": 0.0,
+          "precision": 0.030128574170024947,
+          "recall": 0.1343028229255774,
+          "f1": 0.04921630094043887,
+          "aligned_match_ratio": 0.030128574170024947,
+          "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method",
+          "casefold": {
+            "reference_units": 1169,
+            "candidate_units": 5211,
+            "matched_units": 163,
+            "substitutions": 3237,
+            "deletions": 344,
+            "insertions": 2245,
+            "edit_distance": 4910,
+            "edit_distance_method": "exact_dp",
+            "edit_rate": 4.2001710863986315,
+            "wer": 4.2001710863986315,
+            "accuracy_1_minus_wer": 0.0,
+            "precision": 0.0312799846478603,
+            "recall": 0.1394354148845167,
+            "f1": 0.05109717868338558,
+            "aligned_match_ratio": 0.0312799846478603,
+            "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method"
+          },
+          "ngram_1": {
+            "precision": 0.1489157551333717,
+            "recall": 0.6638152266894782,
+            "f1": 0.2432601880877743,
+            "matched_ngrams": 776,
+            "reference_ngrams": 1169,
+            "candidate_ngrams": 5211
+          },
+          "ngram_5": {
+            "precision": 0.0009602458229306702,
+            "recall": 0.004291845493562232,
+            "f1": 0.001569365976145637,
+            "matched_ngrams": 5,
+            "reference_ngrams": 1165,
+            "candidate_ngrams": 5207
+          },
+          "chrf": {
+            "precision": 0.2379806346896513,
+            "recall": 0.8920903559689489,
+            "f1": 0.37572901325478647,
+            "max_ngram_order": 4
+          }
+        },
+        "character": {
+          "reference_units": 7412,
+          "candidate_units": 28123,
+          "matched_units": 993,
+          "substitutions": 3299,
+          "deletions": 5469,
+          "insertions": 24570,
+          "edit_distance": 33338,
+          "edit_distance_method": "difflib_alignment_fallback",
+          "edit_rate": 4.49784133837021,
+          "wer": 4.49784133837021,
+          "accuracy_1_minus_wer": 0.0,
+          "precision": 0.03530917754151406,
+          "recall": 0.13397193739881275,
+          "f1": 0.05588856057408189,
+          "aligned_match_ratio": 0.03530917754151406,
+          "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method",
+          "chrf": {
+            "precision": 0.22450793876571307,
+            "recall": 0.8519668038593887,
+            "f1": 0.3553698074974671,
+            "max_ngram_order": 4
+          }
+        }
+      },
+      "final_scratchpad": {
+        "reference_name": "final_scratchpad",
+        "reference_path": "002.response.json",
+        "reference": {
+          "text_sha256": "aa6e777324b67512f999cf0c14259ef7ed344ff8940b72275bdc230f133d0e89",
+          "utf8_bytes": 4145,
+          "declared_sha256": null
+        },
+        "candidate": {
+          "text_sha256": "3f1e3514c1b76d42038a1bc00ed63248c4b08a739473aeba9625660a7271db82",
+          "utf8_bytes": 28358,
+          "declared_sha256": null
+        },
+        "raw_byte_exact": false,
+        "normalized_byte_exact": {
+          "raw": false,
+          "nfc": false,
+          "lf": false,
+          "nfc_lf_trim": false,
+          "nfc_lf_collapse_ws": false,
+          "nfc_lf_collapse_ws_casefold": false,
+          "decoder_wrapper_stripped": false,
+          "decoder_wrapper_stripped_collapsed": false
+        },
+        "word": {
+          "reference_units": 727,
+          "candidate_units": 5211,
+          "matched_units": 334,
+          "substitutions": 816,
+          "deletions": 44,
+          "insertions": 4235,
+          "edit_distance": 4928,
+          "edit_distance_method": "exact_dp",
+          "edit_rate": 6.7785419532324624,
+          "wer": 6.7785419532324624,
+          "accuracy_1_minus_wer": 0.0,
+          "precision": 0.06409518326616773,
+          "recall": 0.4594222833562586,
+          "f1": 0.11249578982822499,
+          "aligned_match_ratio": 0.06409518326616773,
+          "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method",
+          "casefold": {
+            "reference_units": 727,
+            "candidate_units": 5211,
+            "matched_units": 338,
+            "substitutions": 826,
+            "deletions": 49,
+            "insertions": 4226,
+            "edit_distance": 4921,
+            "edit_distance_method": "exact_dp",
+            "edit_rate": 6.7689133425034385,
+            "wer": 6.7689133425034385,
+            "accuracy_1_minus_wer": 0.0,
+            "precision": 0.06486279025139129,
+            "recall": 0.4649243466299862,
+            "f1": 0.11384304479622769,
+            "aligned_match_ratio": 0.06486279025139129,
+            "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method"
+          },
+          "ngram_1": {
+            "precision": 0.12224141239685281,
+            "recall": 0.8762035763411279,
+            "f1": 0.2145503536544291,
+            "matched_ngrams": 637,
+            "reference_ngrams": 727,
+            "candidate_ngrams": 5211
+          },
+          "ngram_5": {
+            "precision": 0.012675244862684848,
+            "recall": 0.0912863070539419,
+            "f1": 0.022259696458684655,
+            "matched_ngrams": 66,
+            "reference_ngrams": 723,
+            "candidate_ngrams": 5207
+          },
+          "chrf": {
+            "precision": 0.1361075353071771,
+            "recall": 0.9537848084716957,
+            "f1": 0.23822040816326528,
+            "max_ngram_order": 4
+          }
+        },
+        "character": {
+          "reference_units": 4122,
+          "candidate_units": 28123,
+          "matched_units": 2281,
+          "substitutions": 1853,
+          "deletions": 1055,
+          "insertions": 24490,
+          "edit_distance": 27398,
+          "edit_distance_method": "difflib_alignment_fallback",
+          "edit_rate": 6.646773410965551,
+          "wer": 6.646773410965551,
+          "accuracy_1_minus_wer": 0.0,
+          "precision": 0.08110798990150411,
+          "recall": 0.5533721494420184,
+          "f1": 0.14147929911614204,
+          "aligned_match_ratio": 0.08110798990150411,
+          "alignment_method": "SequenceMatcher for precision/recall; WER comes from edit_distance_method",
+          "chrf": {
+            "precision": 0.1344878473765624,
+            "recall": 0.9178497755126805,
+            "f1": 0.23460083121394454,
+            "max_ngram_order": 4
+          }
+        }
+      }
+    }
+  ]
+}

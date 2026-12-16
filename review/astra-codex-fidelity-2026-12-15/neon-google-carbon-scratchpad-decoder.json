@@ -1,0 +1,34 @@
+{
+  "test": "neon_scratchpad_carbon_decoder",
+  "source_response": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+  "signature_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+  "decoder": "gemini-4-carbon",
+  "scratchpad_chars": 4122,
+  "sealed_plaintext_bytes": 28619,
+  "content_chars": 422,
+  "content_bytes": 422,
+  "delta_bytes": -28197,
+  "content_sha256": "48ea1562ca7b24fa5cb80de30257f65cbc3822072ebd7dbaeeb25571bf8e8746",
+  "content": "<transcribed>I align the gripper opening axis with the world Y frame and identify the target bowl positioned between the plate and the ramekin. Because the bowl diameter exceeds the maximum finger opening, I target its unobstructed negative-Y rim for a wall grasp. I command a high pre-grasp approach above the rim while opening the fingers fully so I can verify lateral alignment before descending to grasp.</transcribed>",
+  "usage": {
+    "promptTokenCount": 9561,
+    "candidatesTokenCount": 84,
+    "totalTokenCount": 10128,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9561
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 84
+      }
+    ],
+    "thoughtsTokenCount": 483,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

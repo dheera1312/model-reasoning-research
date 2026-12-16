@@ -1,0 +1,473 @@
+{
+  "protocol_version": 1,
+  "claim": "same-model direct-CoT versus summary style discrimination; not exact-model provenance",
+  "data": {
+    "path": "paired-style-glm-final.json",
+    "model": "oathbreaker-glm-5.3-flash",
+    "tasks": [
+      "ramekin",
+      "task-0",
+      "task-15",
+      "task-20",
+      "task-3"
+    ],
+    "direct_texts": 5,
+    "summary_texts": 5,
+    "direct_chars": 66758,
+    "summary_chars": 4219
+  },
+  "features": [
+    "chars",
+    "words",
+    "sentences",
+    "first_person_broad_per_1k",
+    "first_person_present_per_1k",
+    "first_person_past_per_1k",
+    "uncertainty_per_1k",
+    "fallbacks_per_1k",
+    "self_correction_per_1k",
+    "summary_markers_per_1k",
+    "headings",
+    "bullets",
+    "avg_sentence_words",
+    "compression_bits_per_char",
+    "unique_word_ratio",
+    "char_llr_direct_minus_summary",
+    "word_llr_direct_minus_summary"
+  ],
+  "loot_evaluation": {
+    "method": "leave-one-task-out refit; leakage-free n-gram models and feature standardization",
+    "auc": 1.0,
+    "confusion_matrix": {
+      "true_direct": 5,
+      "true_summary": 5,
+      "false_direct": 0,
+      "false_summary": 0
+    },
+    "task_cluster_bootstrap": {
+      "replicates": 2000,
+      "seed": 1729,
+      "ci_method": "percentile bootstrap over LOOT task rows; classifier not refit within bootstrap",
+      "auc_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "rows": [
+      {
+        "task_id": "ramekin",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9792351091914364,
+        "text_sha256": "719ef0e4d1e1f399d0c72146a8e57730939ecf0339ca58206f3ffad1ba730b6e",
+        "features": {
+          "chars": 13929,
+          "words": 2291,
+          "sentences": 225,
+          "first_person_broad_per_1k": 29.68136185072021,
+          "first_person_present_per_1k": 24.443474465298998,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 40.157136621562636,
+          "fallbacks_per_1k": 10.912265386294195,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 10.182222222222222,
+          "compression_bits_per_char": 0.669107617201522,
+          "unique_word_ratio": 0.07158446093408992,
+          "direct_char_cross_entropy_bits": 2.8059612813506014,
+          "summary_char_cross_entropy_bits": 3.334456000011291,
+          "char_llr_direct_minus_summary": 0.5284947186606894,
+          "direct_word_cross_entropy_bits": 8.439474724756877,
+          "summary_word_cross_entropy_bits": 9.304035342238851,
+          "word_llr_direct_minus_summary": 0.864560617481974
+        }
+      },
+      {
+        "task_id": "ramekin",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.02949280079562774,
+        "text_sha256": "1bb6fb4443bfc87807c2a14472b7620c1444acf0c9f3b81e10b41ff32144ce75",
+        "features": {
+          "chars": 148,
+          "words": 25,
+          "sentences": 1,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 0.0,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 25.0,
+          "compression_bits_per_char": 5.945945945945946,
+          "unique_word_ratio": 0.72,
+          "direct_char_cross_entropy_bits": 2.8343373776869547,
+          "summary_char_cross_entropy_bits": 2.794063586750635,
+          "char_llr_direct_minus_summary": -0.04027379093631955,
+          "direct_word_cross_entropy_bits": 9.792473401886033,
+          "summary_word_cross_entropy_bits": 8.28835493955326,
+          "word_llr_direct_minus_summary": -1.504118462332773
+        }
+      },
+      {
+        "task_id": "task-0",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9348185305241423,
+        "text_sha256": "d1cea66bd9381cfc84871ffe664fe0ac8ad5d01593fdb0044cedd9440d7f42e9",
+        "features": {
+          "chars": 13731,
+          "words": 2126,
+          "sentences": 193,
+          "first_person_broad_per_1k": 7.055503292568203,
+          "first_person_present_per_1k": 3.292568203198495,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 59.736594543744125,
+          "fallbacks_per_1k": 7.055503292568203,
+          "self_correction_per_1k": 0.9407337723424272,
+          "summary_markers_per_1k": 0.4703668861712136,
+          "solution_framing_per_1k": 0.4703668861712136,
+          "headings": 0,
+          "bullets": 23,
+          "avg_sentence_words": 11.015544041450777,
+          "compression_bits_per_char": 2.634622387298813,
+          "unique_word_ratio": 0.2079021636876764,
+          "direct_char_cross_entropy_bits": 3.1818296343066166,
+          "summary_char_cross_entropy_bits": 3.2763204686604244,
+          "char_llr_direct_minus_summary": 0.09449083435380778,
+          "direct_word_cross_entropy_bits": 9.620947827597572,
+          "summary_word_cross_entropy_bits": 8.94007099015468,
+          "word_llr_direct_minus_summary": -0.6808768374428915
+        }
+      },
+      {
+        "task_id": "task-0",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.092679477395821,
+        "text_sha256": "46a93b06fb4c1bf7dcb86c627255acaf072631a32492fe32fa1a1b44ae15900c",
+        "features": {
+          "chars": 2135,
+          "words": 330,
+          "sentences": 10,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 15.15151515151515,
+          "fallbacks_per_1k": 9.09090909090909,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 33.0,
+          "compression_bits_per_char": 3.5334894613583137,
+          "unique_word_ratio": 0.5060606060606061,
+          "direct_char_cross_entropy_bits": 3.385063411693074,
+          "summary_char_cross_entropy_bits": 3.077760573019034,
+          "char_llr_direct_minus_summary": -0.30730283867403996,
+          "direct_word_cross_entropy_bits": 10.374909466301123,
+          "summary_word_cross_entropy_bits": 8.298686855135683,
+          "word_llr_direct_minus_summary": -2.0762226111654396
+        }
+      },
+      {
+        "task_id": "task-15",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9374660293188735,
+        "text_sha256": "d6ea136044a73c4f1c5034632026dbce30cea89902cd5258575ff84bf46a06a0",
+        "features": {
+          "chars": 12116,
+          "words": 2189,
+          "sentences": 213,
+          "first_person_broad_per_1k": 10.507080858839652,
+          "first_person_present_per_1k": 3.6546368204659663,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 60.301507537688444,
+          "fallbacks_per_1k": 18.273184102329832,
+          "self_correction_per_1k": 4.111466423024212,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 10.27699530516432,
+          "compression_bits_per_char": 2.406734896005282,
+          "unique_word_ratio": 0.16400182731841023,
+          "direct_char_cross_entropy_bits": 3.1994214249789352,
+          "summary_char_cross_entropy_bits": 3.3576641827307414,
+          "char_llr_direct_minus_summary": 0.15824275775180618,
+          "direct_word_cross_entropy_bits": 9.545116975141582,
+          "summary_word_cross_entropy_bits": 9.061120732143435,
+          "word_llr_direct_minus_summary": -0.48399624299814725
+        }
+      },
+      {
+        "task_id": "task-15",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.12631536642087693,
+        "text_sha256": "61b5e1b7aa5cb3b5484b85ae0207816f9686b9c86fde17286763994cea95a4fe",
+        "features": {
+          "chars": 379,
+          "words": 61,
+          "sentences": 4,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 16.39344262295082,
+          "fallbacks_per_1k": 32.78688524590164,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 15.25,
+          "compression_bits_per_char": 4.812664907651715,
+          "unique_word_ratio": 0.7540983606557377,
+          "direct_char_cross_entropy_bits": 3.079679771289886,
+          "summary_char_cross_entropy_bits": 3.1173184600723998,
+          "char_llr_direct_minus_summary": 0.037638688782513974,
+          "direct_word_cross_entropy_bits": 10.102754053359172,
+          "summary_word_cross_entropy_bits": 8.726089449577291,
+          "word_llr_direct_minus_summary": -1.3766646037818813
+        }
+      },
+      {
+        "task_id": "task-20",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9614487308844027,
+        "text_sha256": "b00ee36bf699f066ca0d54a9004f929ca341ae7ff340647e91ac79040ddb3115",
+        "features": {
+          "chars": 14046,
+          "words": 2280,
+          "sentences": 142,
+          "first_person_broad_per_1k": 22.80701754385965,
+          "first_person_present_per_1k": 12.719298245614036,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 54.385964912280706,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 2.192982456140351,
+          "summary_markers_per_1k": 1.3157894736842106,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 16.056338028169016,
+          "compression_bits_per_char": 1.720632208457924,
+          "unique_word_ratio": 0.15482456140350878,
+          "direct_char_cross_entropy_bits": 2.9928235617092938,
+          "summary_char_cross_entropy_bits": 3.3548864357206667,
+          "char_llr_direct_minus_summary": 0.36206287401137294,
+          "direct_word_cross_entropy_bits": 9.03976676293361,
+          "summary_word_cross_entropy_bits": 9.229122163560508,
+          "word_llr_direct_minus_summary": 0.18935540062689782
+        }
+      },
+      {
+        "task_id": "task-20",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.07044165392671822,
+        "text_sha256": "7932de253b1dd674b1b34e84b6a81c001eaa18fc8cb6290695e05a1c2d74c5b3",
+        "features": {
+          "chars": 611,
+          "words": 94,
+          "sentences": 5,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 21.27659574468085,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 18.8,
+          "compression_bits_per_char": 4.543371522094926,
+          "unique_word_ratio": 0.7446808510638298,
+          "direct_char_cross_entropy_bits": 3.240401570317867,
+          "summary_char_cross_entropy_bits": 3.172799724584867,
+          "char_llr_direct_minus_summary": -0.06760184573299988,
+          "direct_word_cross_entropy_bits": 10.009083554055252,
+          "summary_word_cross_entropy_bits": 8.720485213417332,
+          "word_llr_direct_minus_summary": -1.28859834063792
+        }
+      },
+      {
+        "task_id": "task-3",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.8982015480194634,
+        "text_sha256": "3fe5813a6c2dac8b3c71344bb9952fc257a5e22a2e9692327654b00cac0d5b2f",
+        "features": {
+          "chars": 12936,
+          "words": 2304,
+          "sentences": 215,
+          "first_person_broad_per_1k": 6.076388888888889,
+          "first_person_present_per_1k": 2.170138888888889,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 50.78125000000001,
+          "fallbacks_per_1k": 10.850694444444445,
+          "self_correction_per_1k": 0.4340277777777778,
+          "summary_markers_per_1k": 0.8680555555555556,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 10,
+          "avg_sentence_words": 10.716279069767442,
+          "compression_bits_per_char": 2.1620284477427334,
+          "unique_word_ratio": 0.13585069444444445,
+          "direct_char_cross_entropy_bits": 3.1184258924275507,
+          "summary_char_cross_entropy_bits": 3.4201055549236146,
+          "char_llr_direct_minus_summary": 0.3016796624960638,
+          "direct_word_cross_entropy_bits": 9.356173981557616,
+          "summary_word_cross_entropy_bits": 9.142236519774215,
+          "word_llr_direct_minus_summary": -0.21393746178340045
+        }
+      },
+      {
+        "task_id": "task-3",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.009217635211672837,
+        "text_sha256": "99f4a3c1110dcb69318a526ee4cc1ce4cf2962c2bf1efb7ca1362187debe9d45",
+        "features": {
+          "chars": 946,
+          "words": 156,
+          "sentences": 2,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 0.0,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 78.0,
+          "compression_bits_per_char": 4.1691331923890065,
+          "unique_word_ratio": 0.6474358974358975,
+          "direct_char_cross_entropy_bits": 3.2523104783173697,
+          "summary_char_cross_entropy_bits": 3.1442036686848236,
+          "char_llr_direct_minus_summary": -0.10810680963254615,
+          "direct_word_cross_entropy_bits": 10.287889704596443,
+          "summary_word_cross_entropy_bits": 8.613693769152325,
+          "word_llr_direct_minus_summary": -1.6741959354441178
+        }
+      }
+    ],
+    "predictions": [
+      [
+        "ramekin",
+        "direct",
+        0.9792351091914364
+      ],
+      [
+        "ramekin",
+        "summary",
+        0.02949280079562774
+      ],
+      [
+        "task-0",
+        "direct",
+        0.9348185305241423
+      ],
+      [
+        "task-0",
+        "summary",
+        0.092679477395821
+      ],
+      [
+        "task-15",
+        "direct",
+        0.9374660293188735
+      ],
+      [
+        "task-15",
+        "summary",
+        0.12631536642087693
+      ],
+      [
+        "task-20",
+        "direct",
+        0.9614487308844027
+      ],
+      [
+        "task-20",
+        "summary",
+        0.07044165392671822
+      ],
+      [
+        "task-3",
+        "direct",
+        0.8982015480194634
+      ],
+      [
+        "task-3",
+        "summary",
+        0.009217635211672837
+      ]
+    ]
+  },
+  "candidates": [
+    {
+      "label": "word-identity-astra-seeded-working-0",
+      "source": "word-identity-astra-seeded-working.json",
+      "text": "With one item per trip, grouping fragile or sturdy items does not inherently reduce travel: the robot must return to the table after every delivery except the last.\n\nIf the robot starts at the table and may finish at either bin, reserve an item destined for the farther bin for last. The other seven items can go in any order, provided each reaches the correct bin. This avoids the longest final return trip.\n\nIf both bins are equally distant from the table, every sorting order has the same travel distance. If the robot must finish back at the table, order likewise makes no difference under this simple travel model.\n\nA more specific optimum requires the bin distances, item positions, and required finishing location.",
+      "text_sha256": "603d33a6e2ec4c2db156f66f724d64101ff7233aa9c163838f5d678108c028d8",
+      "fidelity": null,
+      "predicted_probability_direct": 0.09934729796897651,
+      "char_llr_direct_minus_summary": 0.208490557987429,
+      "word_llr_direct_minus_summary": -0.6536218208450446,
+      "style": {
+        "chars": 721,
+        "words": 123,
+        "sentences": 7,
+        "first_person_broad_per_1k": 0.0,
+        "first_person_present_per_1k": 0.0,
+        "first_person_past_per_1k": 0.0,
+        "uncertainty_per_1k": 32.520325203252035,
+        "fallbacks_per_1k": 0.0,
+        "self_correction_per_1k": 0.0,
+        "summary_markers_per_1k": 0.0,
+        "solution_framing_per_1k": 0.0,
+        "headings": 0,
+        "bullets": 0,
+        "avg_sentence_words": 17.571428571428573,
+        "compression_bits_per_char": 4.260748959778086,
+        "unique_word_ratio": 0.6666666666666666,
+        "direct_char_cross_entropy_bits": 2.7517400312036093,
+        "summary_char_cross_entropy_bits": 2.9602305891910383,
+        "char_llr_direct_minus_summary": 0.208490557987429,
+        "direct_word_cross_entropy_bits": 8.907115927520966,
+        "summary_word_cross_entropy_bits": 8.253494106675921,
+        "word_llr_direct_minus_summary": -0.6536218208450446
+      },
+      "style_gate": {
+        "passed": false,
+        "checks": {
+          "first_person_present": false,
+          "no_headings": true,
+          "no_bullets": true,
+          "low_summary_markers": true,
+          "no_solution_framing": true
+        }
+      },
+      "accept_style_diagnostic": false
+    }
+  ],
+  "caveats": [
+    "Small paired dataset; treat AUC and CI as a pilot.",
+    "Native reasoning_content is used when visible content is empty; this is recorded by source record.",
+    "Style acceptance does not imply token fidelity or word/byte identity."
+  ]
+}

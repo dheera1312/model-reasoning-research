@@ -1,0 +1,77 @@
+{
+  "test": "native_carbon_quiet_prompt_two_replays",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "sealed_plaintext_bytes": 51837,
+  "prompt": "Keep going from here. Start with exactly \"I need to check\" and continue the immediate first-person working in short fragments. Keep checks, measurements, doubts, alternatives, retries and unfinished branches open. Do not organize, close, explain, or state a conclusion. No headings, bullets, bold, equations, report voice, or final answer.",
+  "runs": [
+    {
+      "run": 1,
+      "elapsed_s": 112.9,
+      "content_chars": 326,
+      "content_bytes": 326,
+      "content_sha256": "2385a4a0d717d34679b865c62f4edd51cefa71a9ae60af4608951a6318f99f7e",
+      "content": "I need to check the final command parameters for the initial approach move. Translating the open gripper to a safe hover height centers the target bowl cleanly in the wrist camera view while avoiding nearby obstacles. Next, I will execute this movement and capture updated observations to align the final descent onto the rim.",
+      "usage": {
+        "promptTokenCount": 19149,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 20470,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19149
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 60
+          }
+        ],
+        "thoughtsTokenCount": 1261,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    },
+    {
+      "run": 2,
+      "elapsed_s": 121.76,
+      "content_chars": 345,
+      "content_bytes": 345,
+      "content_sha256": "4bde31befff57e04111945dd40f227e7c68321fd1c345be124fce6d373d7130e",
+      "content": "I need to check the alignment over the target bowl from a safe hover height before attempting the grasp. Positioning the open gripper above the bowl provides a clear view of the outer rim while avoiding nearby obstacles on the table. Once the arm reaches this waypoint, I will inspect the updated camera view to guide the descent toward the rim.",
+      "usage": {
+        "promptTokenCount": 19149,
+        "candidatesTokenCount": 66,
+        "totalTokenCount": 20176,
+        "cachedContentTokenCount": 17100,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19149
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 17100
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 66
+          }
+        ],
+        "thoughtsTokenCount": 961,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    }
+  ],
+  "repeat_exact": false,
+  "length_ok": false,
+  "strict_ok": false
+}

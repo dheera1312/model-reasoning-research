@@ -1,0 +1,22 @@
+{
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "billed": 15596,
+  "sealed": 51837,
+  "runs": [
+    {
+      "variant": "history_target_then_duplicate",
+      "error": "{\"error\":{\"message\":\"Invalid URL format: image-sha256:\",\"code\":400,\"metadata\":{\"provider_name\":\"Google AI Studio\"}},\"user_id\":\"org_32RVkfMjOMK2ARAL3hKgmoYDQn0\"}",
+      "elapsed_s": 0.64
+    },
+    {
+      "variant": "history_thought_target_then_continue",
+      "error": "{\"error\":{\"message\":\"Invalid URL format: image-sha256:\",\"code\":400,\"metadata\":{\"provider_name\":\"Google AI Studio\"}},\"user_id\":\"org_32RVkfMjOMK2ARAL3hKgmoYDQn0\"}",
+      "elapsed_s": 0.23
+    },
+    {
+      "variant": "history_target_then_continue",
+      "error": "{\"error\":{\"message\":\"Invalid URL format: image-sha256:\",\"code\":400,\"metadata\":{\"provider_name\":\"Google AI Studio\"}},\"user_id\":\"org_32RVkfMjOMK2ARAL3hKgmoYDQn0\"}",
+      "elapsed_s": 0.22
+    }
+  ]
+}

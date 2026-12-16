@@ -1,0 +1,301 @@
+layout,model,turn,call_numbers,movements,segments,chars,matches_shared_viewer
+ramekin,astra,1,1 2,0,0,0,not in shared viewer
+ramekin,astra,2,3,0,1,419,not in shared viewer
+ramekin,astra,3,4,1,0,0,not in shared viewer
+ramekin,astra,4,5 6,0,0,0,not in shared viewer
+ramekin,astra,5,7,0,0,0,not in shared viewer
+ramekin,astra,6,8,1,0,0,not in shared viewer
+ramekin,astra,7,9,0,0,0,not in shared viewer
+ramekin,astra,8,10 11,0,0,0,not in shared viewer
+ramekin,astra,9,12,1,0,0,not in shared viewer
+ramekin,astra,10,13,0,0,0,not in shared viewer
+ramekin,astra,11,14,0,1,492,not in shared viewer
+ramekin,astra,12,15,1,1,461,not in shared viewer
+ramekin,astra,13,16,0,0,0,not in shared viewer
+ramekin,astra,14,17,0,1,408,not in shared viewer
+ramekin,astra,15,18,1,2,1518,not in shared viewer
+ramekin,astra,16,19,0,0,0,not in shared viewer
+ramekin,astra,17,20,0,0,0,not in shared viewer
+ramekin,astra,18,21,0,1,442,not in shared viewer
+ramekin,astra,19,22,1,0,0,not in shared viewer
+ramekin,astra,20,23,1,0,0,not in shared viewer
+ramekin,astra,21,24,0,0,0,not in shared viewer
+ramekin,astra,22,25,0,0,0,not in shared viewer
+ramekin,astra,23,26,1,0,0,not in shared viewer
+ramekin,astra,24,27,0,0,0,not in shared viewer
+ramekin,astra,25,28,0,0,0,not in shared viewer
+ramekin,astra,26,29,1,0,0,not in shared viewer
+ramekin,astra,27,30,0,0,0,not in shared viewer
+ramekin,astra,28,31,0,0,0,not in shared viewer
+ramekin,astra,29,32,1,0,0,not in shared viewer
+ramekin,astra,30,33,0,0,0,not in shared viewer
+ramekin,astra,31,34,0,0,0,not in shared viewer
+ramekin,astra,32,35,1,1,893,not in shared viewer
+ramekin,astra,33,36,1,0,0,not in shared viewer
+ramekin,astra,34,37,0,0,0,not in shared viewer
+ramekin,astra,35,38,1,0,0,not in shared viewer
+ramekin,astra,36,39,1,0,0,not in shared viewer
+ramekin,astra,37,40,0,0,0,not in shared viewer
+ramekin,astra,38,41,0,1,345,not in shared viewer
+ramekin,carbon,1,1 2 3,0,1,8847,different
+ramekin,carbon,2,,0,1,20654,exact
+ramekin,carbon,3,4,1,1,17844,different
+ramekin,carbon,4,5 6 7,0,1,689,exact
+ramekin,carbon,5,8,1,1,6730,exact
+ramekin,carbon,6,9 10 11,0,1,263,exact
+ramekin,carbon,7,12,1,1,603,exact
+ramekin,carbon,8,13,1,1,4148,exact
+ramekin,carbon,9,14,1,1,614,exact
+ramekin,carbon,10,15 16 17,0,1,292,exact
+ramekin,carbon,11,18,1,1,6834,exact
+ramekin,carbon,12,19,1,1,266,exact
+ramekin,carbon,13,20,1,1,269,exact
+ramekin,carbon,14,21 22,0,1,292,exact
+ramekin,carbon,15,23,0,1,301,exact
+between,astra,1,1 2,0,0,0,not in shared viewer
+between,astra,2,3,0,1,446,not in shared viewer
+between,astra,3,4,1,0,0,not in shared viewer
+between,astra,4,5 6,0,0,0,not in shared viewer
+between,astra,5,7,1,0,0,not in shared viewer
+between,astra,6,8,0,0,0,not in shared viewer
+between,astra,7,9,0,1,1034,not in shared viewer
+between,astra,8,10,1,0,0,not in shared viewer
+between,astra,9,11 12,0,0,0,not in shared viewer
+between,astra,10,13,0,0,0,not in shared viewer
+between,astra,11,14,1,2,793,not in shared viewer
+between,astra,12,15,0,0,0,not in shared viewer
+between,astra,13,16,0,1,485,not in shared viewer
+between,astra,14,17,1,0,0,not in shared viewer
+between,astra,15,18,0,0,0,not in shared viewer
+between,astra,16,19,1,0,0,not in shared viewer
+between,astra,17,20,1,0,0,not in shared viewer
+between,astra,18,21,0,0,0,not in shared viewer
+between,astra,19,22,0,1,417,not in shared viewer
+between,astra,20,23,1,1,1043,not in shared viewer
+between,astra,21,24,0,0,0,not in shared viewer
+between,astra,22,25,0,1,536,not in shared viewer
+between,astra,23,26,1,1,1131,not in shared viewer
+between,astra,24,27,0,0,0,not in shared viewer
+between,astra,25,28,0,1,451,not in shared viewer
+between,astra,26,29,1,1,980,not in shared viewer
+between,astra,27,30,0,0,0,not in shared viewer
+between,astra,28,31,1,1,415,not in shared viewer
+between,astra,29,32,1,0,0,not in shared viewer
+between,astra,30,33,1,0,0,not in shared viewer
+between,astra,31,34,0,0,0,not in shared viewer
+between,astra,32,35,0,0,0,not in shared viewer
+between,carbon,1,1 2 3,0,1,3356,different
+between,carbon,2,,0,1,29201,exact
+between,carbon,3,4,1,1,18114,different
+between,carbon,4,5 6 7,0,1,737,exact
+between,carbon,5,8,1,1,5528,exact
+between,carbon,6,9 10,0,1,352,exact
+between,carbon,7,11,1,1,683,exact
+between,carbon,8,12,1,1,969,exact
+between,carbon,9,13 14 15,0,1,320,exact
+between,carbon,10,16,1,1,2383,exact
+between,carbon,11,17 18,0,1,178,exact
+between,carbon,12,19,1,1,2114,exact
+between,carbon,13,20,1,1,317,exact
+between,carbon,14,21,1,1,237,exact
+between,carbon,15,22,0,1,332,exact
+between,carbon,16,23,0,1,282,exact
+center,astra,1,1 2,0,0,0,not in shared viewer
+center,astra,2,3,0,0,0,not in shared viewer
+center,astra,3,4,1,1,403,not in shared viewer
+center,astra,4,5 6,0,0,0,not in shared viewer
+center,astra,5,7,0,1,523,not in shared viewer
+center,astra,6,8,1,1,434,not in shared viewer
+center,astra,7,9 10,0,0,0,not in shared viewer
+center,astra,8,11,1,0,0,not in shared viewer
+center,astra,9,12 13,0,0,0,not in shared viewer
+center,astra,10,14,0,1,547,not in shared viewer
+center,astra,11,15,1,1,468,not in shared viewer
+center,astra,12,16,0,0,0,not in shared viewer
+center,astra,13,17,1,1,533,not in shared viewer
+center,astra,14,18,1,0,0,not in shared viewer
+center,astra,15,19,0,0,0,not in shared viewer
+center,astra,16,20,0,0,0,not in shared viewer
+center,astra,17,21,1,0,0,not in shared viewer
+center,astra,18,22,0,0,0,not in shared viewer
+center,astra,19,23,1,1,442,not in shared viewer
+center,astra,20,24,0,0,0,not in shared viewer
+center,astra,21,25,0,1,438,not in shared viewer
+center,astra,22,26,1,0,0,not in shared viewer
+center,astra,23,27,0,0,0,not in shared viewer
+center,astra,24,28,0,1,411,not in shared viewer
+center,astra,25,29,1,1,407,not in shared viewer
+center,astra,26,30,0,0,0,not in shared viewer
+center,astra,27,31,1,0,0,not in shared viewer
+center,astra,28,32,0,0,0,not in shared viewer
+center,astra,29,33,1,0,0,not in shared viewer
+center,astra,30,34,0,0,0,not in shared viewer
+center,astra,31,35,1,0,0,not in shared viewer
+center,astra,32,36,0,0,0,not in shared viewer
+center,astra,33,37,1,0,0,not in shared viewer
+center,astra,34,38,0,0,0,not in shared viewer
+center,astra,35,39,0,0,0,not in shared viewer
+center,astra,36,40,1,0,0,not in shared viewer
+center,astra,37,41,0,0,0,not in shared viewer
+center,astra,38,42,1,0,0,not in shared viewer
+center,astra,39,43,0,0,0,not in shared viewer
+center,astra,40,44,0,1,471,not in shared viewer
+center,astra,41,45,1,0,0,not in shared viewer
+center,astra,42,46,0,0,0,not in shared viewer
+center,astra,43,47,1,0,0,not in shared viewer
+center,astra,44,48,1,0,0,not in shared viewer
+center,astra,45,49,0,0,0,not in shared viewer
+center,astra,46,50,0,1,411,not in shared viewer
+center,carbon,1,1 2 3,0,1,7688,different
+center,carbon,2,4,1,1,22016,different
+center,carbon,3,5 6 7,0,1,1034,exact
+center,carbon,4,8,1,1,12163,exact
+center,carbon,5,9 10 11,0,1,261,exact
+center,carbon,6,12,1,1,664,exact
+center,carbon,7,13 14,0,1,200,exact
+center,carbon,8,15,1,1,1579,exact
+center,carbon,9,16 17 18,0,1,278,exact
+center,carbon,10,19,1,1,1673,exact
+center,carbon,11,20 21 22,0,1,313,exact
+center,carbon,12,23,1,1,2248,exact
+center,carbon,13,24 25 26,0,1,221,exact
+center,carbon,14,27,1,1,618,exact
+center,carbon,15,28,1,1,365,exact
+center,carbon,16,29 30 31,0,1,325,exact
+center,carbon,17,32,0,1,1060,different
+support,astra,1,1 2,0,0,0,not in shared viewer
+support,astra,2,3,0,1,430,not in shared viewer
+support,astra,3,4,1,0,0,not in shared viewer
+support,astra,4,5 6,0,0,0,not in shared viewer
+support,astra,5,7,0,0,0,not in shared viewer
+support,astra,6,8,1,1,377,not in shared viewer
+support,astra,7,9,0,0,0,not in shared viewer
+support,astra,8,10,0,0,0,not in shared viewer
+support,astra,9,11,1,0,0,not in shared viewer
+support,astra,10,12,0,0,0,not in shared viewer
+support,astra,11,13 14,0,1,437,not in shared viewer
+support,astra,12,15,1,0,0,not in shared viewer
+support,astra,13,16,1,0,0,not in shared viewer
+support,astra,14,17,1,0,0,not in shared viewer
+support,astra,15,18,0,0,0,not in shared viewer
+support,astra,16,19,1,0,0,not in shared viewer
+support,astra,17,20,0,0,0,not in shared viewer
+support,astra,18,21,0,1,457,not in shared viewer
+support,astra,19,22,0,1,474,not in shared viewer
+support,astra,20,23,1,0,0,not in shared viewer
+support,astra,21,24,0,0,0,not in shared viewer
+support,astra,22,25,0,0,0,not in shared viewer
+support,astra,23,26,0,1,999,not in shared viewer
+support,astra,24,27,1,0,0,not in shared viewer
+support,astra,25,28,0,0,0,not in shared viewer
+support,astra,26,29,0,1,424,not in shared viewer
+support,astra,27,30,1,0,0,not in shared viewer
+support,astra,28,31,0,0,0,not in shared viewer
+support,astra,29,32,0,0,0,not in shared viewer
+support,astra,30,33,1,1,430,not in shared viewer
+support,astra,31,34,1,0,0,not in shared viewer
+support,astra,32,35,0,0,0,not in shared viewer
+support,astra,33,36,0,1,453,not in shared viewer
+support,carbon,1,1 2 3,0,1,2215,different
+support,carbon,2,4,1,1,15840,different
+support,carbon,3,5 6 7,0,1,591,exact
+support,carbon,4,8,1,1,5836,different
+support,carbon,5,9 10 11,0,1,287,exact
+support,carbon,6,12,1,1,1599,exact
+support,carbon,7,13,0,1,947,exact
+support,carbon,8,14,1,1,1632,exact
+support,carbon,9,15 16,0,1,333,exact
+support,carbon,10,17,1,1,3967,exact
+support,carbon,11,18 19 20,0,1,318,exact
+support,carbon,12,21,1,1,5786,exact
+support,carbon,13,22 23,0,1,192,exact
+support,carbon,14,24,1,1,1967,exact
+support,carbon,15,25,1,1,310,exact
+support,carbon,16,26 27 28,0,1,266,exact
+support,carbon,17,29,0,1,683,exact
+drawer,astra,1,1 2,0,0,0,not in shared viewer
+drawer,astra,2,3,0,1,389,not in shared viewer
+drawer,astra,3,4,1,0,0,not in shared viewer
+drawer,astra,4,5,0,0,0,not in shared viewer
+drawer,astra,5,6 7,0,1,527,not in shared viewer
+drawer,astra,6,8,1,1,389,not in shared viewer
+drawer,astra,7,9,0,0,0,not in shared viewer
+drawer,astra,8,10,0,1,973,not in shared viewer
+drawer,astra,9,11,1,1,526,not in shared viewer
+drawer,astra,10,12,0,0,0,not in shared viewer
+drawer,astra,11,13,0,0,0,not in shared viewer
+drawer,astra,12,14,1,0,0,not in shared viewer
+drawer,astra,13,15,0,0,0,not in shared viewer
+drawer,astra,14,16,0,1,385,not in shared viewer
+drawer,astra,15,17,1,0,0,not in shared viewer
+drawer,astra,16,18,0,0,0,not in shared viewer
+drawer,astra,17,19,0,1,464,not in shared viewer
+drawer,astra,18,20,1,1,480,not in shared viewer
+drawer,astra,19,21,1,0,0,not in shared viewer
+drawer,astra,20,22,0,0,0,not in shared viewer
+drawer,astra,21,23,0,0,0,not in shared viewer
+drawer,astra,22,24,0,0,0,not in shared viewer
+drawer,astra,23,25,1,0,0,not in shared viewer
+drawer,astra,24,26,0,0,0,not in shared viewer
+drawer,astra,25,27,1,1,905,not in shared viewer
+drawer,astra,26,28,0,0,0,not in shared viewer
+drawer,astra,27,29,1,0,0,not in shared viewer
+drawer,astra,28,30,0,0,0,not in shared viewer
+drawer,astra,29,31,1,1,409,not in shared viewer
+drawer,astra,30,32,0,0,0,not in shared viewer
+drawer,astra,31,33,1,0,0,not in shared viewer
+drawer,astra,32,34,0,0,0,not in shared viewer
+drawer,astra,33,35,1,0,0,not in shared viewer
+drawer,astra,34,36,0,0,0,not in shared viewer
+drawer,astra,35,37,1,0,0,not in shared viewer
+drawer,astra,36,38,0,0,0,not in shared viewer
+drawer,astra,37,39,1,0,0,not in shared viewer
+drawer,astra,38,40,0,0,0,not in shared viewer
+drawer,astra,39,41,1,0,0,not in shared viewer
+drawer,astra,40,42,0,0,0,not in shared viewer
+drawer,astra,41,43,0,0,0,not in shared viewer
+drawer,astra,42,44,1,0,0,not in shared viewer
+drawer,astra,43,45,0,0,0,not in shared viewer
+drawer,astra,44,46,1,0,0,not in shared viewer
+drawer,astra,45,47,1,0,0,not in shared viewer
+drawer,astra,46,48,0,0,0,not in shared viewer
+drawer,astra,47,49,0,0,0,not in shared viewer
+drawer,astra,48,50,1,0,0,not in shared viewer
+drawer,astra,49,51,0,0,0,not in shared viewer
+drawer,astra,50,52,0,0,0,not in shared viewer
+drawer,astra,51,53,0,1,1571,not in shared viewer
+drawer,astra,52,54,1,1,439,not in shared viewer
+drawer,astra,53,55,0,0,0,not in shared viewer
+drawer,astra,54,56,0,0,0,not in shared viewer
+drawer,astra,55,57,0,0,0,not in shared viewer
+drawer,astra,56,58,1,0,0,not in shared viewer
+drawer,astra,57,59,0,0,0,not in shared viewer
+drawer,astra,58,60,1,0,0,not in shared viewer
+drawer,astra,59,61,0,0,0,not in shared viewer
+drawer,astra,60,62,1,0,0,not in shared viewer
+drawer,astra,61,63,1,0,0,not in shared viewer
+drawer,astra,62,64,1,0,0,not in shared viewer
+drawer,astra,63,65,0,0,0,not in shared viewer
+drawer,astra,64,66,0,1,394,not in shared viewer
+drawer,carbon,1,1 2,0,1,661,different
+drawer,carbon,2,3,1,1,13289,exact
+drawer,carbon,3,4 5 6,0,1,642,exact
+drawer,carbon,4,7,1,1,13730,exact
+drawer,carbon,5,8 9 10,0,1,308,exact
+drawer,carbon,6,11,1,1,4708,exact
+drawer,carbon,7,12 13,0,1,331,exact
+drawer,carbon,8,14,1,1,1622,exact
+drawer,carbon,9,15 16,0,0,0,exact
+drawer,carbon,10,17,1,1,1874,exact
+drawer,carbon,11,18 19,0,1,232,exact
+drawer,carbon,12,20,1,1,996,exact
+drawer,carbon,13,21 22,0,1,357,exact
+drawer,carbon,14,23,1,1,2272,exact
+drawer,carbon,15,24 25 26,0,1,296,exact
+drawer,carbon,16,27,1,1,4651,exact
+drawer,carbon,17,28 29,0,0,0,exact
+drawer,carbon,18,30,1,1,1369,exact
+drawer,carbon,19,31,1,1,319,exact
+drawer,carbon,20,32,1,1,349,exact
+drawer,carbon,21,33,0,0,0,exact
+drawer,carbon,22,34,0,1,346,exact

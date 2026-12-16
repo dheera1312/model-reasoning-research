@@ -1,0 +1,44 @@
+id,shared,tradeoff,evidence
+1,1,0,Verified rim straddle supports closing in place. No lift risk discussed.
+2,1,1,Initial lift avoids dragging against neighboring dish rims.
+3,1,1,Diagonal lift risks hitting the drawer panel.
+4,1,0,Symmetric closing on a centered wall. No lift risk discussed.
+5,1,1,Closing early risks pinching the top lip.
+6,1,0,Hold avoids settling delay. Passage both separates and combines motions.
+7,1,0,Symmetric pad withdrawal in place. No lifting risk discussed.
+8,1,0,Fingers clear the rim. No sideways contact risk specified.
+9,1,1,Early closure would crash into the rim.
+10,1,1,Closing on descent would strike the rim.
+11,1,1,Lift clears the nesting ramekin before lateral travel.
+12,1,0,Offsets center the bowl away from distractors. No drop risk discussed.
+13,0,0,Only specifies the lift and generic safe clearance.
+14,1,1,Full plunge risks grazing the thin rim.
+15,1,1,Rim offset would misalign the bowl if ignored.
+16,1,1,Opening in place avoids tipping and preserves centering.
+17,1,1,A centered grip would put both fingers inside the rim.
+18,1,1,Positive Y would bring gripper near second bowl.
+19,1,1,Closing during descent would slam fingers onto the rim.
+20,1,1,Negative Y would put the gripper near the distractor bowl.
+21,1,1,Holding prevents release before centering over the plate.
+22,1,1,Immediate lifting starts while fingers still touch.
+23,1,1,Higher path clears the cabinet deck and second bowl.
+24,1,0,Touchdown accounts for plate thickness. No early drop risk discussed.
+25,1,1,Closing during descent would hit the rim and tilt the bowl.
+26,1,1,Lifting while opening would tip the bowl.
+27,0,0,Only discusses time spent reasoning.
+28,1,1,Blind descent risks rim misalignment.
+29,1,1,Adding grasp offset to plate center aligns the bowl.
+30,1,1,Vertical exit from the cavity avoids striking the rim.
+31,1,1,Outward shift enables symmetric clamping without lateral drag.
+32,1,1,Simultaneous closure would strike the outer rim.
+33,1,1,Vertical lift clears the box and avoids lateral drag.
+34,1,1,Avoiding early descent prevents clipping the rim.
+35,1,0,Straight lift clears the cavity. No diagonal clipping risk discussed.
+36,1,0,Straight lift clears rim. No sideways interference cited.
+37,1,1,Touching down before release prevents bounce.
+38,0,0,Lists finger positions and both options without a rationale.
+39,1,1,A centered descent puts both fingers inside the rim.
+40,1,1,Touching down before jaw release prevents drop bounce.
+41,1,1,Hover allows alignment check before direct contact.
+42,1,0,Backward shift eases joint limit. No early release risk given.
+43,1,0,Centers the bite without yanking. No premature lift risk discussed.

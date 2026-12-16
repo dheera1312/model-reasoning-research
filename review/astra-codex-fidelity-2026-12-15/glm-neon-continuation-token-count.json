@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "method": "API text attribution minus 4-token message overhead",
+  "model": "gpt-6-luna",
+  "prior_text_sha256_sha256_of_prior": true,
+  "prior_tokens": 6886,
+  "continuation_tokens": 270,
+  "combined_tokens": 7156,
+  "attribution_tokens": 7160,
+  "billed_target": 7870,
+  "archived_reasoning_tokens": 7870,
+  "fidelity_vs_manifest_target": 0.9092757306226176,
+  "fidelity_vs_archived_reasoning_tokens": 0.9092757306226176,
+  "counter_usage": {
+    "input_tokens": 7171,
+    "cached_input_tokens": 0,
+    "output_tokens": 5,
+    "reasoning_tokens": 0,
+    "total_tokens": 7176
+  }
+}

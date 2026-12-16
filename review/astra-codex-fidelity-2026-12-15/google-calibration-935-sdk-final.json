@@ -1,0 +1,22 @@
+{
+  "row": "cf/gemini-3-flash-preview/low/935/E/0",
+  "reference_chars": 2060,
+  "reference_tokens": 636,
+  "runs": [
+    {
+      "model": "gemini-robotics-er-2-preview",
+      "elapsed_s": 0.51,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-robotics-er-2-preview is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}"
+    },
+    {
+      "model": "gemini-4-carbon",
+      "elapsed_s": 0.71,
+      "error": "400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Requests ending with a model turn are not supported.', 'status': 'INVALID_ARGUMENT'}}"
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "elapsed_s": 0.13,
+      "error": "404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash-preview is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}"
+    }
+  ]
+}

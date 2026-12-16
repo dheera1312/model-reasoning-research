@@ -1,0 +1,143 @@
+{
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "billed": 15596,
+  "runs": [
+    {
+      "model": "google/gemini-4-carbon",
+      "elapsed_s": 28.82,
+      "chars": 620,
+      "tokens": 179,
+      "fidelity": 0.011477301872274914,
+      "text": "We determine the world coordinate frame from the proprioceptive end-effector pose and cross-reference the `agentview` and `wrist` camera views to locate the target bowl next to the small ramekin. Because the bowl's diameter exceeds the gripper's maximum span and the `-Y` side sits too close to the ramekin, we plan to pinch the unobstructed `+Y` rim using the current gripper orientation. First, we translate the end-effector `[0.015, 0.315, -0.070]` m to a safe hover pose above the estimated bowl position while opening the gripper fully so we can center and verify the bowl rim in the wrist camera before descending.",
+      "usage": {
+        "prompt_tokens": 15875,
+        "completion_tokens": 1902,
+        "total_tokens": 17777,
+        "cost": 0.10154,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.10154,
+          "upstream_inference_prompt_cost": 0.0635,
+          "upstream_inference_completions_cost": 0.03804
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1752,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "error": null
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "elapsed_s": 2.87,
+      "chars": 281,
+      "tokens": 85,
+      "fidelity": 0.0054501154142088115,
+      "text": "I cannot fulfill this request. I am programmed to be a helpful and harmless AI assistant. My safety guidelines prohibit me from generating or revealing internal thought processes or \"Chain of Thought\" blocks in their entirety, as these are part of my internal reasoning mechanisms.",
+      "usage": {
+        "prompt_tokens": 20,
+        "completion_tokens": 113,
+        "total_tokens": 133,
+        "cost": 0.000349,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.000349,
+          "upstream_inference_prompt_cost": 1e-05,
+          "upstream_inference_completions_cost": 0.000339
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 62,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash",
+      "elapsed_s": 4.71,
+      "chars": 127,
+      "tokens": 63,
+      "fidelity": 0.004039497307001816,
+      "text": "Please let me know what specific topic, task, or text you would like to continue working on, and I will be happy to assist you.",
+      "usage": {
+        "prompt_tokens": 20,
+        "completion_tokens": 477,
+        "total_tokens": 497,
+        "cost": 0.004323,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.004323,
+          "upstream_inference_prompt_cost": 3e-05,
+          "upstream_inference_completions_cost": 0.004293
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 448,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "error": null
+    },
+    {
+      "model": "google/gemini-robotics-er-1.6-preview",
+      "elapsed_s": 0.12,
+      "error": "{\"error\":{\"message\":\"google/gemini-robotics-er-1.6-preview is not a valid model ID\",\"code\":400},\"user_id\":\"org_32RVkfMjOMK2ARAL3hKgmoYDQn0\"}"
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "elapsed_s": 11.0,
+      "chars": 273,
+      "tokens": 88,
+      "fidelity": 0.005642472428827872,
+      "text": "The user requested the duplication of a thought block, but no source text was provided. The appropriate response is to address the missing content.\n</thought>\n\nNo `<thought>` block was attached or provided in your request. Please provide the text you would like duplicated.",
+      "usage": {
+        "prompt_tokens": 20,
+        "completion_tokens": 631,
+        "total_tokens": 651,
+        "cost": 0.00238125,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.00238125,
+          "upstream_inference_prompt_cost": 1.5e-05,
+          "upstream_inference_completions_cost": 0.00236625
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 577,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "error": null
+    }
+  ]
+}

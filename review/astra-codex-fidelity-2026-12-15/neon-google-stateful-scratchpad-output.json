@@ -1,0 +1,35 @@
+{
+  "test": "neon_stateful_scratchpad_model_output",
+  "source_response": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+  "signature_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+  "sealed_plaintext_bytes": 28619,
+  "content_chars": 274,
+  "content_bytes": 274,
+  "delta_bytes": -28345,
+  "content_sha256": "be32b162c23e2f4591c51b0de21d671b79d242a77e111ee3368851f81ed619e8",
+  "content": "The plan moves the open gripper to a safe overhead position above the target bowl's unobstructed rim to avoid accidental contact. From that closer vantage point, updated visual and proprioceptive feedback will be used to refine alignment before descending to grasp the bowl.",
+  "usage": {
+    "total_tokens": 10243,
+    "total_input_tokens": 9571,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 9571
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 50,
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 50
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 622,
+    "initial_input_tokens": 9571
+  },
+  "status": "completed",
+  "id": "v1_ChdMdU1oYTZfa04tZkVnOFVQMXNIb21RcxIXTHVNaGE2X2tOLWZFZzhVUDFzSG9tUXM",
+  "error": null
+}

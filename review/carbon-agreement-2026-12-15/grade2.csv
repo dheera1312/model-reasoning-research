@@ -1,0 +1,41 @@
+case,reply,passage,reference,both,evidence
+01,1,1,1,1,Both address sideways contact as the inner finger exits. The reply explains how a hooked rim drags the bowl.
+01,2,1,0,0,The reply compares gripper apertures during a vertical lift and never addresses sideways withdrawal.
+01,3,1,1,1,The passage avoids lateral contact inside the cavity. The reply identifies the resulting wall snag and drag.
+01,4,1,1,1,Nudging the bowl before the fingers clear it is the lateral contact the passage avoids.
+02,1,0,1,0,The reply links XY error during descent to grazing the neighboring bowl. The passage cites slipping for rejecting diagonal descent.
+02,2,0,1,0,The reply identifies a neighboring bowl strike from XY error. The passage checks clearance but explains the rejection by acceleration and slip.
+02,3,0,1,0,The reply identifies a tableware collision during simultaneous descent. The passage attributes avoiding a plunge to grasp stability.
+02,4,0,1,0,The reply links early lowering to collision with nearby tableware. The passage names slip as its reason for rejecting a plunge.
+03,1,0,1,0,The reply says centering the gripper would misplace the bowl. The passage mentions a Y offset without identifying that error.
+03,2,0,1,0,The reply explains why a rim grasp makes direct gripper centering wrong. The passage only says it factors in a Y offset.
+03,3,0,0,0,The reply weighs obstacle clearance against an extra lowering step. It omits the rim grasp offset.
+03,4,0,0,0,The reply weighs early descent against collision risk. It does not address centering the gripper versus the bowl.
+04,1,1,1,1,Both identify sideways finger motion inside the cavity during exit as a rim collision risk.
+04,2,1,0,0,The reply weighs an intentional centering nudge against tipping. The reference rejects incidental contact during diagonal withdrawal.
+04,3,1,1,1,The reply identifies the inner rim snag from horizontal finger travel that the vertical path avoids.
+04,4,1,0,0,The reply weighs a new grasp or centering adjustment against tipping. It omits the diagonal exit hazard.
+05,1,0,1,0,The reply cites visual centering and diagonal rim clipping. The passage only schedules sensor observations.
+05,2,0,1,0,The reply identifies both lost centering checks and rim contact. The passage gives no purpose for the observations.
+05,3,0,1,0,The reply identifies an edge strike during simultaneous lowering. The passage only specifies the hover and observation sequence.
+05,4,0,1,0,The reply identifies clipping the plate rim during transit. The passage does not mention that hazard.
+06,1,1,1,1,Both identify the sideways sweep driving the inner finger into the bowl wall. They differ on which object is dragged.
+06,2,1,1,1,The same inner wall catch during lateral exit is explicit despite differences in gripper state and the object dragged.
+06,3,1,0,0,The reply concerns a neighboring bowl during placement. The reference concerns the finger inside the placed bowl during exit.
+06,4,1,0,0,The reply concerns displacing an adjacent bowl on approach and omits the inner wall strike on withdrawal.
+07,1,1,0,0,The reply fears lifting a still-pinched rim. The reference concerns a sideways strike after release.
+07,2,1,1,1,Both identify a lateral sweep below the rim striking the wall and pushing the bowl away from center.
+07,3,1,0,0,The reply concerns tipping or slipping while securing a grasp. It omits a sideways strike during release-height withdrawal.
+07,4,1,1,1,Both identify horizontal travel before lifting as driving fingers into the wall and displacing the bowl.
+08,1,1,0,0,The reply favors a direct approach for speed and discusses drawer clearance. It omits verifying alignment before contact.
+08,2,1,1,1,Both retain a visual centering check before touchdown. The reply also identifies off-center rim pressure.
+08,3,1,0,0,The reply weighs a faster diagonal approach against horizontal transit. It does not address touching down before verifying centering.
+08,4,1,1,1,Both stop to check alignment before contact. The reply connects that check to avoiding off-center rim contact.
+09,1,0,1,0,The reply identifies reduced clearance above the neighboring bowl during descent. The passage only schedules observations.
+09,2,0,0,0,The reply predicts an off-center touchdown. The reference compares two hover heights for rim visibility and nearby bowl clearance.
+09,3,0,0,0,The reply mentions camera checks and general collision risk without identifying rim occlusion or reduced clearance near the decoy.
+09,4,0,1,0,Avoiding a nearby bowl strike addresses the reference's specific clearance concern. The passage does not mention the nearby bowl.
+10,1,0,0,0,The reply considers deliberately nudging the bowl to improve centering. It omits the hazard of lateral finger travel during exit.
+10,2,0,1,0,The reply identifies the diagonal finger snag before clearing the wall. The passage only states the goal of contact-free clearance.
+10,3,0,1,0,The reply links pulling back too early to a sideways nudge despite changing aperture. The passage does not specify that hazard.
+10,4,0,1,0,The reply links immediate diagonal travel to a rim catch and displacement. The passage only mentions clearing the rim without contact.

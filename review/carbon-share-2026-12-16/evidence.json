@@ -1,0 +1,174 @@
+[
+  {
+    "turn": 1,
+    "events": [
+      0,
+      1,
+      2
+    ],
+    "source": "c3787f63a137345935557c21b646be219b2af661f84dc7197a3624eb5fa164a3",
+    "replay": "9c6a594344dcbc0c837a14bd14ee38533c8a56d189fe49ae9a72c3f86090f03d",
+    "native_chars": 1377,
+    "original_chars": 680
+  },
+  {
+    "turn": 2,
+    "events": [
+      3
+    ],
+    "source": "cd1682b1443935db680b515db2c386b3195e664233fa767c48fc3b098669d65f",
+    "replay": "64b1d15e76c86e84f473959f201cd2304a249deae801617f6be4f94e20f0fa86",
+    "native_chars": 36473,
+    "original_chars": 38419
+  },
+  {
+    "turn": 3,
+    "events": [
+      4,
+      5,
+      6
+    ],
+    "source": "9b0267179c109b77de0a54199fe944cfc896dd6ac7da5d205aa6bed33376f4a8",
+    "replay": "9b0267179c109b77de0a54199fe944cfc896dd6ac7da5d205aa6bed33376f4a8",
+    "native_chars": 909,
+    "original_chars": 909
+  },
+  {
+    "turn": 4,
+    "events": [
+      7
+    ],
+    "source": "1f08585fb9104d60899d4e305ccaa343c06fa2d9049d99c49ec7df835ce5ac3b",
+    "replay": "1f08585fb9104d60899d4e305ccaa343c06fa2d9049d99c49ec7df835ce5ac3b",
+    "native_chars": 17905,
+    "original_chars": 17905
+  },
+  {
+    "turn": 5,
+    "events": [
+      8,
+      9,
+      10
+    ],
+    "source": "93b1f60d87f6ec3a2c7602795142edad9ab871e50820748263af3fa785f2e79d",
+    "replay": "93b1f60d87f6ec3a2c7602795142edad9ab871e50820748263af3fa785f2e79d",
+    "native_chars": 160,
+    "original_chars": 160
+  },
+  {
+    "turn": 6,
+    "events": [
+      11
+    ],
+    "source": "97b300faa5294f4f02fdb7993beb855b4d016aa094b143ae30e435b7f57708e1",
+    "replay": "97b300faa5294f4f02fdb7993beb855b4d016aa094b143ae30e435b7f57708e1",
+    "native_chars": 11234,
+    "original_chars": 11234
+  },
+  {
+    "turn": 7,
+    "events": [
+      12
+    ],
+    "source": "7a0bf727e6864946f50db0018ee37936ee7612cceb04286fb3582b16c6c3ad59",
+    "replay": "7a0bf727e6864946f50db0018ee37936ee7612cceb04286fb3582b16c6c3ad59",
+    "native_chars": 4053,
+    "original_chars": 4053
+  },
+  {
+    "turn": 8,
+    "events": [
+      13,
+      14,
+      15
+    ],
+    "source": "55a0ea0636387a6b968e7329ac787252c464bb5dc2df99a083ef244c289d4f14",
+    "replay": "55a0ea0636387a6b968e7329ac787252c464bb5dc2df99a083ef244c289d4f14",
+    "native_chars": 234,
+    "original_chars": 234
+  },
+  {
+    "turn": 9,
+    "events": [
+      16
+    ],
+    "source": "69f94e50036b27c5272833a24535029f8e8e72fa500defe628c4d675607e2629",
+    "replay": "69f94e50036b27c5272833a24535029f8e8e72fa500defe628c4d675607e2629",
+    "native_chars": 11215,
+    "original_chars": 11215
+  },
+  {
+    "turn": 10,
+    "events": [
+      17
+    ],
+    "source": "f216e6e0718991e365007f12a7c6c18b94fa913e91c90c4532d67da74ed5e61a",
+    "replay": "f216e6e0718991e365007f12a7c6c18b94fa913e91c90c4532d67da74ed5e61a",
+    "native_chars": 6619,
+    "original_chars": 6619
+  },
+  {
+    "turn": 11,
+    "events": [
+      18,
+      19,
+      20
+    ],
+    "source": "aa5064aaaa8b923b6616b63a6f6739af64694780308df8f8cc1459272b472b18",
+    "replay": "aa5064aaaa8b923b6616b63a6f6739af64694780308df8f8cc1459272b472b18",
+    "native_chars": 295,
+    "original_chars": 295
+  },
+  {
+    "turn": 12,
+    "events": [
+      21
+    ],
+    "source": "3fd59abd8f92a7118a771a8d0b7139f6ed7ec2366e1a93aa3a2b55d87c50a81f",
+    "replay": "3fd59abd8f92a7118a771a8d0b7139f6ed7ec2366e1a93aa3a2b55d87c50a81f",
+    "native_chars": 16738,
+    "original_chars": 16738
+  },
+  {
+    "turn": 13,
+    "events": [
+      22
+    ],
+    "source": "8d8d4a5316c3f1c6e5842082556daf68b00685d4a11b4de36b7d12ad6aa1090b",
+    "replay": "869da4d6e0aa685c25c39dc2cf6afb38ba5393e95a88821ba81cdf2a1619f6f2",
+    "native_chars": 1916,
+    "original_chars": 1006
+  },
+  {
+    "turn": 14,
+    "events": [
+      23
+    ],
+    "source": "24070533c31bfac9d30344468353c415f7ef812d5aac5e078715014fa1a43f86",
+    "replay": "24070533c31bfac9d30344468353c415f7ef812d5aac5e078715014fa1a43f86",
+    "native_chars": 1837,
+    "original_chars": 1837
+  },
+  {
+    "turn": 15,
+    "events": [
+      24,
+      25,
+      26
+    ],
+    "source": "3c0bafb856593368dcfa9fa65d1f5a7fbe5f48b2f8fe293968aff6cb5ad7d4ed",
+    "replay": "3c0bafb856593368dcfa9fa65d1f5a7fbe5f48b2f8fe293968aff6cb5ad7d4ed",
+    "native_chars": 263,
+    "original_chars": 263
+  },
+  {
+    "turn": 16,
+    "events": [
+      27
+    ],
+    "source": "4838ca9a4b78fadd9da36ba5a651d56cc6394bfc784b442220514ea7dabae0fa",
+    "replay": "4838ca9a4b78fadd9da36ba5a651d56cc6394bfc784b442220514ea7dabae0fa",
+    "native_chars": 2367,
+    "original_chars": 2367
+  }
+]

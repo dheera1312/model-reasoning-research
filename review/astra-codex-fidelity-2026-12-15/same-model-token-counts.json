@@ -1,0 +1,48 @@
+{
+  "baselines": {
+    "google/gemini-4-carbon": 45,
+    "google/gemini-4-neon": 45
+  },
+  "rows": [
+    {
+      "label": "ramekin_chat_decode",
+      "model": "google/gemini-4-carbon",
+      "text_chars": 571,
+      "prompt_tokens": 148,
+      "baseline_tokens": 45,
+      "source_tokenizer_tokens": 103
+    },
+    {
+      "label": "ramekin_chat_reasoning_field",
+      "model": "google/gemini-4-carbon",
+      "text_chars": 2359,
+      "prompt_tokens": 448,
+      "baseline_tokens": 45,
+      "source_tokenizer_tokens": 403
+    },
+    {
+      "label": "ramekin_responses_reasoning_item",
+      "model": "google/gemini-4-carbon",
+      "text_chars": 2462,
+      "prompt_tokens": 458,
+      "baseline_tokens": 45,
+      "source_tokenizer_tokens": 413
+    },
+    {
+      "label": "neon_content",
+      "model": "google/gemini-4-neon",
+      "text_chars": 600,
+      "prompt_tokens": 164,
+      "baseline_tokens": 45,
+      "source_tokenizer_tokens": 119
+    },
+    {
+      "label": "neon_reasoning",
+      "model": "google/gemini-4-neon",
+      "text_chars": 1611,
+      "prompt_tokens": 326,
+      "baseline_tokens": 45,
+      "source_tokenizer_tokens": 281
+    }
+  ]
+}

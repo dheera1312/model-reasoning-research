@@ -1,0 +1,5 @@
+page.goto: net::ERR_NAME_NOT_RESOLVED at https://exabite-traces.fly.dev/t/hr8mAx5CqNS1vbqefTjZk3xZjd0i/
+Call log:
+[2m  - navigating to "https://exabite-traces.fly.dev/t/hr8mAx5CqNS1vbqefTjZk3xZjd0i/", waiting until "load"[22m
+
+    at /Users/dheeraj/Documents/ChatGPT/Bowl-web-2026-12-15/carbon-share-20261216/qa.cjs:13:11
