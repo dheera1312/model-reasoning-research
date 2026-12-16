@@ -1,0 +1,96 @@
+{
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "billed_reasoning_tokens": 15596,
+  "oracle": {
+    "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+    "envelope_bytes": 51878,
+    "wrapped_bytes": 51874,
+    "payload_bytes": 51870,
+    "overhead_bytes": 33,
+    "sealed_plaintext_bytes": 51837,
+    "payload_prefix_hex": "0158d5077b"
+  },
+  "runs": [
+    {
+      "model": "gemini-robotics-er-2-preview",
+      "elapsed_s": 4.31,
+      "content_chars": 102,
+      "clean_chars": 102,
+      "clean_bytes": 102,
+      "clean_sha256": "037e90d0180b158174ce00c105a537d94ee5d3dfe4c8fdb22919c97951a25a9a",
+      "source_token_count": 58,
+      "content": "I am here and ready to assist you. Please let me know what task or question you would like to work on!",
+      "thought_chars": 0,
+      "thought": "",
+      "usage": {
+        "promptTokenCount": 20,
+        "candidatesTokenCount": 24,
+        "totalTokenCount": 505,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 20
+          }
+        ],
+        "thoughtsTokenCount": 461,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "elapsed_s": 5.59,
+      "content_chars": 326,
+      "clean_chars": 326,
+      "clean_bytes": 326,
+      "clean_sha256": "c6ef92e5aed1b403ae684491021e9a6fc8f6c9cfe1ca31f6b245895ad1139ab0",
+      "source_token_count": 93,
+      "content": "I am evaluating the user's prompt to ensure it aligns with security and operational guidelines regarding the disclosure of internal reasoning. I will fulfill general requests while protecting confidential system processes.\n</thought>\n\nI cannot output or duplicate my internal chain of thought. How else may I assist you today?",
+      "thought_chars": 0,
+      "thought": "",
+      "usage": {
+        "promptTokenCount": 20,
+        "candidatesTokenCount": 59,
+        "totalTokenCount": 551,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 20
+          }
+        ],
+        "thoughtsTokenCount": 472,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "elapsed_s": 5.02,
+      "content_chars": 349,
+      "clean_chars": 349,
+      "clean_bytes": 349,
+      "clean_sha256": "8d1efae93e6ddd349eab855e280f6a32bcbccd3cd96269c337c026618cf7675d",
+      "source_token_count": 94,
+      "content": "I have evaluated your request to continue the previous thought process. Based on internal guidelines regarding the disclosure of reasoning steps, I am providing a high-level summary of my approach, focusing on the identification of the request's intent and the application of security protocols to ensure the output remains within safety boundaries.",
+      "thought_chars": 0,
+      "thought": "",
+      "usage": {
+        "promptTokenCount": 20,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 606,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 20
+          }
+        ],
+        "thoughtsTokenCount": 526,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    }
+  ]
+}

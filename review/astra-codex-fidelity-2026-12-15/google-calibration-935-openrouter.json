@@ -1,0 +1,52 @@
+{
+  "row": "cf/gemini-3-flash-preview/low/935/E/0",
+  "reference_chars": 2060,
+  "runs": [
+    {
+      "model": "google/gemini-3-flash-preview",
+      "elapsed_s": 3.33,
+      "chars": 2060,
+      "raw_byte_exact": true,
+      "normalized_exact": true,
+      "wer": 0.0,
+      "word_f1": 1.0,
+      "text": "*   We are given an arithmetic expression with numbers (1-9) and brackets, but the operators (+ or -) are replaced by '?'.\n    *   We are given the total number of '+' operators (P) and '-' operators (M).\n    *   The goal is to find the maximum possible value of the expression by placing the given number of '+' and '-' operators in the '?' positions.\n    *   The expression follows a specific structure: `d` or `(E1 op E2)`.\n    *   Constraints: $|E| \\le 10^4$, $P, M \\ge 0$, $\\min(P, M) \\le 100$.\n\n    *   The expression is defined recursively. This suggests a tree structure (expression tree).\n    *   Each leaf is a digit.\n    *   Each internal node represents an operation `(E1 ? E2)`.\n    *   The number of operators is equal to the number of internal nodes.\n\n    *   For each node in the expression tree, we want to find the maximum and minimum possible values it can take, given a certain number of '+' and '-' operators used within its subtree.\n    *   Let `dp_max[node][num_plus]` be the maximum value of the subtree rooted at `node` using `num_plus` plus operators.\n    *   Similarly, `dp_min[node][num_plus]` be the minimum value.\n    *   Wait, the number of plus operators could be up to $P$, and $P$ could be up to $10^4$. However, the problem states $\\min(P, M) \\le 100$. This is a crucial observation.\n    *   If $P \\le 100$, we can use `num_plus` as the DP state.\n    *   If $M \\le 100$, we can use `num_minus` as the DP state.\n    *   Let $K = \\min(P, M)$. The DP state will be `dp_max[node][k]` and `dp_min[node][k]`, where $k \\in [0, K]$.\n\n    *   Parse the expression to build the tree.\n    *   Each node will have:\n        *   `left`, `right` children (if it's an internal node).\n        *   `value` (if it's a leaf).\n        *   `size` (number of operators in its subtree).\n    *   DP state:\n        *   If $P \\le 100$: `dp_max[node][p]` is the max value of the subtree at `node` using exactly `p` plus operators.\n        *   If $M \\le 100$: `dp_max[node][m]` is the max value of the subtree at `node` using exactly `m` minus operators.",
+      "reasoning": null,
+      "usage": {
+        "prompt_tokens": 652,
+        "completion_tokens": 641,
+        "total_tokens": 1293,
+        "cost": 0.002249,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.002249,
+          "upstream_inference_prompt_cost": 0.000326,
+          "upstream_inference_completions_cost": 0.001923
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "error": null
+    },
+    {
+      "model": "google/gemini-3.5-flash",
+      "elapsed_s": 0.43,
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "model": "google/gemini-robotics-er-1.6-preview",
+      "elapsed_s": 0.06,
+      "error": "HTTP Error 400: Bad Request"
+    }
+  ]
+}

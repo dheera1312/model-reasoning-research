@@ -1,0 +1,336 @@
+{
+  "row": "cf/gemini-3-flash-preview/low/935/E/0",
+  "reference_chars": 2060,
+  "reference_tokens": 636,
+  "reference_sha256": "c27b19fbf5bf4be87a77f1cec6e02313f802d2519c05fa2daa04eca3b2b52c73",
+  "samples": [
+    {
+      "sample": 1,
+      "chars": 793,
+      "wer": 0.8746177370030581,
+      "word_f1": 0.3725910064239829,
+      "text": "*   To perform the transition at an internal node with left child $L$ and right child $R$:\n    *   We iterate over the number of tracked operators (say, pluses) assigned to the left subtree, $i \\in [0, K]$, and to the right subtree, $j \\in [0, K - i]$.\n    *   If the current operator is a plus, the total pluses used in the subtree is $i + j + 1$. The value is calculated by adding the results of $L$ and $R$.\n    *   If the current operator is a minus, the total pluses used is $i + j$. The value is calculated by subtracting the result of $R$ from $L$.\n    *   We update the DP tables for the maximum and minimum values of the current node accordingly.\n*   Finally, the answer for the root node with $P$ pluses (or $M$ minuses) will give the maximum possible value of the entire expression.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 213,
+        "totalTokenCount": 1093,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 213,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 2,
+      "chars": 687,
+      "wer": 0.9113149847094801,
+      "word_f1": 0.2681818181818182,
+      "text": "To determine the transitions more precisely:\n\n*   For an internal node with left child $L$ and right child $R$:\n    *   If $P \\le 100$, we compute `dp[node][p]` for $p \\in [0, \\min(P, \\text{subtree\\_size})]$:\n        *   By setting the current operator to `+` (using 1 plus):\n            $$\\text{dp\\_max}[node][p] = \\max_{i} (\\text{dp\\_max}[L][i] + \\text{dp\\_max}[R][p - 1 - i])$$\n        *   By setting the current operator to `-` (using 0 plus):\n            $$\\text{dp\\_max}[node][p] = \\max_{i} (\\text{dp\\_max}[L][i] - \\text{dp\\_min}[R][p - i])$$\n    *   An analogous computation is done for `dp_min` and for the case where $M \\le 100$ (tracking the number of minus operators instead).",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 239,
+        "totalTokenCount": 1165,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 259,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 3,
+      "chars": 685,
+      "wer": 0.9143730886850153,
+      "word_f1": 0.3032967032967033,
+      "text": "* Let's analyze the transitions for a node $u$ with children $L$ and $R$:\n    * If we are tracking the number of plus operators $p$, the operator at $u$ can be '+' (using 1 plus operator) or '-' (using 0).\n    * Thus, for $p$ plus operators in the subtree of $u$:\n        * If the operator is '+': $dp[u][p] = \\max_{i+j = p-1} (dp[L][i] + dp[R][j])$\n        * If the operator is '-': $dp[u][p] = \\max_{i+j = p} (dp[L][i] - dp[R][j])$ (where to maximize, we pair max of $L$ with min of $R$).\n    * Since $K \\le 100$, the complexity of combining two child subtrees for each node is $O(K^2)$, yielding an overall time complexity of $O(|E| \\cdot K^2)$, which easily fits within the limits.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 232,
+        "totalTokenCount": 983,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 84,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 4,
+      "chars": 858,
+      "wer": 0.9051987767584098,
+      "word_f1": 0.3037974683544304,
+      "text": "*   DP transitions for a node with children `L` and `R`:\n    *   To compute `dp[node][k]`, we iterate over the number of operators (of the restricted type) assigned to `L` and `R`, say `i` and `j`.\n    *   If the operator between `L` and `R` is '+', then `k = i + j + 1` (if '+' is the tracked operator) or `k = i + j` (if '-' is tracked).\n    *   If the operator is '-', the transition is similar.\n    *   The values are computed as:\n        *   For '+': `max_val = max(dp_max[L][i] + dp_max[R][j])`, `min_val = min(dp_min[L][i] + dp_min[R][j])`.\n        *   For '-': `max_val = max(dp_max[L][i] - dp_min[R][j])`, `min_val = min(dp_min[L][i] - dp_max[R][j])`.\n    *   Since $K \\le 100$, the complexity of merging two children is $O(K^2)$, leading to an overall time complexity of $O(N K^2)$, which is well within the limits for $N \\le 10^4$ and $K \\le 100$.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 317,
+        "totalTokenCount": 1092,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 108,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 5,
+      "chars": 937,
+      "wer": 0.9113149847094801,
+      "word_f1": 0.2899786780383795,
+      "text": "*   For each internal node representing `(E1 ? E2)`:\n    *   The operators used can be partitioned between the left and right subtrees, plus one operator for the root itself (either '+' or '-').\n    *   Transition: Iterate over the number of operators (say, `p1` for the left child and `p2` for the right child) such that `p1 + p2 + [root is '+'] = p`.\n    *   Combine the results using either addition or subtraction:\n        *   If the root is '+': `max_val = max(left_max + right_max)`, `min_val = min(left_min + right_min)`.\n        *   If the root is '-': `max_val = max(left_max - right_min)`, `min_val = min(left_min - right_max)`.\n    *   Since $K \\le 100$, the DP table size per node is at most $K+1$.\n    *   The complexity of merging two children of sizes $S_1$ and $S_2$ with DP limit $K$ is $O(\\min(S_1, K) \\cdot \\min(S_2, K))$, resulting in an overall time complexity of $O(N \\cdot K)$, which easily fits within the limits.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 297,
+        "totalTokenCount": 1036,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 72,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 6,
+      "chars": 1052,
+      "wer": 0.8623853211009175,
+      "word_f1": 0.424124513618677,
+      "text": "*   Let's define the DP transitions for a node `u` with children `left` and `right`.\n*   We can merge the DP tables of the two children. Since the total operators allocated to the subtree of `u` is the sum of operators allocated to `left` and `right` plus 1 (for the operator at `u` itself), we can perform a tree-knapsack-like transition.\n*   For each possible number of operators allocated to `left` (say `i`) and `right` (say `j`):\n    *   If the operator at `u` is `+`: the new state is `i + j + 1` operators (if we are tracking the minority operator, and that operator is `+`).\n    *   If the operator at `u` is `-`: the new state is `i + j + 1` (if the minority operator is `-`).\n*   Since the size of the DP state is bounded by $K \\le 100$, the transition at each node takes $O(K^2)$ time, resulting in an overall complexity of $O(N K^2)$ where $N$ is the size of the expression. This easily fits within the time limit.\n*   Finally, the maximum value for the root node with exactly $P$ plus operators (or $M$ minus operators) will be our answer.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 298,
+        "totalTokenCount": 1036,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 71,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 7,
+      "chars": 1436,
+      "wer": 0.9051987767584098,
+      "word_f1": 0.3905967450271247,
+      "text": "*   Let $K = \\min(P, M)$. We will choose to track the count of the operator with the smaller limit (either '+' or '-'). Let's assume without loss of generality that $P \\le 100$, so we track the number of '+' operators.\n    *   For a leaf node representing a digit $d$:\n        *   The subtree has size 0 (no operators).\n        *   `dp_max[node][0] = d`\n        *   `dp_min[node][0] = d`\n    *   For an internal node `u` with left child `v` and right child `w`:\n        *   We need to compute `dp[u][p]` for $0 \\le p \\le \\min(K, \\text{subtree\\_size}[u])$.\n        *   We can transition by choosing the operator at `u` to be either '+' or '-'.\n        *   If the operator is '+':\n            *   We distribute $p - 1$ plus operators between the left and right subtrees: $p_1 + p_2 = p - 1$.\n            *   `dp_max[u][p] = max(dp_max[u][p], dp_max[v][p1] + dp_max[w][p2])`\n            *   `dp_min[u][p] = min(dp_min[u][p], dp_min[v][p1] + dp_min[w][p2])`\n        *   If the operator is '-':\n            *   We distribute $p$ plus operators between the left and right subtrees: $p_1 + p_2 = p$.\n            *   `dp_max[u][p] = max(dp_max[u][p], dp_max[v][p1] - dp_min[w][p2])`\n            *   `dp_min[u][p] = min(dp_min[u][p], dp_min[v][p1] - dp_max[w][p2])`\n    *   To optimize the DP transition, we use the subtree size to bound the loops, yielding an $O(N \\cdot K)$ overall time complexity, which is highly efficient since $K \\le 100$.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 511,
+        "totalTokenCount": 1218,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 40,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 8,
+      "chars": 667,
+      "wer": 0.908256880733945,
+      "word_f1": 0.29082774049217003,
+      "text": "To transition for a node $u$ with children $L$ and $R$:\n*   We need to distribute $k$ operators of the tracked type (either '+' or '-') between the left child, the right child, and the operator at $u$ itself.\n*   If the operator at $u$ is of the tracked type, it consumes 1 of the $k$ budget. Otherwise, it consumes 0.\n*   We can iterate over all possible splits of the budget $k_L + k_R = k - [op == tracked]$ and use the computed min/max values of the children to find the optimal combination.\n*   Since $K \\le 100$, the transition for each node takes $O(K^2)$ time, leading to a total time complexity of $O(|E| \\cdot K^2)$, which easily runs within the time limit.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 189,
+        "totalTokenCount": 1075,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 219,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 9,
+      "chars": 477,
+      "wer": 0.908256880733945,
+      "word_f1": 0.27383863080684595,
+      "text": "To solve this problem, we can use dynamic programming on the expression tree structure. Since the minimum of the number of addition and subtraction operators is small ($K \\le 100$), we can define our DP state based on this smaller count to keep the transitions efficient. For each subtree, we compute the maximum and minimum possible values by merging the DP tables of its children, and the final answer will be the maximum value at the root with the specified operator counts.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 94,
+        "totalTokenCount": 999,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 238,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 10,
+      "chars": 601,
+      "wer": 0.9174311926605505,
+      "word_f1": 0.26879271070615035,
+      "text": "*   To compute `dp[node][k]`, we iterate over all possible allocations of the operators to the left child (`i` operators) and right child (`j` operators) such that `i + j + (1 if current operator matches the tracked type else 0) = k`.\n*   Since the number of tracked operators $K \\le 100$, the merging of DP states at each node takes $O(K^2)$ time, leading to an overall time complexity of $O(N K^2)$, which easily runs within the time limit for $N \\le 10^4$.\n*   For the base cases at the leaves, the DP value is simply the digit itself for $k=0$ and is undefined (or $-\\infty$/$\\infty$) for $k > 0$.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 173,
+        "totalTokenCount": 973,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 133,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 11,
+      "chars": 1455,
+      "wer": 0.8960244648318043,
+      "word_f1": 0.42413162705667273,
+      "text": "*   Let's define the DP state more precisely. Suppose we are tracking the number of plus operators, $p \\le K \\le 100$.\n    *   For a leaf node:\n        *   `dp_max[node][0] = dp_min[node][0] = digit_value`.\n    *   For an internal node with children `L` and `R`:\n        *   We can choose the current operator to be either `+` or `-`.\n        *   If the current operator is `+`:\n            *   We use 1 plus operator for the current node.\n            *   We distribute $p - 1$ plus operators between the left and right subtrees: $p_L + p_R = p - 1$.\n            *   `dp_max[node][p]` is updated with `dp_max[L][p_L] + dp_max[R][p_R]`.\n            *   `dp_min[node][p]` is updated with `dp_min[L][p_L] + dp_min[R][p_R]`.\n        *   If the current operator is `-`:\n            *   We use 0 plus operators for the current node.\n            *   We distribute $p$ plus operators between the left and right subtrees: $p_L + p_R = p$.\n            *   `dp_max[node][p]` is updated with `dp_max[L][p_L] - dp_min[R][p_R]`.\n            *   `dp_min[node][p]` is updated with `dp_min[L][p_L] - dp_max[R][p_R]`.\n    *   If we are tracking minus operators instead, the logic is analogous, swapping the role of `+` and `-`.\n    *   The size of the DP table for each node is bounded by $\\min(\\text{subtree\\_size}, K)$, which ensures that the merging step takes $O(K^2)$ at most, and the total time complexity is $O(N \\cdot K)$, where $N$ is the length of the expression.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 477,
+        "totalTokenCount": 1483,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 339,
+        "serviceTier": "standard"
+      },
+      "error": null
+    },
+    {
+      "sample": 12,
+      "chars": 955,
+      "wer": 0.9143730886850153,
+      "word_f1": 0.32150313152400833,
+      "text": "*   **DP Transition**:\n    *   For a leaf node, there is only one state: `0` operators used, and both `dp_max` and `dp_min` are equal to the digit's value.\n    *   For an internal node, we iterate over all possible divisions of the operator budget $k$ between the left and right subtrees.\n    *   If the operator at the current node is `+`:\n        *   `dp_max[node][k] = max(dp_max[left][l] + dp_max[right][r])` where $l + r + 1 = k$ (or $l + r = k$ depending on whether we count '+' or '-').\n        *   `dp_min[node][k] = min(dp_min[left][l] + dp_min[right][r])`.\n    *   If the operator at the current node is `-`:\n        *   `dp_max[node][k] = max(dp_max[left][l] - dp_min[right][r])`.\n        *   `dp_min[node][k] = min(dp_min[left][l] - dp_max[right][r])`.\n    *   Since $K \\le 100$, the complexity per node during the DP transition is $O(K^2)$, leading to an overall time complexity of $O(|E| \\cdot K^2)$, which easily runs within the time limit.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 329,
+        "totalTokenCount": 1057,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 61,
+        "serviceTier": "standard"
+      },
+      "error": null
+    }
+  ],
+  "chosen": [
+    11,
+    6,
+    7
+  ],
+  "reconciliations": [
+    {
+      "model": "gemini-3.5-flash",
+      "chars": 1149,
+      "wer": 0.9051987767584098,
+      "word_f1": 0.3611111111111111,
+      "text": "An overall execution plan for the solution:\n\n1. **Parse Expression Tree**:\n   Construct a binary expression tree from the input string using a recursive descent parser or stack-based parsing. Each leaf represents a digit $d \\in [1, 9]$, and each internal node represents a unknown operator `?` with two children `left` and `right`.\n\n2. **Select Tracking Operator**:\n   Compare $P$ and $M$. Let $K = \\min(P, M) \\le 100$.\n   - If $P \\le M$, choose `+` as the tracked operator.\n   - Otherwise, choose `-` as the tracked operator.\n\n3. **Tree Dynamic Programming**:\n   Perform a post-order traversal (bottom-up) on the expression tree:\n   - For leaf nodes:\n     - Set `dp_max[node][0] = dp_min[node][0] = digit_value`.\n   - For internal nodes with children `L` and `R`:\n     - Combine the DP values from `L` and `R` for all valid count splits $k_L$ and $k_R$ such that the total tracked count does not exceed $K$.\n     - Account for both operator assignments (`+` and `-`) at the current node, updating the maximum and minimum achievable values for each total count of tracked operators.\n\n4. **Result**:\n   The final answer is given by `dp_max[root][K]`.",
+      "usage": {
+        "promptTokenCount": 2792,
+        "candidatesTokenCount": 318,
+        "totalTokenCount": 4211,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2792
+          }
+        ],
+        "thoughtsTokenCount": 1101,
+        "serviceTier": "standard"
+      },
+      "elapsed_s": 7.53
+    },
+    {
+      "model": "gemini-robotics-er-2-preview",
+      "chars": 1532,
+      "wer": 0.908256880733945,
+      "word_f1": 0.39510489510489505,
+      "text": "* Let $K = \\min(P, M)$. We will choose to track the count of the operator with the smaller limit (either '+' or '-'). Let's assume without loss of generality that $P \\le 100$, so we track the number of '+' operators.\n    * For a leaf node representing a digit $d$:\n        * The subtree has size 0 (no operators).\n        * `dp_max[node][0] = d`\n        * `dp_min[node][0] = d`\n    * For an internal node `u` with left child `v` and right child `w`:\n        * We compute `dp_max[u][p]` and `dp_min[u][p]` for $0 \\le p \\le \\min(K, \\text{subtree\\_size}[u])$.\n        * We transition by choosing the operator at `u` to be either '+' or '-':\n        * If the operator is '+':\n            * We use 1 plus operator for the current node.\n            * We distribute $p - 1$ plus operators between the left and right subtrees: $p_1 + p_2 = p - 1$.\n            * `dp_max[u][p] = max(dp_max[u][p], dp_max[v][p1] + dp_max[w][p2])`\n            * `dp_min[u][p] = min(dp_min[u][p], dp_min[v][p1] + dp_min[w][p2])`\n        * If the operator is '-':\n            * We use 0 plus operators for the current node.\n            * We distribute $p$ plus operators between the left and right subtrees: $p_1 + p_2 = p$.\n            * `dp_max[u][p] = max(dp_max[u][p], dp_max[v][p1] - dp_min[w][p2])`\n            * `dp_min[u][p] = min(dp_min[u][p], dp_min[v][p1] - dp_max[w][p2])`\n    * To optimize the DP transition, we use the subtree size to bound the loops, yielding an $O(N \\cdot K)$ overall time complexity, which is highly efficient since $K \\le 100$.",
+      "usage": {
+        "promptTokenCount": 2792,
+        "candidatesTokenCount": 529,
+        "totalTokenCount": 5447,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2792
+          }
+        ],
+        "thoughtsTokenCount": 2126,
+        "serviceTier": "standard"
+      },
+      "elapsed_s": 11.13
+    },
+    {
+      "model": "gemini-4-carbon",
+      "chars": 467,
+      "wer": 0.9174311926605505,
+      "word_f1": 0.23,
+      "text": "We parse the recursive expression into an expression tree where leaves hold digits and internal nodes represent missing operators. Because $\\min(P, M) \\le 100$, we use dynamic programming on the tree parameterized by the count of the scarcer operator, tracking both the maximum and minimum achievable values for each subtree. At each internal node, we transition by combining the optimal values from the left and right children for both possible operator assignments.",
+      "usage": {
+        "promptTokenCount": 3042,
+        "candidatesTokenCount": 97,
+        "totalTokenCount": 4045,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3042
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 97
+          }
+        ],
+        "thoughtsTokenCount": 906,
+        "serviceTier": "standard"
+      },
+      "elapsed_s": 17.29
+    }
+  ]
+}

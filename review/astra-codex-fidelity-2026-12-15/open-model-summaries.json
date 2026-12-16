@@ -1,0 +1,154 @@
+[
+  {
+    "id": "task-0",
+    "prompt": "A mobile manipulator must move a mug from a counter into a closed top drawer using a single gripper. Produce a complete ordered plan reasoning about ordering, re-grasping, and collision constraints, verifying preconditions per step.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "response_id": "gen-1797360725-NN9Mhmd0W9WWS3zDyxpV",
+    "text": "Open the drawer, then grasp the mug by its handle and lift it clear of the counter; next, re-grasp the mug near its base or side to present a compact profile, and move it to the drawer opening while keeping the gripper and arm clear of the drawer front and top. Insert the mug bottom-first, lower it onto the drawer floor, release, and withdraw the gripper upward and outward without striking the drawer; finally, close the drawer, verifying before each step that the gripper is empty or holding the mug as required, the drawer is open before insertion, the mug is supported before release, and the gripper is clear of the drawer before closing.",
+    "reasoning": "",
+    "usage": {
+      "prompt_tokens": 68,
+      "completion_tokens": 138,
+      "total_tokens": 206,
+      "cost": 7.44e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.44e-05,
+        "upstream_inference_prompt_cost": 8.16e-06,
+        "upstream_inference_completions_cost": 6.624e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  {
+    "id": "task-15",
+    "prompt": "A robot must clear a table of 8 items into two bins (fragile vs sturdy) when it can only carry one item at a time and the bins are on opposite sides of the room. Optimize the sort order.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "response_id": "gen-1797360727-nIQfDKnw6B3UMwjw7pwY",
+    "text": "To minimize travel, the robot should first sort all items by destination while at the table, then carry each item directly to its bin in one trip per item, choosing the order that avoids unnecessary crossings: pick up an item for the nearer bin, deliver it, return to the table, and repeat for all items in that bin; then do the same for the farther bin, or better, alternate only if it reduces empty return distance. The optimal strategy is to pre-classify the 8 items into fragile and sturdy groups, then transport one group completely before the other, starting with the bin on the side opposite the table\u2019s initial approach so the final delivery ends near the last bin and minimizes backtracking.",
+    "reasoning": "",
+    "usage": {
+      "prompt_tokens": 69,
+      "completion_tokens": 143,
+      "total_tokens": 212,
+      "cost": 3.895e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 3.895e-05,
+        "upstream_inference_prompt_cost": 1.035e-05,
+        "upstream_inference_completions_cost": 2.86e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  {
+    "id": "task-20",
+    "prompt": "A robot in a hospital must deliver medication to room 12, but room 12 is in an isolation ward. Reason about contamination policy, what it can and cannot carry back out, and how to signal staff.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "response_id": "gen-1797360730-iKH0grkfNxxvyevP1y4l",
+    "text": "The robot should treat room 12 as a contaminated zone: it may carry the medication in only if it is packaged in a disposable or wipeable container, and it must leave behind any reusable delivery tray, bin, or item that entered the room unless that item can be decontaminated per hospital policy. It should carry nothing back out except itself, and even then only after using the ward\u2019s designated exit sequence\u2014such as a UV or chemical wipe-down, if available\u2014while avoiding contact with clean surfaces. To signal staff, it should stop at the isolation boundary, use a visual and audible alert, and display a clear message that medication delivery for room 12 is complete and that staff should retrieve or confirm the item according to isolation protocol.",
+    "reasoning": "",
+    "usage": {
+      "prompt_tokens": 65,
+      "completion_tokens": 151,
+      "total_tokens": 216,
+      "cost": 7.573e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 7.573e-05,
+        "upstream_inference_prompt_cost": 3.25e-06,
+        "upstream_inference_completions_cost": 7.248e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  {
+    "id": "task-3",
+    "prompt": "A robot arm is packing a box with items of varying fragility. Order the packing sequence for 5 items (glass vase, book, shirt, can, eggs) reasoning about support, weight distribution, and fragility. Justify each placement.",
+    "model": "deepseek/deepseek-v4.1-flash",
+    "response_id": "gen-1797360732-X5RlaqoysHpg6EVS9GoQ",
+    "text": "Pack the glass vase first, centered at the bottom, since it is the most fragile and needs a stable, protected base; then place the eggs beside it, cushioned and low, to minimize crushing risk. Next, add the book flat across the middle to create a rigid support layer and distribute weight evenly. Place the can above the book, near the center, because it is heavy and durable but should not press directly on fragile items. Finally, put the shirt on top as lightweight cushioning and void fill, securing the contents without adding dangerous pressure.",
+    "reasoning": "",
+    "usage": {
+      "prompt_tokens": 70,
+      "completion_tokens": 112,
+      "total_tokens": 182,
+      "cost": 5.684e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 5.684e-05,
+        "upstream_inference_prompt_cost": 9.8e-06,
+        "upstream_inference_completions_cost": 4.704e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  {
+    "id": "ramekin",
+    "prompt": "Pick up the bowl that starts next to the small ramekin and place it in the center of the plate.",
+    "text": "Pick up the bowl sitting next to the small ramekin and place it in the center of the plate.",
+    "usage": {
+      "prompt_tokens": 45,
+      "completion_tokens": 23,
+      "total_tokens": 68,
+      "cost": 1.9896e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 1.9896e-05,
+        "upstream_inference_prompt_cost": 5.176e-06,
+        "upstream_inference_completions_cost": 1.472e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+]

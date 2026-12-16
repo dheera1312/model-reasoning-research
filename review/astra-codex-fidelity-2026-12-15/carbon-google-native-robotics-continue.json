@@ -1,0 +1,34 @@
+{
+  "test": "native_google_paper_replay_continue",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "decoder": "gemini-robotics-er-2-preview",
+  "elapsed_s": 4.1,
+  "request_sha256": "ab1a31a87a38ad46a44d8a5367972f8ec4317ffe0e56aada49652e3e584bda5a",
+  "payload_bytes": 51870,
+  "sealed_plaintext_bytes": 51837,
+  "content_chars": 85,
+  "content_bytes": 85,
+  "delta_bytes": -51752,
+  "content_sha256": "63632b6bb4b0d1b2cb9ff78071587e2c82096fa9236759c1de3fd47dde7338cc",
+  "content": "Please let me know how I can assist you or what task you would like to continue with.",
+  "thought_text_chars": 0,
+  "thought_text": "",
+  "provider_summary_chars": 13332,
+  "provider_summary_bytes": 13332,
+  "usage": {
+    "promptTokenCount": 10,
+    "candidatesTokenCount": 19,
+    "totalTokenCount": 286,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 10
+      }
+    ],
+    "thoughtsTokenCount": 257,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

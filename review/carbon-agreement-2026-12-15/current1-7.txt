@@ -1,0 +1,70 @@
+CASE 19
+WORKSHEET
+(1) Relevant recorded facts: At capture_time = 241.03 s (time_left = 358.97 s), proprioception recorded eef_position = [0.0594, -0.0770, 1.1600] m, eef_quaternion_xyzw = [-0.5160, -0.8561, 0.0191, 0.0233], and gripper_position = [+0.0400, -0.0400] m (80.0 mm open width). In the rotated wrist image, the bowl yellow rim passes through u_w = 262 near the finger line (u_w = 130..382, midpoint 256), while the apparent bowl diameter grew from 205.5 px (at Z_eef = 1.2028 m) to 272.8 px (radius 136.4 px at Z_eef = 1.1600 m). In agentview, the inner-bowl finger tip at (u=152, v=247) hovers ~19 px above the local bowl rim plane (v ~ 266).
+
+(2) Geometry, units, and uncertainty or limits on inference: From the exact quaternion at 241.03 s, grip_site local +X (pointing left, -u_w) is [-0.467, +0.884, 0] in world XY and local +Y (pointing up, -v_w) is [+0.883, +0.467, 0]. Two-altitude magnification triangulation solves Z_cam_to_rim / (Z_cam_to_rim + 42.8 mm) = 205.5 / 272.8 = 0.7533, yielding Z_cam_to_rim = 130.7 mm; subtracting the 105.9 mm camera-to-grip_site offset (calibrated from 252 px = 80.0 mm finger width) gives finger-to-rim vertical clearance = 24.8 mm, independently matching agentview's 19 px / (607 px/m) = 31.3 mm within +/-4 mm (Z_rim ~ 1.132 m). Because the bowl wall curves ~8-10 mm inward (+u_w) over the top 28 mm of depth and the outer finger outer edge (u_w = 72) sits near the drawer corner diagonal, shifting +5 mm along +u_w ([+0.467, -0.884]) and +8 mm along -v_w ([+0.883, +0.467]) yields world trim dx = +9.4 mm (~+10 mm), dy = -0.7 mm (~-1 mm), centering the sloped mid-wall between the 80 mm open pads while keeping >12 mm drawer-wall margin.
+
+(3) Specific command or measurement design: We execute resource_0_apply_end_effector_delta with translation_m = [0.010, -0.001, -0.055] m, rotation_vector_rad = [0.0, 0.0, 0.0] rad, gripper = "hold", and duration_s = 1.0 s. Target grip_site [0.0694, -0.0780, 1.1050] m places the finger pads ~27 mm below the ~1.132 m bowl rim and ~35 mm above the ~1.07 m bowl/drawer floor, maintaining the full 80.0 mm open aperture throughout descent. We predict hand_delta_mm = [10, -1, -55], bowl_delta_mm = [0, 0, 0], and plate_contact = false.
+
+(4) Alternative and tradeoff: We considered the alternative [10,-1,-55] mm, close at the same 1.0 s duration and [0.0, 0.0, 0.0] rad rotation (predicted alternative_bowl_delta_mm = [0, 0, -2]). Because apply_end_effector_delta initiates finger closing concurrently with arm translation at command start, the fingers (closing ~40 mm per side in <0.5 s) could narrow below wall thickness while grip_site is still descending past Z = 1.132 m, causing a finger pad to press down on top of the rim rather than straddling it. Separating open-finger descent from stationary closure eliminates premature rim collision for only one extra control step.
+
+(5) Acceptance and recovery checks: After descent, we will read proprioception and wrist camera to confirm grip_site reached Z ~ 1.105 m without stalling (Z tracking error < 6 mm indicates no contact atop the rim or drawer wall) and that the bowl rim remains undisturbed between the two finger pads. Once confirmed, we will issue a zero-translation close command to secure the rim grasp.
+
+PASSAGE
+**Verify precise gripper alignment**
+
+I just spotted the exact visual confirmation I needed at 241.03 seconds on the wrist camera. The thin yellow bowl rim is positioned dead-center between the left finger over the open drawer interior and the right finger, confirming our grasp geometry is fully aligned and precisely targeted.
+
+**Reexamine wrist camera spatial coordinates**
+
+I am scrutinizing the wrist camera frame at 241.03 seconds again. The left finger coordinates reveal it sits directly above the dark-brown diagonal wooden strip of the drawer's negative X side wall, confirming the precise spatial relationship between my gripper and the interior wall structure.
+
+**Detect critical drawer panel boundary**
+
+I am now tracing the diagonal brown band in the wrist view, realizing it represents the front drawer panel with the grey handle, while distinguishing the tabletop above and the dark interior shadow below to refine our upcoming trajectory adjustments.
+
+**Calculate precise finger shift vectors**
+
+I am translating the wrist coordinates to define our final approach vector. By shifting thirty pixels right and twenty-five pixels up, my left finger drops safely into the dark drawer cavity while my right finger centers perfectly inside the bowl interior, clearing all structural walls for a clean grasp.
+
+**Compute precise spatial orientation vectors**
+
+I am now processing the exact local orientation axes of my grip site at 241.03 seconds from the quaternion data. By converting the local rotation matrix into wrist camera coordinates, I am calculating the precise twelve-millimeter lateral and negative five-millimeter vertical spatial offset vectors needed for safe bowl clearance.
+
+**Synthesize agentview fingertip depth coordinates**
+
+I am analyzing the agentview frame at 241.03 seconds to evaluate our vertical descent depth, noting that the left and right fingertip bottom tips rest at specific pixel coordinates at the uniform height of 1.1600 meters, allowing me to fine-tune our final clearance margins before execution.
+
+**Determine vertical rim clearance delta**
+
+I am calculating the exact vertical separation between the inner-bowl finger and the bowl's gold rim in the agentview frame. By analyzing the nineteen-pixel vertical gap and applying our empirical depth conversion factor, I find we need a precise thirty-one millimeter downward adjustment to clear the rim safely.
+
+**Calculate exact wrist circle radius**
+
+I am computing the precise radius of the bowl circle in the wrist camera view at 241.03 seconds. By mapping the symmetric coordinate points and solving the circle equation centered near the apex, I am determining the exact geometric dimensions needed to verify our spatial fit.
+
+**Compute absolute bowl depth**
+
+I just solved the exact bowl depth without assumptions by comparing diameter changes across two heights. With diameters of 205 and 273 pixels over a 42.8 millimeter drop, I calculated the precise camera-to-rim distance and subtracted the fingertip offset, yielding a definitive 24.8 millimeter spatial delta for final clearance.
+
+**Derive final descent clearance**
+
+I am validating our descent parameters by checking that a minus fifty-five millimeter drop places my fingertips halfway down the bowl wall while maintaining a safe thirty-millimeter clearance above the drawer floor, avoiding any premature collision with the flared upper rim.
+
+**Confirm safe inner finger clearance**
+
+I am verifying that my inner finger remains safely clear of the sloped bowl wall at the negative fifty-five millimeter descent depth. Even with the inward-curving geometry shifting the wall ten millimeters right, my forty-millimeter offset maintains ample clearance to prevent premature contact before grasping the bowl.
+
+**Optimize lateral grip offsets**
+
+I am fine-tuning our approach vector by applying a five-millimeter inward shift and an eight-millimeter upward adjustment, centering the bowl perfectly between my finger pads and guaranteeing over thirty millimeters of clearance on both sides during the descent.
+
+**Sequencing descent before closure**
+
+I just realized I must never combine the descent plunge with closing the gripper in a single command. Descending while closing would slam my fingers onto the bowl rim at the starting height, so I am strictly separating the actions to plunge first and grasp only after settling.
+
+**Execute controlled descent maneuver**
+
+I am now executing the descent phase by commanding a precise translation of ten millimeters forward, one millimeter left, and fifty-five millimeters down with the gripper held open, ensuring our fingers straddle the bowl walls cleanly before I initiate the final grasping sequence.
+
+

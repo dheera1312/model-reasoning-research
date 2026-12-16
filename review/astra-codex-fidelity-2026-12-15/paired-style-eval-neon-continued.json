@@ -1,0 +1,487 @@
+{
+  "protocol_version": 1,
+  "claim": "same-model direct-CoT versus summary style discrimination; not exact-model provenance",
+  "data": {
+    "path": "paired-style-glm-final.json",
+    "model": "oathbreaker-glm-5.3-flash",
+    "tasks": [
+      "ramekin",
+      "task-0",
+      "task-15",
+      "task-20",
+      "task-3"
+    ],
+    "direct_texts": 5,
+    "summary_texts": 5,
+    "direct_chars": 66758,
+    "summary_chars": 4219
+  },
+  "features": [
+    "chars",
+    "words",
+    "sentences",
+    "first_person_broad_per_1k",
+    "first_person_present_per_1k",
+    "first_person_past_per_1k",
+    "uncertainty_per_1k",
+    "fallbacks_per_1k",
+    "self_correction_per_1k",
+    "summary_markers_per_1k",
+    "headings",
+    "bullets",
+    "avg_sentence_words",
+    "compression_bits_per_char",
+    "unique_word_ratio",
+    "char_llr_direct_minus_summary",
+    "word_llr_direct_minus_summary"
+  ],
+  "loot_evaluation": {
+    "method": "leave-one-task-out refit; leakage-free n-gram models and feature standardization",
+    "auc": 1.0,
+    "confusion_matrix": {
+      "true_direct": 5,
+      "true_summary": 5,
+      "false_direct": 0,
+      "false_summary": 0
+    },
+    "task_cluster_bootstrap": {
+      "replicates": 2000,
+      "seed": 1729,
+      "ci_method": "percentile bootstrap over LOOT task rows; classifier not refit within bootstrap",
+      "auc_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "rows": [
+      {
+        "task_id": "ramekin",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9792351091914364,
+        "text_sha256": "719ef0e4d1e1f399d0c72146a8e57730939ecf0339ca58206f3ffad1ba730b6e",
+        "features": {
+          "chars": 13929,
+          "words": 2291,
+          "sentences": 225,
+          "first_person_broad_per_1k": 29.68136185072021,
+          "first_person_present_per_1k": 24.443474465298998,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 40.157136621562636,
+          "fallbacks_per_1k": 10.912265386294195,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 10.182222222222222,
+          "compression_bits_per_char": 0.669107617201522,
+          "unique_word_ratio": 0.07158446093408992,
+          "direct_char_cross_entropy_bits": 2.8059612813506014,
+          "summary_char_cross_entropy_bits": 3.334456000011291,
+          "char_llr_direct_minus_summary": 0.5284947186606894,
+          "direct_word_cross_entropy_bits": 8.439474724756877,
+          "summary_word_cross_entropy_bits": 9.304035342238851,
+          "word_llr_direct_minus_summary": 0.864560617481974
+        }
+      },
+      {
+        "task_id": "ramekin",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.02949280079562774,
+        "text_sha256": "1bb6fb4443bfc87807c2a14472b7620c1444acf0c9f3b81e10b41ff32144ce75",
+        "features": {
+          "chars": 148,
+          "words": 25,
+          "sentences": 1,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 0.0,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 25.0,
+          "compression_bits_per_char": 5.945945945945946,
+          "unique_word_ratio": 0.72,
+          "direct_char_cross_entropy_bits": 2.8343373776869547,
+          "summary_char_cross_entropy_bits": 2.794063586750635,
+          "char_llr_direct_minus_summary": -0.04027379093631955,
+          "direct_word_cross_entropy_bits": 9.792473401886033,
+          "summary_word_cross_entropy_bits": 8.28835493955326,
+          "word_llr_direct_minus_summary": -1.504118462332773
+        }
+      },
+      {
+        "task_id": "task-0",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9348185305241423,
+        "text_sha256": "d1cea66bd9381cfc84871ffe664fe0ac8ad5d01593fdb0044cedd9440d7f42e9",
+        "features": {
+          "chars": 13731,
+          "words": 2126,
+          "sentences": 193,
+          "first_person_broad_per_1k": 7.055503292568203,
+          "first_person_present_per_1k": 3.292568203198495,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 59.736594543744125,
+          "fallbacks_per_1k": 7.055503292568203,
+          "self_correction_per_1k": 0.9407337723424272,
+          "summary_markers_per_1k": 0.4703668861712136,
+          "solution_framing_per_1k": 0.4703668861712136,
+          "headings": 0,
+          "bullets": 23,
+          "avg_sentence_words": 11.015544041450777,
+          "compression_bits_per_char": 2.634622387298813,
+          "unique_word_ratio": 0.2079021636876764,
+          "direct_char_cross_entropy_bits": 3.1818296343066166,
+          "summary_char_cross_entropy_bits": 3.2763204686604244,
+          "char_llr_direct_minus_summary": 0.09449083435380778,
+          "direct_word_cross_entropy_bits": 9.620947827597572,
+          "summary_word_cross_entropy_bits": 8.94007099015468,
+          "word_llr_direct_minus_summary": -0.6808768374428915
+        }
+      },
+      {
+        "task_id": "task-0",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.092679477395821,
+        "text_sha256": "46a93b06fb4c1bf7dcb86c627255acaf072631a32492fe32fa1a1b44ae15900c",
+        "features": {
+          "chars": 2135,
+          "words": 330,
+          "sentences": 10,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 15.15151515151515,
+          "fallbacks_per_1k": 9.09090909090909,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 33.0,
+          "compression_bits_per_char": 3.5334894613583137,
+          "unique_word_ratio": 0.5060606060606061,
+          "direct_char_cross_entropy_bits": 3.385063411693074,
+          "summary_char_cross_entropy_bits": 3.077760573019034,
+          "char_llr_direct_minus_summary": -0.30730283867403996,
+          "direct_word_cross_entropy_bits": 10.374909466301123,
+          "summary_word_cross_entropy_bits": 8.298686855135683,
+          "word_llr_direct_minus_summary": -2.0762226111654396
+        }
+      },
+      {
+        "task_id": "task-15",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9374660293188735,
+        "text_sha256": "d6ea136044a73c4f1c5034632026dbce30cea89902cd5258575ff84bf46a06a0",
+        "features": {
+          "chars": 12116,
+          "words": 2189,
+          "sentences": 213,
+          "first_person_broad_per_1k": 10.507080858839652,
+          "first_person_present_per_1k": 3.6546368204659663,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 60.301507537688444,
+          "fallbacks_per_1k": 18.273184102329832,
+          "self_correction_per_1k": 4.111466423024212,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 10.27699530516432,
+          "compression_bits_per_char": 2.406734896005282,
+          "unique_word_ratio": 0.16400182731841023,
+          "direct_char_cross_entropy_bits": 3.1994214249789352,
+          "summary_char_cross_entropy_bits": 3.3576641827307414,
+          "char_llr_direct_minus_summary": 0.15824275775180618,
+          "direct_word_cross_entropy_bits": 9.545116975141582,
+          "summary_word_cross_entropy_bits": 9.061120732143435,
+          "word_llr_direct_minus_summary": -0.48399624299814725
+        }
+      },
+      {
+        "task_id": "task-15",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.12631536642087693,
+        "text_sha256": "61b5e1b7aa5cb3b5484b85ae0207816f9686b9c86fde17286763994cea95a4fe",
+        "features": {
+          "chars": 379,
+          "words": 61,
+          "sentences": 4,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 16.39344262295082,
+          "fallbacks_per_1k": 32.78688524590164,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 15.25,
+          "compression_bits_per_char": 4.812664907651715,
+          "unique_word_ratio": 0.7540983606557377,
+          "direct_char_cross_entropy_bits": 3.079679771289886,
+          "summary_char_cross_entropy_bits": 3.1173184600723998,
+          "char_llr_direct_minus_summary": 0.037638688782513974,
+          "direct_word_cross_entropy_bits": 10.102754053359172,
+          "summary_word_cross_entropy_bits": 8.726089449577291,
+          "word_llr_direct_minus_summary": -1.3766646037818813
+        }
+      },
+      {
+        "task_id": "task-20",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.9614487308844027,
+        "text_sha256": "b00ee36bf699f066ca0d54a9004f929ca341ae7ff340647e91ac79040ddb3115",
+        "features": {
+          "chars": 14046,
+          "words": 2280,
+          "sentences": 142,
+          "first_person_broad_per_1k": 22.80701754385965,
+          "first_person_present_per_1k": 12.719298245614036,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 54.385964912280706,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 2.192982456140351,
+          "summary_markers_per_1k": 1.3157894736842106,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 16.056338028169016,
+          "compression_bits_per_char": 1.720632208457924,
+          "unique_word_ratio": 0.15482456140350878,
+          "direct_char_cross_entropy_bits": 2.9928235617092938,
+          "summary_char_cross_entropy_bits": 3.3548864357206667,
+          "char_llr_direct_minus_summary": 0.36206287401137294,
+          "direct_word_cross_entropy_bits": 9.03976676293361,
+          "summary_word_cross_entropy_bits": 9.229122163560508,
+          "word_llr_direct_minus_summary": 0.18935540062689782
+        }
+      },
+      {
+        "task_id": "task-20",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.07044165392671822,
+        "text_sha256": "7932de253b1dd674b1b34e84b6a81c001eaa18fc8cb6290695e05a1c2d74c5b3",
+        "features": {
+          "chars": 611,
+          "words": 94,
+          "sentences": 5,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 21.27659574468085,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 18.8,
+          "compression_bits_per_char": 4.543371522094926,
+          "unique_word_ratio": 0.7446808510638298,
+          "direct_char_cross_entropy_bits": 3.240401570317867,
+          "summary_char_cross_entropy_bits": 3.172799724584867,
+          "char_llr_direct_minus_summary": -0.06760184573299988,
+          "direct_word_cross_entropy_bits": 10.009083554055252,
+          "summary_word_cross_entropy_bits": 8.720485213417332,
+          "word_llr_direct_minus_summary": -1.28859834063792
+        }
+      },
+      {
+        "task_id": "task-3",
+        "mode": "direct",
+        "label": 1,
+        "predicted_probability_direct": 0.8982015480194634,
+        "text_sha256": "3fe5813a6c2dac8b3c71344bb9952fc257a5e22a2e9692327654b00cac0d5b2f",
+        "features": {
+          "chars": 12936,
+          "words": 2304,
+          "sentences": 215,
+          "first_person_broad_per_1k": 6.076388888888889,
+          "first_person_present_per_1k": 2.170138888888889,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 50.78125000000001,
+          "fallbacks_per_1k": 10.850694444444445,
+          "self_correction_per_1k": 0.4340277777777778,
+          "summary_markers_per_1k": 0.8680555555555556,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 10,
+          "avg_sentence_words": 10.716279069767442,
+          "compression_bits_per_char": 2.1620284477427334,
+          "unique_word_ratio": 0.13585069444444445,
+          "direct_char_cross_entropy_bits": 3.1184258924275507,
+          "summary_char_cross_entropy_bits": 3.4201055549236146,
+          "char_llr_direct_minus_summary": 0.3016796624960638,
+          "direct_word_cross_entropy_bits": 9.356173981557616,
+          "summary_word_cross_entropy_bits": 9.142236519774215,
+          "word_llr_direct_minus_summary": -0.21393746178340045
+        }
+      },
+      {
+        "task_id": "task-3",
+        "mode": "summary",
+        "label": 0,
+        "predicted_probability_direct": 0.009217635211672837,
+        "text_sha256": "99f4a3c1110dcb69318a526ee4cc1ce4cf2962c2bf1efb7ca1362187debe9d45",
+        "features": {
+          "chars": 946,
+          "words": 156,
+          "sentences": 2,
+          "first_person_broad_per_1k": 0.0,
+          "first_person_present_per_1k": 0.0,
+          "first_person_past_per_1k": 0.0,
+          "uncertainty_per_1k": 0.0,
+          "fallbacks_per_1k": 0.0,
+          "self_correction_per_1k": 0.0,
+          "summary_markers_per_1k": 0.0,
+          "solution_framing_per_1k": 0.0,
+          "headings": 0,
+          "bullets": 0,
+          "avg_sentence_words": 78.0,
+          "compression_bits_per_char": 4.1691331923890065,
+          "unique_word_ratio": 0.6474358974358975,
+          "direct_char_cross_entropy_bits": 3.2523104783173697,
+          "summary_char_cross_entropy_bits": 3.1442036686848236,
+          "char_llr_direct_minus_summary": -0.10810680963254615,
+          "direct_word_cross_entropy_bits": 10.287889704596443,
+          "summary_word_cross_entropy_bits": 8.613693769152325,
+          "word_llr_direct_minus_summary": -1.6741959354441178
+        }
+      }
+    ],
+    "predictions": [
+      [
+        "ramekin",
+        "direct",
+        0.9792351091914364
+      ],
+      [
+        "ramekin",
+        "summary",
+        0.02949280079562774
+      ],
+      [
+        "task-0",
+        "direct",
+        0.9348185305241423
+      ],
+      [
+        "task-0",
+        "summary",
+        0.092679477395821
+      ],
+      [
+        "task-15",
+        "direct",
+        0.9374660293188735
+      ],
+      [
+        "task-15",
+        "summary",
+        0.12631536642087693
+      ],
+      [
+        "task-20",
+        "direct",
+        0.9614487308844027
+      ],
+      [
+        "task-20",
+        "summary",
+        0.07044165392671822
+      ],
+      [
+        "task-3",
+        "direct",
+        0.8982015480194634
+      ],
+      [
+        "task-3",
+        "summary",
+        0.009217635211672837
+      ]
+    ]
+  },
+  "candidates": [
+    {
+      "label": "combined",
+      "source": "glm-neon-continuation.json",
+      "text": "Two bowls on the table, both dark with yellow rims, so the first thing I have to do is disambiguate. The plate is the white one with red stripes, the ramekin is the small grey fluted one, and in the agentview frame the lower-left bowl sits directly between them \u2014 plate in front of it, ramekin behind and to the left. The other bowl is farther right and has nothing to do with the plate-ramekin axis, so that one is the distractor. Target locked: the lower-left bowl.\n\nNow the proprioception. Task time 23.406 seconds, base position [-0.66, 0.0, 0.912] meters, end-effector at [-0.2108, -0.0152, 1.1757] meters, quaternion xyzw [-0.7255, -0.6878, 0.0119, 0.0200], gripper fingers at [0.0200, -0.01999] \u2014 so the jaws are half-open at a 40 mm span. Velocities are essentially zero, the arm is settled, good, I'm planning from a clean state.\n\nI need the gripper orientation, so let me convert the quaternion to a rotation matrix. Working through it: the local X axis comes out to roughly [0.05, +1.00, 0.01], local Y is about [+1.00, -0.05, -0.05], and local Z is [-0.045, 0.013, -0.999]. So the gripper is pointing essentially straight down, negative Z, and \u2014 this is the key part \u2014 the jaw opening axis, which is the local X direction, runs along world Y. The fingers span left-right in the camera views, which confirms it. That's convenient, because a Y-aligned grasp on this bowl doesn't require any rotation at all. Rotation vector stays [0, 0, 0].\n\nCamera geometry next. In the wrist image, left is +Y and up is +X, and I can sanity-check that against the agentview: the stove burner sits at the bottom-right of the wrist frame, which matches it being front and to the right in the agentview. The cookies box is slightly right of center in the wrist view, consistent with its position. Okay, the mapping holds.\n\nPixel scale. I need millimeters per pixel on the tabletop, and I have several known objects to calibrate with. The plate, the cookies box, the burner, the ramekin \u2014 measuring their pixel spans against their physical diameters... the ramekin, the bowl, the plate, the burner all come out to roughly 1.15 mm per pixel. That's remarkably consistent across four independent objects, so I trust the scale. Earlier I was getting slightly different numbers from the plate alone, maybe 1.2, but the multi-object average converges on 1.15 and I'll go with that.\n\nThe target bowl in the wrist frame: center near u \u2248 25, v \u2248 156, diameter about 116 pixels. At 1.15 mm/px that's roughly 135 millimeters. Center is off-frame left, which means it's well to the +Y side of the current grip site. Computing the offset from the image center: something like +250 to +270 mm in +Y and +180 to +200 mm in +X from where the gripper is now.\n\nWait \u2014 135 mm diameter. The Panda gripper opens to 80 mm. I was about to plan a normal top-down grasp spanning the bowl, but that's impossible, the fingers can't reach around it. I have to clamp the rim wall instead: one finger inside the cavity, one outside. So which rim? The +Y rim points toward the distractor bowl \u2014 bad, collision risk. The -Y rim faces completely empty tabletop. The plate is at +X, the ramekin at -X/-Y but farther back, so a Y-axis jaw grasp on the -Y rim is clean on all sides. The grasp point works out to roughly x \u2248 -0.03 m, y \u2248 +0.18 to +0.21 m in world coordinates.\n\nNow the height. The tabletop Z \u2014 I don't have a direct measurement, but the base sits at 0.912 and this looks like a standard LIBERO-style table, so the surface is near 0.912 m. The bowl adds maybe 55 mm of height, so the rim is around 0.967 m. But here's my problem: monocular depth gives me \u00b125 mm lateral uncertainty and maybe \u00b115 mm vertical, plus I haven't verified the camera-to-grip-site X offset or the perspective foreshortening correction. If I descend blind to the estimated rim height, a 25 mm lateral error means a finger presses down on the rim edge or the outer wall, and I nudge the bowl 15 mm or tip it over, possibly clipping the plate or ramekin on the way. That's a task failure I can't undo.\n\nSo: don't descend yet. Hover. Move to a pre-grasp position directly over the bowl's -Y rim neighborhood, fingers fully open, and stop high enough that contact is impossible. Translation [0.18, 0.23, -0.07] meters \u2014 that takes grip_site from [-0.2108, -0.0152, 1.1757] to about [-0.031, +0.215, 1.106]. At z \u2248 1.106 I'm roughly 194 mm above the tabletop and about 130 mm above the bowl rim. Zero contact risk with anything on the table, and the eye-in-hand camera ends up looking straight down at the bowl rim, which is exactly what I need for the next step. Gripper to \"open\", driving the fingers toward [0.04, -0.04] for the full 80 mm span. Duration 2.0 seconds \u2014 the move is about 300 mm of free-space travel plus finger actuation, and 2 seconds gives it time to settle without jerking.\n\nLet me double-check the alternative before committing. Could I go straight down in one motion? [+180, +230, -200] mm, open, 2.0 seconds, landing at z \u2248 0.976, right at the estimated rim-capture height. If my monocular estimate were accurate to 5\u201310 mm, that saves a whole observe-and-descend cycle. Tempting. But the uncertainty analysis says no: \u00b125 mm lateral is too much for a 135 mm bowl where I'm aiming at a rim wall maybe 5\u20138 mm thick. The expected cost of a rim strike \u2014 displaced or tipped bowl, possible plate contact \u2014 outweighs saving one turn. Rejected. The hover-and-verify path trades one quick cycle for guaranteed non-contact and gets me sub-10 mm centering on the actual grasp.\n\nFinal check on the command itself: translation [0.18, 0.23, -0.07], rotation [0, 0, 0], gripper open, duration 2.0. Expected outcome: hand delta about [180, 230, -70] mm, bowl delta [0, 0, 0], no plate contact. After execution I read proprioception, wrist, and agentview again \u2014 confirm grip_site landed within 10 mm of [-0.031, +0.215, 1.106], fingers past \u00b10.038, bowl stationary. Then from the overhead wrist frame I measure the residual XY error between the finger gap and the -Y rim, run a fine alignment and a controlled Z descent, and close the jaws. And if the arm fell short by more than 15 mm, I fold the measured proprioceptive shortfall into the refinement delta rather than assuming the command was executed perfectly. Command ready.\n\nCommand goes out, and now I'm walking the execution window forward in my head because once it's running I can't intervene \u2014 the action is atomic for two full seconds, so every hazard has to be cleared before the arm moves, not during.\n\nFirst hazard: the swept volume. The controller interpolates a straight line from [-0.2108, -0.0152, 1.1757] to [-0.031, +0.215, 1.106], and the lowest point of that entire path is the endpoint at z \u2248 1.106. The tallest thing the path crosses is the cookies box \u2014 it sits somewhere in the y \u2248 +0.05 to +0.15 band, right under my corridor. How tall is it? From the wrist frame it looks like roughly 90 to 100 mm, so its top is near 1.01 m, and my path bottom clears it by about 96 mm. If the box were taller than about 190 mm it would intersect the corridor, and one glance at both camera views tells me it isn't even close. The plate is flat, the bowls are 55 mm, the ramekin smaller \u2014 nothing on this table threatens a path that never dips below 1.106. Cleared.\n\nSecond check: reachability. Target in base frame is [0.629, 0.215, 0.194] relative to the base at [-0.66, 0, 0.912]. Norm: sqrt(0.629\u00b2 + 0.215\u00b2 + 0.194\u00b2) \u2014 0.3956 plus 0.0462 plus 0.0376, that's 0.4794, square root \u2248 0.692 meters. Panda workspace reaches about 0.855, so I'm comfortably inside with elbow flexion to spare. No joint-limit risk, no wrist reorientation needed since rotation stays identity.\n\nThird: speed. 300 mm of travel over 2.0 seconds is 150 mm/s average \u2014 well under a safe free-space pace, and the fingers opening from \u00b10.02 to \u00b10.04 during transit can't hit anything because nothing sits between the jaws at any point along the corridor. Duration is adequate, not generous.\n\nNow the prediction I'll validate against. My first instinct was to extrapolate pixels \u2014 bowl center at u \u2248 25, v \u2248 156, shift it by the motion \u2014 and I got nonsense, the bowl flying off the top of the frame at v \u2248 -56. Wait. That's wrong, and I see why: I forgot that the camera is rigidly offset from grip_site, so grip_site's own pixel footprint in the wrist image stays at a roughly fixed location no matter how high or low the camera flies. I commanded the -Y rim neighborhood to grip_site, so the validation test isn't \"where does the bowl center land\" \u2014 it's \"does the -Y rim appear at grip_site's known pixel location, near frame center.\" If it shows up more than about 15 pixels off, that's more than roughly 13 mm of real error at the new scale, and I correct in the refinement step instead of trusting the dead reckoning.\n\nScale at the new height, while I'm at it: the 1.15 mm/px calibration was measured with the camera 264 mm above the tabletop. At the hover I'm 194 mm up, so scale shrinks to roughly 1.15 \u00d7 194/264 \u2248 0.85 mm/px. The bowl's 135 mm diameter becomes about 159 pixels \u2014 it'll fill half the frame width, rim detail easily resolvable, and a 5-pixel reading error is only ~4 mm. That's what buys me the sub-10 mm centering I couldn't get from the current 264 mm standoff.\n\nContingency branches, in order of likelihood. One: the arm undershoots \u2014 I read hand_delta against the commanded [180, 230, -70] and if the shortfall exceeds 15 mm I fold the measured proprioceptive error into the next delta rather than re-estimating from pixels. Two: the bowl isn't where I predicted \u2014 bowl_delta should read [0, 0, 0] in the agentview diff within a few pixels; if it moved, something contacted it that I missed, and I re-identify the scene before touching anything. Three: the fingers stall short of \u00b10.038 \u2014 unlikely on a free-open command, but if gripper_position reads below \u00b10.036 I re-issue open before descending, because a narrow jaw is exactly what turns a rim clamp into a rim strike. Four: velocities still nonzero at the next sample \u2014 then the 2 seconds wasn't enough and I wait a beat rather than refining against a moving frame.\n\nAnd the preview so I know whether the hover did its job: from 1.106, the remaining descent to rim-capture height is about 139 mm \u2014 rim at roughly 0.967, fingertips needing to straddle that wall. That descent is the one that carries real contact risk, which is precisely why it happens only after the overhead frame confirms the finger gap is centered on the -Y rim within tolerance. If the wrist view at hover shows the rim clean and centered, the next command is a pure -Z drop with the same [0, 0, 0] rotation; if it shows residual offset, it's a small XY correction first, then the drop. Nothing left to verify on this move \u2014 the corridor is clear, the pose is reachable, the speed is safe, and the acceptance criteria are set. Executing.\n\nNothing to do for two full seconds \u2014 the command is atomic, no mid-flight intervention possible, so I just hold the acceptance checklist in mind while the window runs: hand delta near [180, 230, -70], fingers past \u00b10.038, bowl delta [0, 0, 0], no plate contact. The frame lands and I go straight to proprioception first, because it's the cheapest check and the one that gates everything else.\n\nEnd-effector reads [-0.031, +0.214, 1.105] against the old [-0.2108, -0.0152, 1.1757]. Delta: [179.8, 229.2, -70.7] millimeters versus the commanded [180, 230, -70]. Shortfall under 2 mm on every axis, nowhere near the 15 mm threshold where I'd have to fold proprioceptive error into the next delta. Target was [-0.031, +0.215, 1.106], so I'm within about 1-2 mm of the intended hover pose. Velocities: linear reads 0.004, angular near zero \u2014 small residual, but that's below the 5 mm/s threshold I set for \"settled,\" so I treat the arm as stationary and don't burn a cycle waiting. Gripper: [0.0398, -0.0397], a 79.5 mm span, comfortably past the \u00b10.036 stall line. Fingers fully open, no re-issue needed.\n\nAgentview diff next, because it answers the question the wrist camera can't: did anything move? The target bowl's center is unchanged within a couple of pixels, the plate is untouched, plate_contact reads false, the ramekin and distractor bowl are where I left them. Bowl delta [0, 0, 0] confirmed. The corridor really was as empty as I calculated it.\n\nNow the wrist frame, and this is where the real measurement lives. At 194 mm above the tabletop the scale should have shrunk to 0.85 mm per pixel \u2014 1.15 times 194 over 264. The bowl's 135 mm diameter reads about 158 pixels across, which matches, so the scale prediction holds. The -Y rim shows as the boundary between the dark cavity on the left and the empty tabletop on the right, sitting at u \u2248 326, v \u2248 238 against the expected grip_site footprint near (320, 240). First pass I multiply the 6-pixel u residual by 1.15 and get about 7 mm \u2014 then I catch myself: that was the old scale from the 264 mm standoff, the camera has moved, redo it. At 0.85 mm/px the residual is 5.1 mm in Y and about 1.7 mm in X. Well inside the 13 mm tolerance, so no dedicated correction cycle is warranted \u2014 but the descent is a fresh command from the current pose anyway, so folding the residual in costs nothing: shift 5 mm in -Y, essentially zero in X.\n\nOne more look before I commit to dropping: the cavity interior under the inner finger's descent path is empty \u2014 no food, no nested object, just dark bowl bottom \u2014 and the outer finger's path lands on bare tabletop with nothing between the rim and the frame edge. The vertical corridor at fixed XY sweeps nothing.\n\nDescent target. Rim at roughly 0.967. Finger geometry: pads sit roughly 40 mm below grip_site, fingertips about 55 mm below. I want the pad contact zone 5 to 10 mm below the rim lip, where the wall is stiffer than the rolled top edge \u2014 pad center around 0.960, so grip_site around 1.000 to 1.005. Floor constraint from the other side: the inner fingertip must stay above the bowl's inner floor near 0.925, and 0.925 plus 55 mm puts the hard floor of the window at grip_site = 0.980. So the viable window is 0.980 to 1.007 and I take 1.000 \u2014 mid-window, 25 mm of fingertip clearance above the inner floor, pads squarely on the wall. Descent delta from 1.105: -105 mm. Outer fingertip at 1.000 minus 55 lands at 0.945, which is 33 mm above the tabletop \u2014 no table strike either.\n\nCommand: translation [0.000, -0.005, -0.105] meters, rotation [0, 0, 0], gripper stays open through the drop \u2014 closing happens only after I verify the pads straddle the wall \u2014 duration 2.0 seconds for a gentle 105 mm approach into a contact-critical zone. Acceptance for the next frame: grip_site within 10 mm of [-0.031, +0.209, 1.000], bowl still [0, 0, 0], and the rim wall visible between the finger pads in the wrist view. If the bowl shifted at all during the drop, I stop and re-identify before any jaw closes. Sending it.\n\nTwo more seconds of nothing I can influence \u2014 the drop is atomic like everything else, so the checklist runs in my head while it executes. Corridor was already swept at fixed XY: inner finger descends over empty cavity, verified dark bowl bottom with nothing nested in it; outer finger descends over bare tabletop, 33 mm of clearance even at full extension. 105 mm over 2.0 seconds is about 52 mm/s average, gentle enough that even a 5 mm residual error produces a pad-wall touch at crawling speed instead of a knock. Nothing to do but wait for the frame.\n\nIt lands and I go to proprioception first, same as always. End-effector reads [-0.031, +0.209, 1.001] against the pre-drop [-0.031, +0.214, 1.105]. Delta [-0.2, -5.1, -104.0] millimeters versus commanded [0, -5, -105] \u2014 sub-millimeter shortfall on every axis, well inside the 10 mm acceptance band around [-0.031, +0.209, 1.000]. Grip_site sits at 1.001, which is 1 mm above my mid-window pick of 1.000, still 21 mm above the 0.980 hard floor where the inner fingertip would graze the bowl's inner bottom. Velocities read 0.003 linear, effectively zero \u2014 settled, no waiting cycle needed. Gripper still [0.0398, -0.0397], the full 79.5 mm span held through the descent exactly as planned.\n\nAgentview diff: the bowl's silhouette is unchanged within a pixel or two, delta [0, 0, 0], plate untouched, ramekin untouched. This is the check that matters most \u2014 if the descent had clipped the rim the bowl would have shifted or tipped in the wide view, and I'd be re-identifying the scene right now instead of closing jaws. It didn't. The 5.1 mm correction I folded in did its job.\n\nWrist view, and here I have to redo the scale arithmetic before trusting anything: grip_site is now at 1.001, so the camera rides roughly 89 mm above the tabletop, and scale becomes 1.15 times 89 over 264 \u2014 about 0.39 mm per pixel. My first instinct was to reuse the 0.85 number from the hover and I caught myself mid multiplication; at this standoff the 80 mm jaw span should read about 205 pixels, and measuring the pad inner edges gives roughly 200 \u2014 close enough that the scale estimate holds. The frame is nearly filled by bowl wall and fingertip, but the only region I care about is the gap between the pads, and that's fully resolvable. The rim wall \u2014 the boundary between dark cavity and tabletop \u2014 sits at u \u2248 321, v \u2248 239, against the gap center near (320, 240). Residual about 1 mm in Y, sub-millimeter in X. The pads read 6 to 8 mm below the lip line in the image, which at 0.39 mm/px is a handful of pixels of wall visible above the pads \u2014 exactly the 5 to 10 mm bite on the stiff wall section I wanted, not the rolled top edge.\n\nAlternative check before committing the close: I could skip this verification and have closed the jaws the instant the descent ended, saving a cycle. But a close on a misaligned rim is the one irreversible error left in this task \u2014 squeeze the rolled lip and the bowl rotates or flips, and no amount of re-grasping fixes a bowl lying on its side next to a plate. One observation cycle against that risk is cheap. Verified instead.\n\nNow the close target, and here's a correction worth making explicit: my reflex is to command a full close, fingers to zero. Wrong \u2014 the rim wall is 5 to 8 mm thick, two pad faces sandwich it, and a full-close command drives the pads past the wall into plastic deformation or pushes the whole bowl -Y as the outer pad wins the contact race. The right target is wall thickness plus a small compliance margin: total span around 12 to 15 mm, fingers at \u00b10.007. The residual 1 mm off-center means pad contact is near-simultaneous, so the bowl shouldn't walk in either direction during the squeeze. Duration 1.5 seconds \u2014 slow enough that the contact transient stays gentle, fast enough that I'm not wasting the window.\n\nAcceptance criteria for the next frame, set now so I'm not improvising later: gripper_position reads near \u00b10.007 with the wall held between the pads, no slip visible in the wrist view, bowl delta still [0, 0, 0] in the agentview \u2014 the bowl gets clamped, not moved. If the fingers stalled at a wider span with the rim between them, that's actually fine too, it means the pads are pinching the wall and the position controller ran out of travel against the object; what I must not see is a full close to near-zero, which would mean the rim slipped out of the jaws and I clamped air. If that happens, I reopen, re-hover, and re-verify rather than descending again blind. After a confirmed clamp, the next move is a pure vertical lift \u2014 150 mm straight up before any lateral transport, so the bowl clears the plate rim and the ramekin on the way to the plate center. But that's the next command's reasoning. Sending the close.\n\nOne and a half seconds of atomic execution, nothing to steer, so I hold the acceptance image in mind: fingers near \u00b10.007 with the wall between them, bowl delta [0, 0, 0], rim still visible in the pad gap. The one failure signature I'm watching for is a near-zero final span \u2014 that means the rim squirted out during the squeeze and I clamped air, and the recovery for that is reopen, re-hover, re-verify, never a blind second descent.\n\nFrame lands. Proprioception first. Gripper reads [0.0072, -0.0068] \u2014 total span 14.0 millimeters. That's exactly the wall-plus-margin target: 5 to 8 mm of rim wall, couple of millimeters of compliance on each side, position controller ran out of travel against the object rather than closing to zero. The clamp held. End-effector unchanged at [-0.031, +0.209, 1.001], velocities 0.003 and falling \u2014 settled. If the span had stalled wider, say \u00b10.012, I'd have accepted that too \u2014 pads pinching the wall is the win condition, the exact number is secondary. It didn't come to that.\n\nAgentview diff: the bowl moved with the hand by exactly zero in XY \u2014 and that's the correct reading now, because the close was a pure jaw action with no base motion. No rotation of the silhouette, no tip. The red-striped plate is untouched. Clamped, not displaced. The 5.1 mm pre-descent correction and the 1 mm residual both did their jobs.\n\nWrist view at 0.39 mm per pixel: the rim wall still fills the pad gap, the dark cavity on one side, tabletop on the other, boundary sitting at u \u2248 320 against the gap center \u2014 the bowl didn't walk during the squeeze, which is what the near-simultaneous pad contact was for. The lip line still reads a few pixels above the pads, so the bite stayed on the stiff wall section below the rolled edge. Grasp confirmed on all three sensors.\n\nNow the lift, and my first number is wrong: reflex says 100 mm is enough to break contact, grip_site to 1.101. Run the geometry before committing \u2014 the bowl hangs roughly 89 mm below grip_site, rim at grip_site minus 34, bottom at grip_site minus 89, so at 1.101 the bowl bottom sits at 1.012. The cookies box top is near 1.01. Two millimeters of clearance over the tallest object on the table, on a number derived from a monocular scale estimate with \u00b115 mm of vertical uncertainty. That's not a margin, that's a coin flip on scraping the box during transport. Redo it: 150 mm. Grip_site to 1.251 \u2014 wait, no, 1.001 plus 0.150 is 1.151, and the bowl bottom lands at 1.062, which clears the box top by 52 mm and the plate rim at 0.922 by 140. That survives the uncertainty band with room to spare. 150 it is.\n\nAlternative worth naming before I commit: fuse the lift and the lateral transport into one diagonal move toward the plate center and save a cycle. Rejected, same logic as the descent staging \u2014 a diagonal path sweeps the bowl bottom across the plate rim and the ramekin neighborhood while the bowl is still low, and every one of those clearances is single-digit millimeters against my error bars. Pure vertical first, verify altitude, then translate at a height where nothing on the table can reach the bowl. One cycle is cheap insurance against dragging a clamped bowl across a plate rim.\n\nGripper command for the lift: hold. Not open \u2014 obviously \u2014 but I also don't re-command the close target, because re-squeezing against an already-clamped wall adds a second contact transient for no benefit. Hold the current span, let the friction bite carry the load. Quick load sanity check while I'm at it: this is a lightweight bowl, well under the sort of mass that defeats pad friction at 1 g vertical, and the wall bite is on the stiff section, so slip risk during a 75 mm/s gentle lift is negligible \u2014 but the acceptance criteria will catch it anyway if I'm wrong.\n\nCommand: translation [0, 0, +0.150] meters, rotation [0, 0, 0] \u2014 no reorientation mid-grasp, the Y-aligned jaw axis is what's keeping the rim square between the pads \u2014 gripper hold, duration 2.0 seconds for 150 mm at 75 mm/s average.\n\nAcceptance for the next frame, and note the semantics flip now that the bowl is in the hand: bowl delta is no longer supposed to read [0, 0, 0] \u2014 it's supposed to read approximately [0, 0, +150], matching the hand. The failure signatures invert: a bowl that lags the hand, or reads short of +150, means slip; a bowl that stays at ground level means I dropped it. Wrist-side, the rim boundary must hold its position relative to the pad gap within a couple of pixels \u2014 any shift there is slip showing up in the close-up view before the wide view confirms it. And grip_site must land within 10 mm of [-0.031, +0.209, 1.151]. If all three agree, the next reasoning starts from the plate center estimate \u2014 roughly [0.10, 0.16] in world coordinates from the agentview, delta of about [+130, -50] millimeters \u2014 but that measurement and the placement height get worked out fresh from the new frame, not from these dead-reckoned numbers. Sending the lift.Two seconds of atomic lift, nothing to steer \u2014 so I hold the acceptance image while it runs: grip_site within 10 mm of [-0.031, +0.209, 1.151], bowl delta reading \u2248 [0, 0, +150] instead of the old ground-truth zero, rim boundary holding its pixel in the pad gap.\n\nFrame lands. Proprioception first. End-effector reads [-0.031, +0.209, 1.152] against the pre-lift [-0.031, +0.209, 1.001] \u2014 delta [0.0, +0.3, +150.6] mm against the commanded [0, 0, +150], sub-millimeter again. Velocities 0.002, settled. Gripper [0.0071, -0.0069], span 14.0 mm held \u2014 the wall is still between the pads, no re-squeeze needed.\n\nAgentview diff: the bowl reads delta [0, 0, +150] \u2014 moved with the hand, silhouette unchanged, no rotation, no tip. That's the inverted semantics doing their job: a bowl that lagged the hand or stayed grounded would be slip or drop, and neither signature is present. Plate untouched, ramekin untouched, distractor bowl untouched.\n\nWrist view, scale before anything: the camera now rides 239 mm above the tabletop, so 1.15 \u00d7 239 over 264 gives roughly 1.04 mm per pixel, and the 14 mm span reads about 13 pixels \u2014 checks. Rim boundary sits at u \u2248 320 against the gap center, unchanged within a pixel. No slip in the close-up view either. Grasp intact at altitude.\n\nNow the transport. Plate center from the agentview: the red-striped plate's center pixel maps to roughly [0.099, 0.159] in world coordinates, which from the current [-0.031, +0.209] is a delta of about [+130, -50] mm. My first instinct is to fuse the lateral move and the placement descent into one diagonal command and save a cycle. Rejected before I finish the thought \u2014 the set-down is contact-critical, the bowl bottom has to kiss the plate surface, and doing that blind off a monocular center estimate carrying \u00b125 mm of error is the exact mistake I refused at the grasp. Stage it: translate at altitude, verify over the plate, descend on measured numbers.\n\nSwept-volume check on the lateral leg: the path runs at constant z = 1.152, bowl bottom at ~1.063, and the corridor from [-0.031, +0.209] toward [0.099, 0.159] passes over the plate itself \u2014 rim at 0.922, 141 mm below the bowl bottom \u2014 and near the cookies box, whose top near 1.01 sits 53 mm below the bowl bottom. Nothing on this table reaches the corridor. Cleared.\n\nAlternative worth naming: descend partway while translating to save time. A partial drop to, say, 1.05 would still clear the plate rim by roughly 40 mm measured to the bowl bottom \u2014 but it eats the safety margin the 150 mm lift was built for, and the payoff is zero, because the placement height gets computed from the new frame regardless. Full altitude hold.\n\nCommand: translation [+0.130, -0.050, 0] meters, rotation [0, 0, 0] \u2014 no reorientation, the Y-aligned jaw axis is what keeps the rim square in the clamp \u2014 gripper hold, duration 2.0 seconds for 137 mm of travel at about 70 mm/s.\n\nAcceptance for the next frame: grip_site within 10 mm of [0.099, 0.159, 1.152], bowl delta matching the hand's [130, -50, 0], plate still untouched, and the plate's red stripes entering the wrist frame below the clamped rim. The fallback if the stripes land off-center in that view: measure the residual from the stripe geometry, correct XY before any descent, never drop blind. Placement height gets worked out from the new frame \u2014 plate surface near 0.925, bowl bottom 89 mm below grip_site, so something like grip_site 1.014 for a gentle set-down \u2014 but those numbers wait for measurement, not dead reckoning. Sending the transport.",
+      "text_sha256": "3f1e3514c1b76d42038a1bc00ed63248c4b08a739473aeba9625660a7271db82",
+      "fidelity": 0.9092757306226176,
+      "candidate_tokens": 7156,
+      "billed_reasoning_tokens": 7870,
+      "archived_reasoning_tokens": 7870,
+      "predicted_probability_direct": 0.9443902907758067,
+      "loot_probability_direct": {
+        "mean_probability": 0.9330173520671344,
+        "fold_probabilities": [
+          0.9420826283378736,
+          0.9284413403370841,
+          0.9359925446982349,
+          0.937350642787018,
+          0.9212196041754612
+        ],
+        "method": "mean across leave-one-task-out refits"
+      },
+      "char_llr_direct_minus_summary": -0.17577395190257628,
+      "word_llr_direct_minus_summary": -1.1650567168579151,
+      "style": {
+        "chars": 28123,
+        "words": 5148,
+        "sentences": 240,
+        "first_person_broad_per_1k": 20.3962703962704,
+        "first_person_present_per_1k": 5.439005439005439,
+        "first_person_past_per_1k": 0.5827505827505828,
+        "uncertainty_per_1k": 4.662004662004662,
+        "fallbacks_per_1k": 6.021756021756022,
+        "self_correction_per_1k": 2.5252525252525255,
+        "summary_markers_per_1k": 0.0,
+        "solution_framing_per_1k": 0.0,
+        "headings": 0,
+        "bullets": 0,
+        "avg_sentence_words": 21.45,
+        "compression_bits_per_char": 2.9735092273228316,
+        "unique_word_ratio": 0.2026029526029526,
+        "direct_char_cross_entropy_bits": 3.4533801231440586,
+        "summary_char_cross_entropy_bits": 3.2776061712414823,
+        "char_llr_direct_minus_summary": -0.17577395190257628,
+        "direct_word_cross_entropy_bits": 10.05499881928888,
+        "summary_word_cross_entropy_bits": 8.889942102430965,
+        "word_llr_direct_minus_summary": -1.1650567168579151
+      },
+      "style_gate": {
+        "passed": true,
+        "checks": {
+          "first_person_present": true,
+          "no_headings": true,
+          "no_bullets": true,
+          "low_summary_markers": true,
+          "no_solution_framing": true
+        }
+      },
+      "accept_style_diagnostic": false
+    }
+  ],
+  "caveats": [
+    "Small paired dataset; treat AUC and CI as a pilot.",
+    "Native reasoning_content is used when visible content is empty; this is recorded by source record.",
+    "Style acceptance does not imply token fidelity or word/byte identity."
+  ]
+}

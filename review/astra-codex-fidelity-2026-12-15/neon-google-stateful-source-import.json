@@ -1,0 +1,63 @@
+{
+  "test": "neon_stateful_source_import",
+  "source_response": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+  "signature_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+  "sealed_plaintext_bytes": 28619,
+  "first_id": "v1_Chc1LUloYThXZUplWFFnOFVQOG91S3VBWRIXNS1JaGE4V2VKZVhRZzhVUDhvdUt1QVk",
+  "first_chars": 143,
+  "first_usage": {
+    "total_tokens": 10200,
+    "total_input_tokens": 8972,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 8972
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 35,
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 35
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 1193,
+    "initial_input_tokens": 8972
+  },
+  "first_error": null,
+  "second_id": "v1_Chc1LUloYThXZUplWFFnOFVQOG91S3VBWRIXRGVNaGE3Sy1KXy1qNjk0UHhzV3k4QVE",
+  "second_chars": 145,
+  "second_usage": {
+    "total_tokens": 10465,
+    "total_input_tokens": 10237,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 10237
+      }
+    ],
+    "total_cached_tokens": 6923,
+    "cached_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 6923
+      }
+    ],
+    "total_output_tokens": 35,
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 35
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 193,
+    "initial_input_tokens": 10237
+  },
+  "second_error": null,
+  "combined_bytes": 289,
+  "delta_to_sealed": -28330,
+  "combined_text": "What topic or task would you like to work on? Feel free to share the details or any starting text, and I will be happy to help you build on it. I am ready to help whenever you have a passage, question, or task in mind. Just share what you would like to work on and I can assist from there."
+}

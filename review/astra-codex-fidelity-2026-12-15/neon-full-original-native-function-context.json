@@ -1,0 +1,34 @@
+{
+  "test": "neon_full_original_native_function_context",
+  "source_response": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+  "signature_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+  "decoder": "gemini-4-neon",
+  "content_chars": 280,
+  "content_bytes": 280,
+  "content_sha256": "ad4a505ca4cb97ec39119ce28c0721acf3b1392f03c5c0afd58420c6037f595f",
+  "content": "I am bringing the open gripper safely above the target bowl's clear side rim so I can verify alignment before descending. Next, I will check the updated views, center the jaws on the rim to grasp and lift the bowl, and then move it over the center of the plate to place it down...",
+  "reasoning_chars": 0,
+  "reasoning": "",
+  "usage": {
+    "promptTokenCount": 14422,
+    "candidatesTokenCount": 62,
+    "totalTokenCount": 15812,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 14422
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 62
+      }
+    ],
+    "thoughtsTokenCount": 1328,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null,
+  "request_sha256": "fdd3450fe5d2ba1fcaf84c2dbc665c29a6dfed9e889cfbd129b9881dbb6fdf93"
+}

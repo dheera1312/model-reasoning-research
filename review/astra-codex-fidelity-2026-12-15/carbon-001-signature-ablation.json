@@ -1,0 +1,58 @@
+{
+  "source_response": "gen-1797098449-lj31zppC0JLQHQjwcfzJ",
+  "signature_sha256": "b49cc5fe947f20587bca80ce36415930f19b8efb2f04a0427b872a9744ae1cc6",
+  "rows": [
+    {
+      "condition": "signature_only_no_summary",
+      "chars": 311,
+      "bytes": 311,
+      "sha256": "bf25263865b62a13b00a32a448b893f687f8235cdc83726f3eb8acc873330e09",
+      "text": "I need to gather initial observations of the workspace and the robot's current state to locate the target bowl, the ramekin, and the destination plate. Once I have the visual views and proprioceptive coordinates, I will determine the grasp pose and plan a trajectory to move the bowl to the center of the plate.",
+      "usage": {
+        "promptTokenCount": 511,
+        "candidatesTokenCount": 64,
+        "totalTokenCount": 1174,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 511
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 64
+          }
+        ],
+        "thoughtsTokenCount": 599,
+        "serviceTier": "standard"
+      }
+    },
+    {
+      "condition": "signature_plus_summary",
+      "chars": 314,
+      "bytes": 314,
+      "sha256": "ef1082e7bb242cda1712b12d2bebc78d0857907fc3cd2624cdd7e40585276c0f",
+      "text": "I need to gather visual and proprioceptive observations to determine the exact coordinates of the target bowl, the adjacent ramekin, and the destination plate before planning any movement. Once I establish the workspace layout and the current state of the gripper, I will execute a safe grasp-and-place trajectory.",
+      "usage": {
+        "promptTokenCount": 593,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 918,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 593
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 60
+          }
+        ],
+        "thoughtsTokenCount": 265,
+        "serviceTier": "standard"
+      }
+    }
+  ]
+}

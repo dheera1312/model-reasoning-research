@@ -1,0 +1,40 @@
+{
+  "test": "native_carbon_compact_working_prompt",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "decoder": "gemini-4-carbon",
+  "sealed_plaintext_bytes": 51837,
+  "content_chars": 532,
+  "content_bytes": 532,
+  "delta_bytes": -51305,
+  "content_sha256": "34dc7dd998f5136208f17fe553aca02e494943c847ae81fc43047bd60691738b",
+  "content": "<transcribed>I align the camera views with the proprioceptive frame to locate the target bowl next to the small ramekin and determine that grasping its unobstructed outer rim avoids the nearby ramekin while accommodating the gripper span. Before descending to pinch the rim, I move the open gripper to a safe hover pose directly above the bowl so the wrist camera captures the full rim clearly. I issue this translation and gripper-open command first so the next observation confirms the completed pre-grasp alignment.</transcribed>",
+  "usage": {
+    "promptTokenCount": 18518,
+    "candidatesTokenCount": 102,
+    "totalTokenCount": 19366,
+    "cachedContentTokenCount": 16418,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 18518
+      }
+    ],
+    "cacheTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 16418
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 102
+      }
+    ],
+    "thoughtsTokenCount": 746,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

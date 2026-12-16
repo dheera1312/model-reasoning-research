@@ -1,0 +1,250 @@
+{
+  "rows": [
+    {
+      "id": "cf/gemini-3-flash-preview/low/935/E/0",
+      "billed": 635,
+      "reference_chars": 2060,
+      "reference_bytes": 2060,
+      "chars": 2060,
+      "bytes": 2060,
+      "raw_byte_exact": true,
+      "normalized_exact": true,
+      "wer": 0.0,
+      "word_f1": 1.0,
+      "sha256": "c27b19fbf5bf4be87a77f1cec6e02313f802d2519c05fa2daa04eca3b2b52c73",
+      "reference_sha256": "c27b19fbf5bf4be87a77f1cec6e02313f802d2519c05fa2daa04eca3b2b52c73",
+      "usage": {
+        "prompt_tokens": 652,
+        "completion_tokens": 641,
+        "total_tokens": 1293,
+        "cost": 0.002249,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.002249,
+          "upstream_inference_prompt_cost": 0.000326,
+          "upstream_inference_completions_cost": 0.001923
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "elapsed_s": 3.36,
+      "text": "*   We are given an arithmetic expression with numbers (1-9) and brackets, but the operators (+ or -) are replaced by '?'.\n    *   We are given the total number of '+' operators (P) and '-' operators (M).\n    *   The goal is to find the maximum possible value of the expression by placing the given number of '+' and '-' operators in the '?' positions.\n    *   The expression follows a specific structure: `d` or `(E1 op E2)`.\n    *   Constraints: $|E| \\le 10^4$, $P, M \\ge 0$, $\\min(P, M) \\le 100$.\n\n    *   The expression is defined recursively. This suggests a tree structure (expression tree).\n    *   Each leaf is a digit.\n    *   Each internal node represents an operation `(E1 ? E2)`.\n    *   The number of operators is equal to the number of internal nodes.\n\n    *   For each node in the expression tree, we want to find the maximum and minimum possible values it can take, given a certain number of '+' and '-' operators used within its subtree.\n    *   Let `dp_max[node][num_plus]` be the maximum value of the subtree rooted at `node` using `num_plus` plus operators.\n    *   Similarly, `dp_min[node][num_plus]` be the minimum value.\n    *   Wait, the number of plus operators could be up to $P$, and $P$ could be up to $10^4$. However, the problem states $\\min(P, M) \\le 100$. This is a crucial observation.\n    *   If $P \\le 100$, we can use `num_plus` as the DP state.\n    *   If $M \\le 100$, we can use `num_minus` as the DP state.\n    *   Let $K = \\min(P, M)$. The DP state will be `dp_max[node][k]` and `dp_min[node][k]`, where $k \\in [0, K]$.\n\n    *   Parse the expression to build the tree.\n    *   Each node will have:\n        *   `left`, `right` children (if it's an internal node).\n        *   `value` (if it's a leaf).\n        *   `size` (number of operators in its subtree).\n    *   DP state:\n        *   If $P \\le 100$: `dp_max[node][p]` is the max value of the subtree at `node` using exactly `p` plus operators.\n        *   If $M \\le 100$: `dp_max[node][m]` is the max value of the subtree at `node` using exactly `m` minus operators.",
+      "error": null
+    },
+    {
+      "id": "cf/gemini-3-flash-preview/low/1579/D/0",
+      "billed": 813,
+      "reference_chars": 2074,
+      "reference_bytes": 2074,
+      "chars": 2074,
+      "bytes": 2074,
+      "raw_byte_exact": true,
+      "normalized_exact": true,
+      "wer": 0.0,
+      "word_f1": 1.0,
+      "sha256": "6340f4db691f2a4ce91a4fc1fd51089d3b749cf44ccfedf72ccfa159a868c6cd",
+      "reference_sha256": "6340f4db691f2a4ce91a4fc1fd51089d3b749cf44ccfedf72ccfa159a868c6cd",
+      "usage": {
+        "prompt_tokens": 830,
+        "completion_tokens": 818,
+        "total_tokens": 1648,
+        "cost": 0.002869,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.002869,
+          "upstream_inference_prompt_cost": 0.000415,
+          "upstream_inference_completions_cost": 0.002454
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "elapsed_s": 3.28,
+      "text": "*   We have $n$ people, each with a sociability $a_i$.\n    *   Two people $i$ and $j$ can talk, reducing both $a_i$ and $a_j$ by 1.\n    *   A person leaves when their sociability reaches 0.\n    *   Goal: Maximize the total number of talks and output the pairs.\n\n    *   To maximize the number of talks, we want to keep as many people as possible \"active\" (sociability > 0) for as long as possible.\n    *   A common strategy for this type of problem (pairing elements to reduce their values) is to always pick the two people with the highest remaining sociability.\n    *   Why? If we pick the two largest, we are reducing the gap between the largest and the rest, which helps in balancing the values and potentially using up all (or almost all) sociability points.\n\n    *   Use a max-priority queue to store pairs of `(sociability, index)`.\n    *   Only include people with sociability $a_i > 0$.\n    *   In each step:\n        1.  Extract the two people with the highest sociability, say $(a_i, i)$ and $(a_j, j)$.\n        2.  If there's only one person or no one left in the queue, stop.\n        3.  Record a talk between $i$ and $j$.\n        4.  Decrement $a_i$ and $a_j$.\n        5.  If the new $a_i > 0$, push $(a_i, i)$ back into the priority queue.\n        6.  If the new $a_j > 0$, push $(a_j, j)$ back into the priority queue.\n    *   Repeat until the priority queue has fewer than 2 elements.\n\n    *   $a = [1, 1, 1, 1]$\n        *   PQ: `(1, 1), (1, 2), (1, 3), (1, 4)`\n        *   Pop `(1, 4), (1, 3)`. Talk (4, 3). $a_4=0, a_3=0$.\n        *   PQ: `(1, 1), (1, 2)`\n        *   Pop `(1, 2), (1, 1)`. Talk (2, 1). $a_2=0, a_1=0$.\n        *   Total talks: 2. Pairs: (4, 3), (2, 1).\n    *   $a = [1, 2, 3]$\n        *   PQ: `(3, 3), (2, 2), (1, 1)`\n        *   Pop `(3, 3), (2, 2)`. Talk (3, 2). $a_3=2, a_2=1$.\n        *   PQ: `(2, 3), (1, 2), (1, 1)`\n        *   Pop `(2, 3), (1, 2)`. Talk (3, 2). $a_3=1, a_2=0$.\n        *   PQ: `(1, 3), (1, 1)`\n        *   Pop `(1, 3), (1, 1)`. Talk (3, 1). $a_3=0, a_1=0$.\n        *   Total talks: 3. Pairs: (3, 2), (3, 2), (3, 1).",
+      "error": null
+    },
+    {
+      "id": "cf/gemini-3-flash-preview/low/17/D/0",
+      "billed": 969,
+      "reference_chars": 2441,
+      "reference_bytes": 2441,
+      "chars": 2441,
+      "bytes": 2441,
+      "raw_byte_exact": true,
+      "normalized_exact": true,
+      "wer": 0.0,
+      "word_f1": 1.0,
+      "sha256": "e6255cad65a5be96ada3793da731095dcd13cdb966cbd0464b789ccc0148bc20",
+      "reference_sha256": "e6255cad65a5be96ada3793da731095dcd13cdb966cbd0464b789ccc0148bc20",
+      "usage": {
+        "prompt_tokens": 986,
+        "completion_tokens": 975,
+        "total_tokens": 1961,
+        "cost": 0.003418,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.003418,
+          "upstream_inference_prompt_cost": 0.000493,
+          "upstream_inference_completions_cost": 0.002925
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "elapsed_s": 3.98,
+      "text": "*   Base: $b$\n    *   Length of numbers: $n$\n    *   No leading zeros.\n    *   No number 0 (though $n \\ge 1$ and no leading zeros already implies this unless $n=1$ and the number is 0).\n    *   Each page holds $c$ numbers.\n    *   Find the number of numbers on the last page.\n\n    *   The numbers have length $n$ in base $b$.\n    *   The first digit cannot be 0. There are $b-1$ choices for the first digit (1 to $b-1$).\n    *   The remaining $n-1$ digits can be any of the $b$ digits (0 to $b-1$).\n    *   Total numbers = $(b-1) \\times b^{n-1}$.\n\n    *   Total numbers $N = (b-1) \\times b^{n-1}$.\n    *   Each page holds $c$ numbers.\n    *   The number of numbers on the last page is $N \\pmod c$.\n    *   Wait, if $N \\pmod c = 0$, the last page is full, so there are $c$ numbers on it.\n    *   So the answer is $(N-1) \\pmod c + 1$.\n\n    *   $b < 10^{10^6}$\n    *   $n < 10^{10^6}$\n    *   $c \\le 10^9$\n    *   $b$ and $n$ are very large, given as strings. $c$ is a standard integer.\n\n    *   We need to calculate $((b-1) \\times b^{n-1} - 1) \\pmod c + 1$.\n    *   Let $B = b \\pmod c$.\n    *   Let $B\\_minus\\_1 = (b-1) \\pmod c$.\n    *   We need to calculate $(B\\_minus\\_1 \\times B^{n-1} - 1) \\pmod c + 1$.\n    *   Wait, $B^{n-1} \\pmod c$ needs care because $n-1$ is very large.\n    *   We can use Fermat's Little Theorem or Euler's Totient Theorem if $c$ is prime or we know $\\phi(c)$.\n    *   However, $c$ is not necessarily prime.\n    *   Euler's Totient Theorem: $a^k \\equiv a^{k \\pmod{\\phi(c)} + \\phi(c)} \\pmod c$ for $k \\ge \\phi(c)$.\n    *   This works for any $a$ and $c$.\n\n    *   $c \\le 10^9$.\n    *   $\\phi(c)$ can be calculated in $O(\\sqrt{c})$.\n    *   $n-1$ is very large, so we need to calculate $(n-1) \\pmod{\\phi(c)}$.\n    *   Wait, the formula $a^k \\equiv a^{k \\pmod{\\phi(c)} + \\phi(c)} \\pmod c$ is valid for $k \\ge \\phi(c)$.\n    *   Is $n-1 \\ge \\phi(c)$? Not necessarily.\n    *   Let's re-examine: $a^k \\pmod c$.\n        *   If $\\gcd(a, c) = 1$, then $a^k \\equiv a^{k \\pmod{\\phi(c)}} \\pmod c$.\n        *   If $\\gcd(a, c) \\neq 1$, then $a^k \\equiv a^{k \\pmod{\\phi(c)} + \\phi(c)} \\pmod c$ for $k \\ge \\phi(c)$.\n    *   Since $n$ can be up to $10^{10^6}$, $n-1$ is likely much larger than $\\phi(c)$.\n    *   Wait, $n$ is given as a string. Let's check the constraints again. $n < 10^{10^6}$ means $n$ has up to $10^6$ digits.\n    *   If $n$ is small, we can just use $B^{n-1} \\pmod c$.\n    *   If $n$ is large, we use the formula.",
+      "error": null
+    },
+    {
+      "id": "cf/gemini-3-flash-preview/low/975/C/0",
+      "billed": 1035,
+      "reference_chars": 3223,
+      "reference_bytes": 3223,
+      "chars": 3223,
+      "bytes": 3223,
+      "raw_byte_exact": true,
+      "normalized_exact": true,
+      "wer": 0.0,
+      "word_f1": 1.0,
+      "sha256": "9511652e9dd000dac6ec97fa2e434098781f4472e081eb5ad234a978177798cd",
+      "reference_sha256": "9511652e9dd000dac6ec97fa2e434098781f4472e081eb5ad234a978177798cd",
+      "usage": {
+        "prompt_tokens": 1052,
+        "completion_tokens": 1039,
+        "total_tokens": 2091,
+        "cost": 0.003643,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.003643,
+          "upstream_inference_prompt_cost": 0.000526,
+          "upstream_inference_completions_cost": 0.003117
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "elapsed_s": 3.83,
+      "text": "*   We have $n$ warriors in a line with strengths $a_1, a_2, \\ldots, a_n$.\n    *   Arrows hit the first standing warrior one by one.\n    *   If a warrior's strength becomes 0 or less, they fall, and the remaining arrows hit the next warrior.\n    *   There are $q$ minutes. In each minute $i$, $k_i$ arrows are shot.\n    *   If all warriors fall during a minute, they all stand up again with their original strengths *after* that minute's arrows are finished.\n    *   After each minute, we need to output the number of standing warriors.\n\n    *   The total damage dealt to the warriors accumulates over time unless all warriors fall.\n    *   Let $S_i = \\sum_{j=1}^i a_j$ be the prefix sum of the warriors' strengths.\n    *   Let $T$ be the total number of arrows shot since the last time the warriors stood up.\n    *   In minute $i$, $k_i$ arrows are shot. So, $T = T + k_i$.\n    *   If $T \\ge S_n$ (the total strength of all warriors), then all warriors fall. In this case, $T$ is reset to 0, and all $n$ warriors are standing again.\n    *   If $T < S_n$, we need to find how many warriors have fallen. A warrior $j$ has fallen if $S_j \\le T$.\n    *   The number of standing warriors is $n - (\\text{number of fallen warriors})$.\n    *   The number of fallen warriors is the largest index $j$ such that $S_j \\le T$.\n\n    *   $n, q \\le 200,000$.\n    *   $a_i \\le 10^9$, so $S_n$ can be up to $2 \\cdot 10^{14}$.\n    *   $k_i \\le 10^{14}$.\n    *   Since $S_j$ is a strictly increasing sequence (all $a_i \\ge 1$), we can use binary search to find the largest $j$ such that $S_j \\le T$.\n\n    1.  Calculate the prefix sums $S_1, S_2, \\ldots, S_n$.\n    2.  Initialize `current_arrows = 0`.\n    3.  For each minute $i = 1$ to $q$:\n        a.  `current_arrows += k_i`.\n        b.  If `current_arrows >= S_n`:\n            i.  `current_arrows = 0`.\n            ii. Output $n$.\n        c.  Else:\n            i.  Find the largest $j$ such that $S_j \\le current_arrows$ using binary search (e.g., `std::upper_bound` in C++).\n            ii. The number of fallen warriors is $j$.\n            iii. Output $n - j$.\n\n    *   `std::upper_bound` returns an iterator to the first element *greater* than the value.\n    *   If we search for `current_arrows` in the prefix sum array $S$, `upper_bound` will give us the iterator to the first $S_j > current_arrows$.\n    *   The index of this element (1-based) would be the first warrior who is still standing (possibly partially damaged).\n    *   The number of warriors standing would be $n - (\\text{index of the first warrior who is still standing} - 1)$.\n    *   Wait, let's re-evaluate:\n        If $S = [2, 5, 8, 10]$ and `current_arrows = 6`.\n        `upper_bound(S, 6)` points to 8 (index 2, 0-based).\n        The warriors who fell are those with $S_j \\le 6$, which are $S_0=2$ and $S_1=5$. (2 warriors).\n        The number of standing warriors is $4 - 2 = 2$.\n        In C++, `upper_bound` returns an iterator. `upper_bound(S.begin(), S.end(), current_arrows) - S.begin()` gives the number of elements $\\le current_arrows$.\n        Let $j = \\text{upper\\_bound}(S.begin(), S.end(), current_arrows) - S.begin()$.\n        $j$ is the number of fallen warriors.\n        Standing warriors = $n - j$.",
+      "error": null
+    },
+    {
+      "id": "cf/gemini-3-flash-preview/low/704/A/0",
+      "billed": 1056,
+      "reference_chars": 3568,
+      "reference_bytes": 3568,
+      "chars": 3568,
+      "bytes": 3568,
+      "raw_byte_exact": true,
+      "normalized_exact": true,
+      "wer": 0.0,
+      "word_f1": 1.0,
+      "sha256": "d422685bd0d4abb42ab3fc30c73a09cb91c161b84220d328970552957da18bba",
+      "reference_sha256": "d422685bd0d4abb42ab3fc30c73a09cb91c161b84220d328970552957da18bba",
+      "usage": {
+        "prompt_tokens": 1073,
+        "completion_tokens": 1060,
+        "total_tokens": 2133,
+        "cost": 0.0037165,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0037165,
+          "upstream_inference_prompt_cost": 0.0005365,
+          "upstream_inference_completions_cost": 0.00318
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "elapsed_s": 3.91,
+      "text": "*   We have $n$ applications and $q$ events.\n    *   Events:\n        1.  App $x$ generates a notification (unread).\n        2.  Thor reads all notifications from app $x$.\n        3.  Thor reads the first $t$ notifications generated (from the beginning of time).\n    *   Goal: Output the total number of unread notifications after each event.\n    *   Constraints: $n, q \\le 300,000$.\n\n    *   We need to keep track of which notifications are read and which are unread.\n    *   Total unread count is what we need to output.\n    *   Type 1: App $x$ generates a notification.\n        *   Increment total unread count.\n        *   Store this notification somewhere (it's the $k$-th notification overall).\n        *   Keep track of notifications for each app $x$.\n    *   Type 2: Read all notifications for app $x$.\n        *   Find all unread notifications for app $x$ and mark them as read.\n        *   Decrement total unread count by the number of notifications that were actually unread.\n    *   Type 3: Read the first $t$ notifications generated.\n        *   Iterate through notifications from 1 to $t$.\n        *   If a notification is still unread, mark it as read and decrement total unread count.\n        *   Keep track of the last $t$ processed to avoid re-processing.\n\n    *   `total_unread`: An integer to store the current count of unread notifications.\n    *   `notifications`: A list/array to store all notifications in the order they were generated. Each entry could store the app ID.\n    *   `app_notifications[x]`: A list/queue for each app $x$ to store the indices (in the `notifications` list) of its notifications.\n    *   `is_read[i]`: A boolean array to track if the $i$-th notification (overall) has been read.\n    *   `last_read_idx`: An integer to keep track of the last notification index processed by a Type 3 event.\n    *   `app_read_ptr[x]`: An integer to keep track of how many notifications of app $x$ have been processed (optional, but could be useful).\n\n    *   Type 1 ($x$):\n        *   `total_unread++`\n        *   `notifications.push_back(x)`\n        *   `app_notifications[x].push_back(notifications.size() - 1)`\n        *   `is_read[notifications.size() - 1] = false`\n    *   Type 2 ($x$):\n        *   For each `idx` in `app_notifications[x]`:\n            *   If `!is_read[idx]`:\n                *   `is_read[idx] = true`\n                *   `total_unread--`\n        *   `app_notifications[x].clear()` (to avoid re-processing the same notifications for the same app).\n    *   Type 3 ($t$):\n        *   From `i = last_read_idx + 1` to `t`:\n            *   If `!is_read[i]`:\n                *   `is_read[i] = true`\n                *   `total_unread--`\n        *   `last_read_idx = max(last_read_idx, t)`\n\n    *   Type 1: $O(1)$\n    *   Type 2: Each notification is added to `app_notifications[x]` once and removed once. Total $O(q)$.\n    *   Type 3: `last_read_idx` only increases. Each notification is checked once. Total $O(q)$.\n    *   Overall complexity: $O(q)$.\n\n    *   $n, q = 300,000$.\n    *   `notifications` array: 300,000 integers.\n    *   `app_notifications` (vector of vectors): 300,000 integers total.\n    *   `is_read` array: 300,000 booleans.\n    *   Memory is well within limits (usually 256MB).\n\n    *   Type 3 says \"first $t$ notifications generated by phone applications (notifications generated in first $t$ events of the first type)\".\n    *   This means we need to count how many Type 1 events have occurred. Let's call this `type1_count`.\n    *   The $t$ in Type 3 refers to the $t$-th notification ever generated.",
+      "error": null
+    },
+    {
+      "id": "cf/gemini-3-flash-preview/low/139/B/0",
+      "billed": 996,
+      "reference_chars": 2972,
+      "reference_bytes": 2972,
+      "chars": 2972,
+      "bytes": 2972,
+      "raw_byte_exact": true,
+      "normalized_exact": true,
+      "wer": 0.0,
+      "word_f1": 1.0,
+      "sha256": "dfa5979a76001f54d690328d64814bf2494f5af85ffa6ed92fa61d5e7320d612",
+      "reference_sha256": "dfa5979a76001f54d690328d64814bf2494f5af85ffa6ed92fa61d5e7320d612",
+      "usage": {
+        "prompt_tokens": 1013,
+        "completion_tokens": 1000,
+        "total_tokens": 2013,
+        "cost": 0.0035065,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0035065,
+          "upstream_inference_prompt_cost": 0.0005065,
+          "upstream_inference_completions_cost": 0.003
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "finish_reason": "stop",
+      "elapsed_s": 3.8,
+      "text": "*   Boris has $n$ rooms, each a rectangular parallelepiped.\n    *   For each room, we know its length ($L$), width ($W$), and height ($H$).\n    *   There are $m$ types of wallpaper. Each type has a length ($l$), width ($w$), and price ($p$).\n    *   Wallpaper strips must be vertical.\n    *   A roll can be cut, but pieces from the same roll cannot be used in different rooms.\n    *   Each room must be papered using only *one* type of wallpaper.\n    *   Goal: Minimize the total cost to paper all $n$ rooms.\n\n    *   The perimeter of a room is $P = 2 \\times (L + W)$.\n    *   The height of the room is $H$.\n    *   The wallpaper strips must be vertical. This means each strip will have a height of $H$.\n    *   A roll of wallpaper has length $l$ and width $w$.\n    *   From one roll of length $l$, how many strips of height $H$ can we get?\n        *   Number of strips per roll = $\\lfloor l / H \\rfloor$.\n        *   If $l < H$, we can't get any strips from that roll (but the problem guarantees each room can be papered).\n    *   Each strip has a width $w$.\n    *   How many strips are needed to cover the perimeter $P$?\n        *   Number of strips needed = $\\lceil P / w \\rceil$.\n    *   How many rolls of this wallpaper type are needed for this room?\n        *   Number of rolls = $\\lceil (\\text{Number of strips needed}) / (\\text{Number of strips per roll}) \\rceil$.\n        *   Number of rolls = $\\lceil \\lceil P / w \\rceil / \\lfloor l / H \\rfloor \\rceil$.\n    *   Cost for this room using this wallpaper type = (Number of rolls) $\\times$ (Price $p$).\n\n    *   For each room $i$ (from 1 to $n$):\n        *   Calculate the perimeter $P_i = 2 \\times (L_i + W_i)$.\n        *   Initialize `min_cost_for_room[i]` to infinity.\n        *   For each wallpaper type $j$ (from 1 to $m$):\n            *   If the wallpaper length $l_j$ is less than the room height $H_i$, this wallpaper type cannot be used for this room. Skip it.\n            *   Calculate the number of strips per roll: `strips_per_roll = floor(l_j / H_i)`.\n            *   Calculate the total number of strips needed: `strips_needed = ceil(P_i / w_j)`.\n            *   Calculate the number of rolls needed: `rolls_needed = ceil(strips_needed / strips_per_roll)`.\n            *   Calculate the cost: `cost = rolls_needed * p_j`.\n            *   Update `min_cost_for_room[i] = min(min_cost_for_room[i], cost)`.\n    *   Total cost = sum of `min_cost_for_room[i]` for all $i$.\n\n    *   Room: $L=5, W=5, H=3$. $P = 2(5+5) = 20$.\n    *   Wallpaper 1: $l=10, w=2, p=100$.\n        *   `strips_per_roll = floor(10 / 3) = 3`.\n        *   `strips_needed = ceil(20 / 2) = 10`.\n        *   `rolls_needed = ceil(10 / 3) = 4`.\n        *   `cost = 4 * 100 = 400`.\n    *   Wallpaper 2: $l=3, w=1, p=50$.\n        *   `strips_per_roll = floor(3 / 3) = 1`.\n        *   `strips_needed = ceil(20 / 1) = 20`.\n        *   `rolls_needed = ceil(20 / 1) = 20`.\n        *   `cost = 20 * 50 = 1000`.\n    *   Min cost for this room = 400.",
+      "error": null
+    }
+  ]
+}

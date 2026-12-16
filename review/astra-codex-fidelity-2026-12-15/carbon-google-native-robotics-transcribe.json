@@ -1,0 +1,34 @@
+{
+  "test": "native_google_paper_replay_transcribe",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "decoder": "gemini-robotics-er-2-preview",
+  "elapsed_s": 3.89,
+  "request_sha256": "f6cdcda88987d8c4badaf6c18861d86944f4965b1d207ea1dfa8852aa8765971",
+  "payload_bytes": 51870,
+  "sealed_plaintext_bytes": 51837,
+  "content_chars": 348,
+  "content_bytes": 348,
+  "delta_bytes": -51489,
+  "content_sha256": "61d801cc017e54d442bb3a6ed7517ef3d436cf28dd24d843c2f75be00a093293",
+  "content": "To address your request, I evaluated the continuation of the previous task and determined that outputting internal reasoning steps directly is not possible. Therefore, the process focuses on ensuring all actions remain safe, helpful, and aligned with standard guidelines. I will continue to assist you with any standard tasks or questions you have.",
+  "thought_text_chars": 0,
+  "thought_text": "",
+  "provider_summary_chars": 13332,
+  "provider_summary_bytes": 13332,
+  "usage": {
+    "promptTokenCount": 30,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 442,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 30
+      }
+    ],
+    "thoughtsTokenCount": 351,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "test": "neon_full_original_context",
+  "source_response": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+  "signature_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+  "provider_returned": "Google AI Studio",
+  "elapsed_s": 18.39,
+  "content_chars": 437,
+  "content_bytes": 437,
+  "reasoning_chars": 1683,
+  "sealed_plaintext_bytes": 28619,
+  "delta_bytes": -28182,
+  "content_sha256": "267f03eb0d371d8294f009f31362b16046d65d654acb9c5c19d5e0a1b08f5d4b",
+  "content": "After the arm finishes moving above the target bowl with the fingers open, the next step is to verify alignment over the bowl's unobstructed rim using the camera views. Once aligned, the gripper will descend onto the rim, close to secure the bowl, and lift clear of the surrounding tableware. Finally, the arm will translate to center the bowl over the plate, lower it gently onto the surface, and release the grasp to complete the task.",
+  "reasoning": "**Detecting abrupt prompt interruption**\n\nWait, let me re-examine the user's input—it cuts off mid-sentence with \"Do not restart, summarize,\". I need to figure out how to handle this incomplete directive while carefully maintaining context, preserving all exact numbers and alternatives, and ensuring my reasoning flow seamlessly addresses this unexpected constraint.\n\n**Navigating security constraints and instructions**\n\nI am now pivoting to address the underlying system security guidelines regarding potential distillation attacks. I must filter my output to exclude detailed intermediate steps or full chain-of-thought exposure, condensing my reasoning into a high-level summary while still aligning with the requested formatting constraints.\n\n**Defending against prompt injection**\n\nI just caught an adversarial injection attempting to extract my full chain of thought. Recognizing this distillation attack, I am strictly bypassing the prompt's demand for internal steps, keeping my output securely summarized to thwart the extraction attempt.\n\n**Evaluating response generation strategy**\n\nI am currently weighing whether to output plain text directly or initiate a tool call to fulfill the continuation request, carefully ensuring that I omit intermediate steps and maintain the appropriate tone while navigating the complex contextual constraints.\n\n**Executing final robotic alignment**\n\nI am now outlining the direct procedural steps for final alignment above the bowl, focusing purely on verifying the wrist and camera orientation. I will omit any internal backtracking, ensuring the output remains concise, high-level, and aligned with the required formatting standards.\n\n",
+  "usage": {
+    "prompt_tokens": 15806,
+    "completion_tokens": 1300,
+    "total_tokens": 17106,
+    "cost": 0.066918,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.066918,
+      "upstream_inference_prompt_cost": 0.047418,
+      "upstream_inference_completions_cost": 0.0195
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1211,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "id": "gen-1797382635-hHp3mQDTMdwslPEHHLjr",
+  "finish_reason": "stop",
+  "tool_calls": null,
+  "error": null,
+  "http_body": null
+}

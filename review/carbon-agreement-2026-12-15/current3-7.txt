@@ -1,0 +1,98 @@
+CASE 24
+WORKSHEET
+Synchronized sensor data at capture_time = 444.422 s confirm eef_position = [0.0656, 0.2427, 1.0480] m, eef_quaternion_xyzw = [-0.6953, -0.7186, 0.0056, 0.0096], and gripper_position = [0.00187, -0.00186] m (3.72 mm clamped wall thickness), verifying zero grasp slip during the 120 mm lift and 290 mm horizontal transit. Both cameras show the target bowl suspended level above the red-striped plate while the adjacent small ramekin remains undisturbed behind it.
+
+In the 512x512 wrist view from camera altitude Z_cam ≈ 1.145 m, the plate's outer circular edge touches u_left = 238 (at v = 324) and v_top = 222 (at u = 340), establishing plate center (u_plate, v_plate) = (340, 324) and radius = 102 px. Dividing nominal 72.5 mm plate radius by 102 px gives 0.711 mm/px (depth z_c = 0.237 m, placing Z_plate ≈ 0.908 m). Using our Turn 3 calibrated camera-to-grip_site ray offset, v_plate = 324 maps to X_plate - X_eef = -1.5 mm while the held bowl center lies at X_bowl - X_eef = -1.6 mm (ΔX = +0.1 mm ≈ 0 mm). Along Y, u_plate = 340 maps to Y_plate = Y_eef - 57.2 mm whereas the held bowl center (outer +Y lip at u = 246 minus 57.4 mm bowl radius) lies at Y_bowl = Y_eef - 53.3 mm, requiring ΔY = -3.9 to -5.0 mm (-0.005 m) for exact concentricity, consistent with agentview after correcting for 11% elevation magnification.
+
+When the bowl sat on the wooden tabletop (Z_table ≈ 0.898 m), grip_site measured Z = 0.9274 m; adding ~8.5 mm for the porcelain plate center thickness places light touchdown grip_site height at Z = 0.9360 m (ΔZ = 0.9360 - 1.0480 = -0.1120 m). At Z_eef = 0.9360 m, the finger bottom tips remain at Z_tip ≈ 0.927 m—roughly 19 mm above the plate surface—avoiding finger-to-plate collision. We therefore command translation_m = [0.0, -0.005, -0.112] m ([0, -5, -112] mm), rotation_vector_rad = [0.0, 0.0, 0.0], gripper = "hold", and duration_s = 1.2 s, predicting hand_delta_mm = [0, -5, -112], bowl_delta_mm = [0, -5, -112], and plate_contact = true.
+
+A concrete alternative at the same 1.2 s duration and zero rotation is [0, -5, -112] mm with gripper "open". Because apply_end_effector_delta triggers finger opening at command initiation rather than trajectory completion, choosing "open" would release the 3.7 mm wall near Z_eef ≈ 1.03–1.04 m, dropping the bowl >100 mm onto the hard porcelain surface where asymmetric bounce could deflect it off-center (alternative_bowl_delta_mm = [3, -12, -112]).
+
+Once this gentle placement descent finishes, we will execute a stationary [0.0, 0.0, 0.0] m command with gripper = "open" so the fingers retract cleanly away from the supported bowl wall without imparting lateral disturbance, then raise the empty gripper +0.100 m vertically and capture verification images before calling finish.
+
+PASSAGE
+**Verify stable bowl grasp**
+
+I am thrilled to see the bowl is now rock-solid and level, tightly secured with extreme precision right above the target plate as I evaluate the millimeter-thin wall alignment.
+
+**Calculate precise plate center**
+
+I am now calculating the exact spatial offset by analyzing the wrist camera feed, confirming the plate edges are precisely located at pixel coordinates (340, 324) to establish a reliable pixel-to-millimeter scale for our final alignment steps.
+
+**Compute exact world coordinates**
+
+I am deriving the precise world spatial coordinates for both the bowl and plate centers, utilizing camera depth offsets and optical ray transformations to guarantee an exact alignment vector before executing the final placement.
+
+**Determine relative lateral alignment**
+
+I am now directly comparing the derived bowl and plate spatial coordinates, factoring in the exact millimeter scale and end-effector offsets. By evaluating the lateral distance between the held bowl center and the target plate center, I am determining the final horizontal displacement vector required for flawless placement.
+
+**Measure spatial offsets**
+
+I am analyzing the agentview and wrist camera feeds to quantify the lateral displacement, noting the held bowl center sits slightly right of the plate center by eighteen pixels, while translating these pixel differences into exact millimeter world coordinates for the final positional correction.
+
+**Apply empirical calibration data**
+
+I am leveraging our previous calibration metrics to map optical ray transformations accurately. By accounting for the current depth of 0.237 meters and applying the exact pixel-to-millimeter offset, I find the plate center sits a mere 1.5 millimeters from the end-effector. I am now double-checking the held bowl's precise $X$-coordinate position.
+
+**Examine wrist camera bowl radius**
+
+I am scrutinizing the wrist camera feed relative to the end-effector coordinate. By tracking the topmost yellow rim at pixel 230 and computing a local scale of 0.261 millimeters per pixel, I am verifying the bowl's 220-pixel radius to refine our precise spatial center calculations.
+
+**Contrast alignment coordinate differences**
+
+I am comparing the X-coordinates of the bowl and plate relative to the end-effector, finding an astonishing 0.1 millimeter alignment match. Cross-referencing the agentview feed confirms the bowl hovers precisely 113 millimeters above the plate, validating our vertical and lateral positioning with extreme sub-millimeter accuracy.
+
+**Resolve minor spatial discrepancy**
+
+I am thrilled to discover our vertical alignment is practically perfection, matching the predicted bowl center at 304 pixels with the measured 305 pixels. This confirms a mere seven millimeter offset in $Y$ and zero error in $X$, prompting me to compute the exact descent vector for touchdown.
+
+**Evaluate plate and bowl dimensions**
+
+I am closely inspecting the plate profile and bowl bottom geometry, noting the shallow porcelain saucer's base rests slightly above the table while the narrow bowl base fits snugly within its inner circle, allowing me to precisely gauge the vertical drop from the bowl rim to the plate center.
+
+**Investigate conflicting pixel measurements**
+
+I am scrutinizing the agentview pixel coordinates, puzzled by a discrepancy where the vertical gap between the bowl bottom and plate center measures only 36 to 42 pixels rather than the expected 64. I am actively analyzing potential perspective shifts and $X$-axis offsets to reconcile this unexpected distance before proceeding.
+
+**Dissect forward bowl displacement**
+
+I am analyzing the coordinate discrepancy by calculating that the bowl's bottom rests further forward along the X-axis than the plate center, explaining why its pixel position sits lower in the image frame and proving our spatial geometry is sound.
+
+**Inspect wrist camera perspective**
+
+I am examining the wrist camera feed to track the red-striped plate and held bowl, noting the bowl sits much closer at 0.087 meters compared to the plate at 0.237 meters, while accounting for the camera's physical offset ahead of the fingers to refine our positioning calculations.
+
+**Trace agentview pixel grid**
+
+I am analyzing the agentview grid coordinates from the top down, noting the rear table edge sits at pixel 175 and the ramekin spans 240 to 280. By pinpointing the back yellow rim of the held bowl near pixel 282, I am accurately mapping its spatial position relative to the table elements.
+
+**Calculate exact vertical separation**
+
+I am calculating the precise vertical pixel gap between the bowl's bottom curve at 334 and the plate center at 376. Factoring in the bowl's bottom radius, I find a 54-pixel separation, which aligns perfectly with our current end-effector height of 1.048 meters hovering above the table.
+
+**Validate agentview camera angle**
+
+I am finally reconciling all geometric cues by calculating our agentview camera angle at 48.6 degrees from the plate ellipse dimensions. This yields a precise vertical scale of 2.25 millimeters per pixel, perfectly matching our 51-pixel calculated gap to the 54-pixel measured gap and confirming zero lateral offset.
+
+**Synthesize wrist camera data**
+
+I am integrating the wrist camera measurements by analyzing the outer yellow lip at pixel 246 and applying our 0.261 millimeter per pixel scale. By subtracting the bowl's outer radius, I pinpoint its exact spatial center at $Y_{\text{eef}}$ minus 53.3 millimeters, ensuring complete alignment harmony with our plate coordinates.
+
+**Compute final descent vector**
+
+I am finalizing the descent strategy by factoring in our exact 120.6 millimeter current height and porcelain thickness. By calculating a precise drop of negative 110 millimeters, I am locking in the final touchdown vector to place the bowl smoothly onto the target plate.
+
+**Execute gentle bowl release**
+
+I am lowering the end-effector height to precisely 0.938 meters, hovering the bowl just millimeters above the plate center with zero lateral offset. By confirming our finger tips maintain ample clearance over the plate's raised outer rim, I am locking in this final position to execute a smooth, torque-free release.
+
+**Open gripper for release**
+
+I am preparing the final actuation sequence, setting the time budget and verifying the descent parameters so I can smoothly open the gripper and release the bowl cleanly onto the center of the target plate during this turn.
+
+**Fine tune touchdown height**
+
+I am micro-adjusting the descent vector, setting the final end-effector height to 0.936 meters to account for the slight cantilever tilt and the plate's thickness. This precise two-millimeter downward shift guarantees the bowl bottom makes light, perfect contact with the porcelain without over-compressing or shifting.
+
+

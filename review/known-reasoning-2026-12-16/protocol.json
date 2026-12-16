@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "model": "Qwen3-1.7B-Q8_0",
+  "sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+  "seeds": {
+    "reference": 18631,
+    "blind": 49627,
+    "prefix": 49627,
+    "repeat": 18631
+  },
+  "sampler": {
+    "temperature": 0.6,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0,
+    "n_predict": 3072,
+    "cache_prompt": false,
+    "return_tokens": true,
+    "stream": false
+  },
+  "prefix_ids_including_marker": 160,
+  "markers": [
+    151667,
+    151668
+  ],
+  "system": "Solve the robot alignment problem. Give your answer in the requested format.",
+  "prompt": "A gripper starts at x = {x} mm. Its target is x = {t} mm. Command A changes x by {a:+d} mm and B changes x by {b:+d} mm. Exactly one command must be executed. Choose the command that minimizes absolute distance to the target. Give the command letter and both absolute errors in mm. Use this final answer format: choice=<letter>, A=<error>, B=<error>.",
+  "columns": [
+    "x",
+    "t",
+    "a",
+    "b"
+  ],
+  "cases": [
+    [
+      142,
+      199,
+      44,
+      62
+    ],
+    [
+      266,
+      188,
+      -82,
+      -51
+    ],
+    [
+      385,
+      429,
+      61,
+      37
+    ],
+    [
+      440,
+      387,
+      -44,
+      -68
+    ],
+    [
+      185,
+      248,
+      51,
+      84
+    ],
+    [
+      313,
+      269,
+      -63,
+      -38
+    ],
+    [
+      522,
+      598,
+      84,
+      51
+    ],
+    [
+      630,
+      555,
+      -58,
+      -87
+    ]
+  ],
+  "primary": "Generate blind first, then independent reference. Exact UTF-8 bytes, exact sampled ID sequences, Levenshtein edits per reference ID and per case-sensitive whitespace word. Full public trace between model delimiters. No post-selection or count targets. Retain failures and censored rows, report observed spans separately from full equality.",
+  "secondary": "Repeat the first reference seed once to test capture. Separately continue each visible prefix (160 IDs including opening marker), compare only the unseen suffix. Compare both to a common suffix for paired analysis. No reference answer in any prompt. On all eight cases check final choice and two errors against arithmetic. Score numeric mentions of the two distinct absolute errors in reasoning. Audit explicit rejection of the losing option in visible reasoning separately, with evidence positions. An implied preference or number alone is insufficient."
+}

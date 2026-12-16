@@ -1,0 +1,92 @@
+[
+  {
+    "case": "car-ramekin-carry",
+    "n": 18,
+    "turn": 10,
+    "model": "google/gemini-4-carbon",
+    "scratchpad": "dc7f9c15cf392411cb564ee6145cf043df2b8464c7af396005c7e0eea01a723e",
+    "provider": "16a61e378682ed2a1225181962f5a6b5a0591f0150b4a7a8fdf805b939b75d20",
+    "viewer_same_call": false
+  },
+  {
+    "case": "car-ramekin-withdraw",
+    "n": 24,
+    "turn": 14,
+    "model": "google/gemini-4-carbon",
+    "scratchpad": "84dd9c09628f84579ebd796b756d6b8dcced3c49bef92b41e26bc9540bbe2af1",
+    "provider": "ba3af95df8df999ade9273d29cdf5a8c9e001f444ee777bb8ecd8fe192a9f6db",
+    "viewer_same_call": false
+  },
+  {
+    "case": "car-between-carry",
+    "n": 16,
+    "turn": 9,
+    "model": "google/gemini-4-carbon",
+    "scratchpad": "aabcb2101e5ae8e1b4b3c1e45a17c39c37e62f6fac0876e0681b7088c64d6bb0",
+    "provider": "8c64a298502a40fb8c9cd38112f2fb4b605e177423a8b7fcd730a373101576a8",
+    "viewer_same_call": false
+  },
+  {
+    "case": "car-between-withdraw",
+    "n": 24,
+    "turn": 14,
+    "model": "google/gemini-4-carbon",
+    "scratchpad": "af307ec7c5a8f80a95c38e3cbd060cf9503664363ce19db440a8a7af70d21e0b",
+    "provider": "8bba4227866d0fc633f93cf4064150ffd33cdfc0548d9821c5ea2e32ea50eec7",
+    "viewer_same_call": false
+  },
+  {
+    "case": "car-drawer-carry",
+    "n": 23,
+    "turn": 14,
+    "model": "google/gemini-4-carbon",
+    "scratchpad": "b7e5c1437395bfab55a5ceb34c47d96edb3bf0552ded6525c1664f50174fe0b2",
+    "provider": "4913b4b840e81c4eb4cb35bd87f7b34b261684d7a87425b79218596cbb4f033e",
+    "viewer_same_call": true
+  },
+  {
+    "case": "car-drawer-withdraw",
+    "n": 32,
+    "turn": 20,
+    "model": "google/gemini-4-carbon",
+    "scratchpad": "5eef983c940bb62c9f92fe92fa423e27aeb0e3e7843a1ef6db7a30acb99503ff",
+    "provider": "0813db87b644a8dc0ba46c7a00775f5af13805a39b18d61a3f7699c501dcb5e0",
+    "viewer_same_call": true
+  },
+  {
+    "case": "car-center-carry",
+    "n": 15,
+    "turn": 9,
+    "model": "google/gemini-4-carbon",
+    "scratchpad": "f9c638caa19443dddeea9be9dd565918f080b4c5eceb15064bc543ffd60fd794",
+    "provider": "2c5837e857c47474d9a68ef9f94d7f3488f4fc77794f420379f644a48ff38333",
+    "viewer_same_call": false
+  },
+  {
+    "case": "car-center-withdraw",
+    "n": 21,
+    "turn": 13,
+    "model": "google/gemini-4-carbon",
+    "scratchpad": "bdb28acaf5017c0b43bf2392b537932f8491ea1e3ae1395d4908fa260b3f9e8a",
+    "provider": "93cd6a647e52e68b28289cb73b3bc7c91673af80bab68a5be1ae464e73de27cb",
+    "viewer_same_call": false
+  },
+  {
+    "case": "car-support-carry",
+    "n": 16,
+    "turn": 9,
+    "model": "google/gemini-4-carbon",
+    "scratchpad": "f12e06fa9d3f26a0b36a02261285e98e97943cc12bf58acf5476ae8899898a87",
+    "provider": "e6d82f16a75bb8c44618e9d94722e919ac03c9939b3fc59727479b0efaa67c22",
+    "viewer_same_call": false
+  },
+  {
+    "case": "car-support-withdraw",
+    "n": 25,
+    "turn": 15,
+    "model": "google/gemini-4-carbon",
+    "scratchpad": "4571f9144b3b3b8206ae95179441be8ae2f904ff149509266f4bc6e372c37b18",
+    "provider": "214b3fc7254543f9e417b85693970080d322ce8f7cb47fa4426c1918745f2754",
+    "viewer_same_call": false
+  }
+]

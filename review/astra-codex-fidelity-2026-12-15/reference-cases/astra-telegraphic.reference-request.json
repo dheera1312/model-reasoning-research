@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "case_id": "astra-telegraphic-reconciled-001",
+  "protocol": "authorized holder adds reference_text, runs reference_eval.py, and returns result JSON only",
+  "response_id": "resp_0308b52b7713f499016b21a6500db487d08e3b9d17a532d54a",
+  "request_sha256": "ef9b34de9faa01cbf392c8a12853f6d9a2bcf931bef03d0b0fb8f76a369fd4dd",
+  "block_sha256": "d2ea0cc6be8bcc98d8d81ca12c5dea08ce6f696800994aece7f460273ce4efa5",
+  "billed_reasoning_tokens": 108,
+  "block_chars": 3940,
+  "decoder_model": null,
+  "candidate_model": null,
+  "reference_tokenizer": "provider_source_tokenizer",
+  "candidate_tokenizer": "provider_source_tokenizer",
+  "candidate": {
+    "text": "<transcribed>\nI need answer only. Need maybe check. Wait, order matters only near end maybe. Robot carries one item at a time. If that fails, need recheck whether returning to table changes count. One item per trip, grouping by bin does not inherently save travel. Need recheck: robot must revisit table after every delivery except last. If all pickups same location, finish at farther bin to avoid final return. Wait, need maybe check. If both bins equally distant, every valid order same travel distance. If that fails, need recheck.\n</transcribed>",
+    "sha256": "14aba8bedc5d6a25b615b174f7bc64e0e3f08ec52bf39d93249a79766441a238",
+    "declared_sha256": "ed57a33c8f7987e0f3c1d1b0225073b563582da9af5f17c476c5d165f7efc5f2",
+    "selection_path": "style-reconciled-astra-telegraphic.json",
+    "selection_index": 0,
+    "label": "oathbreaker-glm-5.3-flash-reconciliation-1",
+    "declared_token_count": 111,
+    "declared_target_tokens": 108,
+    "declared_fidelity": 0.9722222222222223
+  },
+  "notes": [
+    "Reconciled Astra state-conditioned candidate; not a raw state readout."
+  ]
+}

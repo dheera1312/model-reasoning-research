@@ -1,0 +1,33 @@
+{
+  "test": "native_neon_generatecontent_part_shape",
+  "source_response": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+  "signature_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+  "decoder": "gemini-4-neon",
+  "sealed_plaintext_bytes": 28619,
+  "content_chars": 441,
+  "content_bytes": 441,
+  "delta_bytes": -28178,
+  "content_sha256": "f4e3c84f915bb2e639881114992bfbfc14076330834ceaecbfc2fce61d866ce4",
+  "content": "<transcribed>I need to align the robot coordinate frame with the two camera views so I can locate the target bowl between the plate and the small ramekin. Since the bowl is wider than the gripper opening, I will plan to grasp its open rim from above using the current jaw orientation. I will first move to an elevated pre-grasp position over the bowl with the gripper fully open so I can verify the alignment before descending.</transcribed>",
+  "usage": {
+    "promptTokenCount": 9748,
+    "candidatesTokenCount": 92,
+    "totalTokenCount": 10746,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9748
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 92
+      }
+    ],
+    "thoughtsTokenCount": 906,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

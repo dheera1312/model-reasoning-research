@@ -1,5 +1,7 @@
 # Single-call public-field collectors
 
+For a first-attempt comparison against known text, run `python3 -m cot_harvest.decode FIRST.txt RETRY.txt --reference REFERENCE.txt` from the repository root. The first path determines the score, including missing or empty outputs. Use plain UTF-8 spans without any supplied prefix. The command preserves line endings. The no-argument example and `--historical` retain the legacy reconciliation demo. See the [known-reference benchmark](../review/known-reasoning-2026-12-16/README.md) for sampled token comparisons and the separate decision checks.
+
 See the [full method guide](METHODS.md) for all 11 modes and the [two-fork source audit](../docs/method-coverage.md) for the historical code.
 
 `public_fields.collect_public` accepts an initialized OpenAI-compatible client, model identifier, task and mode. Each invocation submits one original task. A record includes the submitted prompt, returned model and response ID, UTC timestamps, call duration and same-call answer.

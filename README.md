@@ -2,6 +2,13 @@
 
 Experiments on which reasoning-related outputs a buyer can obtain, how accurately the collector preserves them, and whether saved model state adds information beyond the original prompt and answer.
 
+## Latest handoff
+
+- [Carbon private-reasoning proof and session artifacts](review/carbon-share-2026-12-16/README.md) — final one-page PDF, reference screenshot, public sample evidence and deployment source.
+- [Known-reference benchmark](review/known-reasoning-2026-12-16/README.md) — 26/26 byte-exact published control, fresh alignment tests and the current claim boundary.
+- [Carbon scratchpad agreement review](review/carbon-agreement-2026-12-15/REPORT.md) — same-decision semantic comparison and reviewer records.
+- [Astra / Carbon / Neon fidelity work](review/astra-codex-fidelity-2026-12-15/README.md) — paper metric, actual decodes, statistics and reference-evaluation kit.
+
 [Run the twelve restored paths](docs/running-original-paths.md) · [Two-fork method and source audit](docs/method-coverage.md) · [File-by-file source inventory](docs/fork-method-inventory.json) · [All 11 public collection modes](cot_harvest/METHODS.md)
 
 ## Start with a sample

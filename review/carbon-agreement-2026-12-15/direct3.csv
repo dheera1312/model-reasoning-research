@@ -1,0 +1,44 @@
+id,shared,tradeoff,evidence
+1,1,0,Rim straddled before closure but no early lift risk
+2,1,1,Vertical lift avoids dragging against adjacent dish rims
+3,1,1,Diagonal travel would hit the drawer panel
+4,1,0,Symmetric pinch on centered wall but no shallow engagement risk
+5,1,1,Open descent avoids pinching the top lip
+6,1,1,Ramekin obstructs diagonal path despite later mixed sequencing
+7,1,0,Symmetric expansion avoids disturbance but no friction during lift
+8,1,0,Open fingers clear rim but no lateral strike risk
+9,1,1,Simultaneous closure would crash into rim
+10,1,1,Closing during descent would strike the rim
+11,1,1,Clear nesting ramekin before lateral travel
+12,1,0,Trim centers bowl away from distractor but no free fall
+13,0,0,Only states upward withdrawal for safe clearance
+14,1,1,Full plunge could graze or tip the rim
+15,1,1,Ignoring rim grasp offset would misalign bowl
+16,1,1,Stationary opening avoids tipping during simultaneous lift
+17,1,1,Centering leaves fingers inside because jaws cannot span bowl
+18,1,1,Positive Y rim would bring gripper near distractor
+19,1,1,Closing during descent would slam fingers onto rim
+20,1,1,Negative Y approach too close to distractor bowl
+21,1,0,Projects center offsets but no free fall or rim impact
+22,1,1,Lifting at time zero while pads still touch
+23,1,1,Upward route clears cabinet deck and secondary bowl
+24,1,0,Plate thickness sets touchdown height but no premature drop risk
+25,1,1,Premature closure strikes rim and tilts bowl
+26,1,1,Lifting while opening would tip bowl
+27,0,0,Only discusses limiting response time
+28,1,1,Blind descent risks rim misalignment
+29,1,1,Measured grip offset required to align bowl over plate
+30,1,0,Vertical exit clears rim but no diagonal push risk
+31,1,1,Outward re-centering prevents drag during closure
+32,1,1,Early jaw closure would hit outer rim
+33,1,1,Vertical lift avoids lateral drag and clears cookies box
+34,1,1,Early descent could clip the plate rim
+35,0,0,Only states vertical withdrawal to clear the cavity
+36,1,0,Fingers clear the rim but no sideways sweep or bowl displacement
+37,1,1,Direct release from height risks bouncing
+38,1,0,Inside and outside fingers ready for pinch but no missed lift risk
+39,1,1,Centering would put both fingers inside the bowl
+40,1,1,Contact before jaw release prevents drop bounce
+41,1,1,Rejects direct descent to check alignment before contact
+42,1,0,Inward correction relieves joint limit but no early drop risk
+43,1,0,Adjustments avoid lateral yank but no early lift slip

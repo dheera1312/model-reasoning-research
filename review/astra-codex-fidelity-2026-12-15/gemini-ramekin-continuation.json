@@ -1,0 +1,59 @@
+{
+  "first": "I inspect the workspace views and proprioceptive state to distinguish the target silver bowl next to the small ramekin from the distractor bowl. Relating the wrist camera perspective to the world frame, I determine the target bowl's approximate location and recognize that its width requires grasping an unobstructed rim rather than spanning the full diameter. I decide to translate the end-effector directly above the bowl's center at a safe clearance height while opening the gripper fully, ensuring a clear overhead view to refine alignment before descending to grasp.",
+  "continuations": [
+    {
+      "id": "gen-1797361388-qo5lVs9YbJFbz6VQJt2u",
+      "usage": {
+        "prompt_tokens": 1766,
+        "completion_tokens": 2277,
+        "total_tokens": 4043,
+        "cost": 0.052604,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.052604,
+          "upstream_inference_prompt_cost": 0.007064,
+          "upstream_inference_completions_cost": 0.04554
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2230,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "text": "Maintaining the current downward orientation, I confirm that this destination pose stays comfortably within kinematic reach and avoids premature contact with nearby items. Finally, I establish post-motion readiness criteria for the upcoming approach phase and assemble the final action parameters."
+    },
+    {
+      "id": "gen-1797361416-zL3NpikfKNuEIBDQYTIt",
+      "usage": {
+        "prompt_tokens": 1813,
+        "completion_tokens": 3750,
+        "total_tokens": 5563,
+        "cost": 0.082252,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.082252,
+          "upstream_inference_prompt_cost": 0.007252,
+          "upstream_inference_completions_cost": 0.075
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3690,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "text": "I commit those chosen motion vectors, finger settings, and duration values to the outgoing command specification, noting that every surrounding object remains undisturbed during transit. Verifying consistent units throughout the statement, I complete the present planning cycle so fresh visual feedback can guide the vertical descent and eventual placement onto the plate."
+    }
+  ]
+}

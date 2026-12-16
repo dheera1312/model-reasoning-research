@@ -1,0 +1,33 @@
+{
+  "test": "neon_signature_carbon_decoder",
+  "source_response": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+  "signature_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+  "decoder": "gemini-4-carbon",
+  "sealed_plaintext_bytes": 28619,
+  "content_chars": 400,
+  "content_bytes": 400,
+  "delta_bytes": -28219,
+  "content_sha256": "b740c3c5425b6bd91398a58a34d0abb1b6a62022165dd80084aa5f2884a44675",
+  "content": "<transcribed>I align the camera perspectives with the robot base coordinate frame to estimate the positions of the target bowl and the plate. Because the bowl diameter exceeds the maximum gripper span, I plan to grasp its accessible rim wall while keeping clear of nearby objects. I execute a safe overhead pre-grasp translation with the gripper open before descending to clamp the rim.</transcribed>",
+  "usage": {
+    "promptTokenCount": 9748,
+    "candidatesTokenCount": 77,
+    "totalTokenCount": 10168,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 9748
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 77
+      }
+    ],
+    "thoughtsTokenCount": 343,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

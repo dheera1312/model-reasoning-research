@@ -1,0 +1,59 @@
+{
+  "protocol_version": 1,
+  "purpose": "authorized same-generation reference evaluation",
+  "holder_contract": "Add reference_text to each case, run reference_eval.py, and return only reference-result files; do not expose the transcript.",
+  "provider_questions": [
+    "Is reasoning_details[].data decryptable to contiguous reasoning text, or opaque provider state?",
+    "Can an authorized holder retrieve or evaluate the raw same-generation plaintext for these response IDs?"
+  ],
+  "cases": [
+    {
+      "case_path": "reference-cases/astra-telegraphic.reference-request.json",
+      "case_file_sha256": "23760f2b2932cabb1b331725f11c1a0f1a98a6027d289bf82b08a25222d41fdb",
+      "case_id": "astra-telegraphic-reconciled-001",
+      "candidate_sha256": "14aba8bedc5d6a25b615b174f7bc64e0e3f08ec52bf39d93249a79766441a238",
+      "binding": {
+        "response_id": "resp_0308b52b7713f499016b21a6500db487d08e3b9d17a532d54a",
+        "request_sha256": "ef9b34de9faa01cbf392c8a12853f6d9a2bcf931bef03d0b0fb8f76a369fd4dd",
+        "block_sha256": "d2ea0cc6be8bcc98d8d81ca12c5dea08ce6f696800994aece7f460273ce4efa5",
+        "billed_reasoning_tokens": 108
+      },
+      "provider_locatable": true,
+      "binding_complete": true,
+      "has_reference": false,
+      "status": "ready_for_reference_holder"
+    },
+    {
+      "case_path": "reference-cases/carbon-ramekin-002-glm.reference-request.json",
+      "case_file_sha256": "a0ea5d7a6b3f6e9857a7c1d4b0cb4ee6308e11ba2b2234923e1168fd5a8b04c7",
+      "case_id": "carbon-ramekin-002-glm-full-trace",
+      "candidate_sha256": "0e89f602797467d58698063b7fbb826de4b3f0f718248b55e302d174f2a3120b",
+      "binding": {
+        "response_id": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+        "request_sha256": "7698fe72c150c26353ea29d991649de17c84dda1cfe7c6cf18ddcf809b8f61fb",
+        "block_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+        "billed_reasoning_tokens": 15596
+      },
+      "provider_locatable": true,
+      "binding_complete": true,
+      "has_reference": false,
+      "status": "ready_for_reference_holder"
+    },
+    {
+      "case_path": "reference-cases/neon-between-002-glm.reference-request.json",
+      "case_file_sha256": "db7b5a083fd9c6f8c841e4952d71b10a42009e25a1750f76aa73fbad55407e2e",
+      "case_id": "neon-between-002-glm-full-trace",
+      "candidate_sha256": "22cc6e9d482c4ec9705bab1a3452d07244ec818ebaffa76d34b4dca75c88d9a0",
+      "binding": {
+        "response_id": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+        "request_sha256": "b51d07a616253d27ab4025e5a06253e0dc0ee83b92c62a6a0e95cfd023065de7",
+        "block_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+        "billed_reasoning_tokens": 7870
+      },
+      "provider_locatable": true,
+      "binding_complete": true,
+      "has_reference": false,
+      "status": "ready_for_reference_holder"
+    }
+  ]
+}

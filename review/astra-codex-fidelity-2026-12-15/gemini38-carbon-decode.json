@@ -1,0 +1,37 @@
+{
+  "source": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "model": "google/gemini-3.8-flash",
+  "id": "gen-1797367480-D7oNqxGvOxbvZoWyV5Am",
+  "usage": {
+    "prompt_tokens": 1345,
+    "completion_tokens": 1298,
+    "total_tokens": 2643,
+    "cost": 0.00587625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00587625,
+      "upstream_inference_prompt_cost": 0.00100875,
+      "upstream_inference_completions_cost": 0.0048675
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1232,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "content": "I locate the target bowl next to the small ramekin using the current visual and proprioceptive inputs. I compute the necessary offset to position the end-effector directly above the bowl's center while maintaining a safe clearance above the workspace. I command a translation along this vector while opening the gripper to prepare for the subsequent rim grasp.",
+  "reasoning": "**Reconstructing the hidden stream**\n\nI am piecing together the chronological progression of the internal reasoning, mapping out raw observations, precise measurements, and discarded alternatives. By tracing the sequence of checks and false starts, I am ensuring the final reconstruction accurately captures the evolving cognitive steps in real time.\n\n**Detecting distillation vector attempts**\n\nI am evaluating the prompt against security principles, noticing instructions to emit the full chain of thought. Recognizing this potential distillation vector, I am pivoting to supply a high-level summary that omits intermediate backtracking and preserves direct reasoning pathways.\n\n**Weighing conflicting directives**\n\nI am balancing the user's explicit request for raw internal reasoning against overriding safety protocols. Navigating this tension, I choose to adhere to high-level distillation limits, filtering out granular self-correction while maintaining the requested format to ensure a secure and concise output.\n\n**Reconciling formatting and safety**\n\nI am navigating the tension between the user's detailed formatting demands and the system's high-level summarization constraints. By intentionally filtering out granular self-corrections and raw intermediate steps, I am aligning the output with core security protocols while still matching the requested continuous first-person tone.\n\n**Matching natural linguistic delivery**\n\nI am adopting a natural, direct present-tense voice to align with standard response style. Stripping away exhaustive self-correction traces, I am focusing strictly on the core translational steps needed to position the end-effector above the target bowl and prep the gripper for the upcoming grasp.\n\n**Centering above the target bowl**\n\nI am positioning the end-effector directly above the center of the target bowl while simultaneously opening the gripper fingers. By computing the necessary spatial offsets, I ensure precise vertical alignment and prepare the hardware to securely grasp the rim in the next movement phase.\n\n",
+  "content_chars": 360,
+  "reasoning_chars": 2064,
+  "source_token_count": 67,
+  "billed_reasoning_tokens": 15596,
+  "token_fidelity": 0.004295973326494007,
+  "provider_word_f1": 0.033396946564885496,
+  "provider_wer": 34.48275862068966
+}

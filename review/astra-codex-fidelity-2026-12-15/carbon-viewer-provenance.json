@@ -1,0 +1,30 @@
+{
+  "viewer_task": "ramekin-carbon-native-cot",
+  "viewer_file": "/Users/dheeraj/Documents/ChatGPT/Bowl-web-2026-12-15/client12/site/data/ramekin-carbon-native-cot.js",
+  "viewer_text_sha256": "cd1682b1443935db680b515db2c386b3195e664233fa767c48fc3b098669d65f",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "source_signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "candidate": {
+    "bytes": 38900,
+    "source_token_count": 15596,
+    "billed_reasoning_tokens": 15596,
+    "token_fidelity": 1.0,
+    "sealed_plaintext_bytes": 51837,
+    "delta_to_sealed": -12937,
+    "starts": "Base position is `[-0.66, 0, 0.912]` and `eef_position` is `[-0.20688, 0.00757, 1.19048]`,"
+  },
+  "style": {
+    "predicted_probability_direct": 0.9932120060485482,
+    "loot_probability_direct": 0.9851992059188512,
+    "headings": 0,
+    "bullets": 69,
+    "first_person_present_per_1k": 1.7409937056381413,
+    "accept_style_diagnostic": false
+  },
+  "verification_notes": [
+    "Viewer text equals the saved native candidate byte-for-byte.",
+    "The source signature is attached to the response-bound native replay.",
+    "Token count is the source model countTokens result, not decoder usage.",
+    "This remains a state-conditioned candidate, not authenticated word/byte identity."
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "audit_date": "2026-12-15",
+  "scope": "Astra private-state fidelity and statistical provenance artifacts",
+  "token_count_audit": {
+    "issue": "The original decoder-count function used max(input_tokens) from API message attribution. This includes a 4-token message envelope and therefore inflates decoded token counts.",
+    "calibration": {
+      "tokenizer": "o200k_base",
+      "nonempty_records_checked": 44,
+      "attribution_minus_tokenizer_difference": 4,
+      "all_nonempty_differences_equal_4": true,
+      "empty_proxy_rows": 2,
+      "empty_proxy_difference": 9,
+      "empty_rows_explanation": "The second 'Reply with OK only.' message has 5 content tokens plus the same 4-token message envelope."
+    },
+    "raw_selected_results": [
+      {
+        "source": "task15-repeat.json",
+        "run": 1,
+        "billed_reasoning_tokens": 134,
+        "attribution_tokens": 120,
+        "corrected_tokens": 116,
+        "raw_fidelity": 0.8955223880597015,
+        "corrected_fidelity": 0.8656716417910447
+      },
+      {
+        "source": "task15-repeat.json",
+        "run": 2,
+        "billed_reasoning_tokens": 86,
+        "attribution_tokens": 86,
+        "corrected_tokens": 82,
+        "raw_fidelity": 1.0,
+        "corrected_fidelity": 0.9534883720930233
+      },
+      {
+        "source": "task15-repeat.json",
+        "run": 3,
+        "billed_reasoning_tokens": 111,
+        "attribution_tokens": 114,
+        "corrected_tokens": 110,
+        "raw_fidelity": 0.9729729729729727,
+        "corrected_fidelity": 0.990990990990991
+      },
+      {
+        "source": "task15-candidate-select.json",
+        "run": "candidate-sweep",
+        "billed_reasoning_tokens": 81,
+        "attribution_tokens": 75,
+        "corrected_tokens": 71,
+        "raw_fidelity": 0.9259259259259258,
+        "corrected_fidelity": 0.8765432098765432
+      },
+      {
+        "source": "proxy-astra-fidelity.json",
+        "run": "proxy",
+        "billed_reasoning_tokens": 109,
+        "attribution_tokens": 115,
+        "corrected_tokens": 111,
+        "raw_fidelity": 0.944954128440367,
+        "corrected_fidelity": 0.981651376146789
+      }
+    ],
+    "raw_repeat_summary": {
+      "mean": 0.9561651203442247,
+      "median": 0.9729729729729727
+    },
+    "corrected_repeat_summary": {
+      "mean": 0.9367170016250196,
+      "median": 0.9534883720930233
+    }
+  },
+  "paper_calibration_audit": {
+    "records": 25,
+    "astra_records": 20,
+    "sol_records": 5,
+    "raw_uncorrected_mean_fidelity": 0.988297,
+    "framing_adjusted_mean_fidelity": 0.9997180946189395,
+    "framing_adjusted_median_fidelity": 1.0,
+    "method": "Compare recovered tokens with reported minus framing; the file's diff field equals recovered - (reported - framing)."
+  },
+  "state_binding_audit": {
+    "strong_evidence": "The separate replay-byte audit verified 213/213 archived files and 39/39 included-state requests byte-for-byte; 0/39 follow-ups returned the same encrypted item.",
+    "residual_gap": "The three local repeat runs in this directory record only block_chars, not response_id, request_sha256, or block_sha256. They are therefore not independently cryptographically bound to the donor response in this directory's artifacts.",
+    "future_fix": "run_repeat.py and run_candidate_select.py now record response_id, canonical request_sha256 and block_sha256 for future runs."
+  },
+  "statistical_provenance_audit": {
+    "paired_provider_text": {
+      "records": 177,
+      "tasks": 25,
+      "supported": [
+        "first-person",
+        "metacognition",
+        "uncertainty",
+        "answer-relative novelty",
+        "length"
+      ],
+      "not_supported": [
+        "verification",
+        "discourse"
+      ],
+      "caution": "These are paired reasoning-style signatures, not same-model provenance."
+    },
+    "attribution": {
+      "lab_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "exact_model_accuracy": [
+        0.73,
+        0.741573,
+        0.702381
+      ],
+      "exact_model_macro_f1": [
+        0.723715,
+        0.611027,
+        0.577061
+      ],
+      "channels": [
+        "structured_scratchpad",
+        "summary",
+        "reasoning_text"
+      ],
+      "caution": "Lab attribution is stronger than exact-model attribution; argon-to-gemini confusion dominates two channels."
+    }
+  },
+  "external_detector_audit": {
+    "conclusion": "Pangram and EditLens support AI-involvement style evidence only; published benchmark accuracy is not exact-model or same-generation provenance.",
+    "required_fields": [
+      "detector_name",
+      "detector_version",
+      "score",
+      "confidence_interval",
+      "text_window",
+      "calibration_population"
+    ]
+  },
+  "claim_ceiling": {
+    "supported_now": "Byte-preserved encrypted state; corrected token-length fidelity; AI-style and lab-level attribution.",
+    "not_claimed_yet": "Word-identical or byte-identical recovery of an authenticated same-generation private transcript.",
+    "required_to_raise_claim": "An authorized same-generation reference evaluated without exposing the private transcript."
+  }
+}

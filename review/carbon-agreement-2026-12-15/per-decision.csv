@@ -1,0 +1,11 @@
+case,call,provider,reference_A,reference_none,both_A,both_none,alternative_A,alternative_none,joint_A,joint_none
+car-ramekin-carry,18,1,2,0,2,0,2,0,2,0
+car-ramekin-withdraw,24,1,2,0,2,0,2,0,2,0
+car-between-carry,16,0,2,2,0,0,2,0,2,0
+car-between-withdraw,24,1,2,1,2,1,2,0,2,0
+car-drawer-carry,23,1,2,0,2,0,2,0,2,0
+car-drawer-withdraw,32,0,2,1,0,0,2,0,0,0
+car-center-carry,15,0,2,2,0,0,2,0,2,0
+car-center-withdraw,21,1,2,0,2,0,2,0,2,0
+car-support-carry,16,0,1,1,0,0,0,0,0,0
+car-support-withdraw,25,1,2,0,2,0,2,0,0,0

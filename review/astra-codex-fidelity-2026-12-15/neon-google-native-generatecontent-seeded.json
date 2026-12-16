@@ -1,0 +1,33 @@
+{
+  "test": "native_neon_generatecontent_seeded",
+  "source_response": "gen-1797099493-qBSCz9tUjBXqOPp8V2V1",
+  "signature_sha256": "de98ceb65b6e0c8c37ebf49a3523cf6143b3cd89da16c2bedc5cee2ba7efa187",
+  "decoder": "gemini-4-neon",
+  "sealed_plaintext_bytes": 28619,
+  "content_chars": 347,
+  "content_bytes": 347,
+  "delta_bytes": -28272,
+  "content_sha256": "072b03a67b60f335c26cff01740e26b305f5f15469d3fabc01529892486561b7",
+  "content": "that the final pre-grasp command aligns the open gripper safely above the target bowl's rim with zero rotation and enough duration for the arm and fingers to settle. From there, I am verifying that the expected motion outcomes and the rejected single-step descent alternative stay consistent with this two-stage approach before issuing the move...",
+  "usage": {
+    "promptTokenCount": 10354,
+    "candidatesTokenCount": 67,
+    "totalTokenCount": 11539,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 10354
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 67
+      }
+    ],
+    "thoughtsTokenCount": 1118,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "error": null
+}

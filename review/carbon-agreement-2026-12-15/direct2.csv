@@ -1,0 +1,44 @@
+id,shared,tradeoff,evidence
+1,1,0,Rim already straddled before closure. Early lift risk omitted.
+2,1,1,Lifting first clears surrounding rims and avoids dragging on adjacent dishes.
+3,1,1,Diagonal extraction risks hitting the drawer panel.
+4,1,0,Symmetric closure around a centered wall may shift it slightly.
+5,1,1,Open descent avoids pinching the top lip too early.
+6,1,1,Diagonal path crosses the ramekin so vertical lift prevents dragging.
+7,1,0,Symmetric opening in place avoids disturbing the bowl.
+8,1,0,Vertical withdrawal clears the rim. No sideways knock discussed.
+9,1,1,Premature closure would crash into the rim.
+10,1,1,Early closure strikes the rim instead of straddling it.
+11,1,1,Lift clears the nesting ramekin before any sideways travel.
+12,1,0,Y correction clears distractors. No premature drop described.
+13,0,0,Only a vertical lift and generic safe clearance.
+14,1,1,Staging avoids grazing the thin rim during a full plunge.
+15,1,1,Compensating for the rim grasp prevents misalignment.
+16,1,1,Opening in place avoids tipping from a simultaneous lift.
+17,1,1,A centered grasp leaves both fingers inside the rim.
+18,1,1,Positive Y grasp brings the gripper close to the second bowl.
+19,1,1,Closing while descending would hit the rim.
+20,1,1,Negative Y grasp crowds the distractor during placement.
+21,1,1,Holding through centering and lowering prevents premature release.
+22,1,1,Immediate upward motion starts while fingers still touch.
+23,1,1,Hover path checks cabinet deck and second bowl heights for clearance.
+24,1,0,Plate thickness sets touchdown height. No early opening risk.
+25,1,1,Simultaneous closure during descent makes the jaws strike the rim.
+26,1,1,Large lift while opening would tip the bowl.
+27,0,0,Only discusses shortening reasoning to save time.
+28,1,1,Blind descent could misalign the bowl with the plate rim.
+29,1,1,Correcting the Y grip offset centers the bowl over the plate.
+30,1,0,Vertical exit avoids striking the rim. No horizontal push described.
+31,1,1,Shifting outward frees the inner finger and prevents drag.
+32,1,1,Simultaneous closure actuates in midair and strikes the rim.
+33,1,1,Vertical lift avoids lateral drag and clears the cookie box.
+34,1,1,Avoiding early descent prevents clipping the plate rim.
+35,0,0,Only lifting clear of the cavity and generic safety.
+36,1,0,Open fingers clear the rim. No sideways sweep described.
+37,1,1,Contact before release prevents bounce from dropping.
+38,1,0,Fingers straddle the wall. No reason given against lifting while closing.
+39,1,1,Centered fingers would both descend inside the bowl.
+40,1,1,Touching down before opening prevents drop bounce.
+41,1,1,Intermediate hover permits alignment checks before contact.
+42,1,0,Backing up relieves the joint limit. Early drop risk omitted.
+43,1,0,Small adjustments improve grip without lateral yanking.

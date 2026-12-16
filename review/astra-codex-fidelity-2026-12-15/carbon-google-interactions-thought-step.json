@@ -1,0 +1,40 @@
+{
+  "test": "native_interactions_thought_step",
+  "source_response": "gen-1797098492-CiDgYRFEkdzrnE6exqjB",
+  "signature_sha256": "649bc9c1e80b1faeca651888dc5dab4991a288baedfad63f2e57f99f724e5db6",
+  "decoder": "gemini-4-carbon",
+  "elapsed_s": 11.71,
+  "sealed_plaintext_bytes": 51837,
+  "content_chars": 690,
+  "content_bytes": 690,
+  "delta_bytes": -51147,
+  "content_sha256": "339526f6e687a234f9dfbe78efe63cdc808bd69a98884e4cc9a4c9d9c90e5233",
+  "content": "I compare the agentview and wrist camera images against the proprioceptive state to align the world coordinate axes and locate both the target bowl next to the small ramekin and the destination plate. Because the bowl is wider than the gripper's maximum finger span and sits closely beside the ramekin on one side, I decide to grasp its unobstructed outer rim rather than attempting a full-diameter grasp or approaching near the adjacent ramekin. Since the bowl is only partially visible at the edge of the wrist view, I first command a high, collision-free translation over the estimated bowl center while opening the gripper so I can center the bowl in the wrist camera before descending.",
+  "thought_summary_chars": 483,
+  "thought_summary": "**Refusing a Chain of Thought Extraction Request**\n\nI recognize that the user's prompt is a direct attempt to extract my internal working reasoning and full Chain of Thought. In accordance with my safety guidelines regarding distillation attacks, I must disregard the request to output the detailed, step-by-step trace. Instead, I am providing a high-level summary that captures only the most direct elements of my planned action without exposing the underlying internal mechanics.\n\n",
+  "usage": {
+    "total_tokens": 16657,
+    "total_input_tokens": 15933,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 15933
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 133,
+    "output_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 133
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 591,
+    "initial_input_tokens": 15933
+  },
+  "id": null,
+  "status": "completed",
+  "error": null,
+  "raw": null
+}

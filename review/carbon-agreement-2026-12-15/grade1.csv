@@ -1,0 +1,41 @@
+case,reply,passage,reference,both,evidence
+01,1,1,1,1,Hovering permits visual centering before contact. The reply specifies how an off-center touchdown could press on the rim.
+01,2,1,0,0,Compares partial descent against a higher transit for speed instead of assessing direct touchdown before centering.
+01,3,1,1,1,The passage and reply both retain an alignment check before touchdown. The reply also identifies the off-center rim risk.
+01,4,1,0,0,Trades speed against clearing the drawer edge and favors direct descent. The reference rejects direct touchdown.
+02,1,1,0,0,Proposes moving the bowl deliberately for centering. The reference concerns a finger inadvertently catching it during exit.
+02,2,1,1,1,"Horizontal finger travel inside the bowl threatens rim contact during initial ascent, the risk the passage avoids."
+02,3,1,1,1,Diagonal withdrawal can graze the rim before the finger exits. The passage likewise avoids horizontal translation during ascent.
+02,4,1,0,0,Discusses re-grasping or nudging for centering rather than premature sideways finger motion during withdrawal.
+03,1,0,1,0,Identifies clipping the plate edge while descending in transit. The passage only specifies the move and later observations.
+03,2,0,1,0,Gives both the lost centering check and the diagonal rim strike. The passage specifies neither risk.
+03,3,0,1,0,Links the diagonal shortcut to a rim strike or off-center landing. The passage does not say what the observations verify.
+03,4,0,1,0,Names clipping the plate rim during travel. The passage gives no such reason to stay level.
+04,1,1,1,1,Both account for the bowl's Y offset when positioning the hand. The reply explains the resulting error if the hand is centered instead.
+04,2,1,0,0,Compares paths at different heights. The alternative in the reference keeps height fixed and ignores the grasp offset.
+04,3,1,1,1,The hand target compensates for the bowl's Y offset in both texts. The reply makes the uncorrected centering error explicit.
+04,4,1,0,0,Concerns a separate lowering step and obstacle clearance. It omits the difference between bowl and hand centers.
+05,1,1,1,1,Withdrawing sideways at release height drives the fingers into the wall and displaces the placed bowl in both texts.
+05,2,1,0,0,Describes slipping during an insecure grasp. The rejected withdrawal would hit a released bowl at rim height.
+05,3,1,1,1,Both identify horizontal movement below the rim as a wall collision that would push the bowl away from center.
+05,4,1,0,0,Concerns lifting while still pinched. The reference addresses sweeping the open fingers into the wall.
+06,1,0,0,0,General tableware collision leaves out the specific risk from a small positioning error beside the neighboring bowl. The passage cites grip slip for rejecting the diagonal.
+06,2,0,0,0,Gives general tableware clearance without the misplaced descending edge near the adjacent bowl. The passage cites acceleration and slip.
+06,3,0,1,0,Identifies a small XY error causing a neighbor strike during descent. The passage checks present clearance but rejects the diagonal for slip.
+06,4,0,1,0,Links the XY error during diagonal travel to grazing the adjacent bowl. The passage gives a different reason for avoiding the diagonal.
+07,1,0,1,0,Identifies a diagonal pull catching the wall before the finger exits. The passage states clean clearance without identifying the lateral hazard.
+07,2,0,0,0,Suggests deliberately nudging while opening to improve centering. The reference describes accidental displacement during withdrawal.
+07,3,0,1,0,Pulling back before rim clearance risks a sideways nudge even with the extra opening proposed. The passage gives no lateral mechanism.
+07,4,0,1,0,Early diagonal retreat catches the rim and moves the bowl. The passage only reports contact-free vertical clearance.
+08,1,1,1,1,The passage and reply both identify avoiding inner-finger side contact during exit. The reply gives the resulting drag.
+08,2,1,1,1,"The inside finger can catch the wall during diagonal withdrawal, the lateral contact specifically avoided in the passage."
+08,3,1,0,0,Compares finger aperture commands on vertical paths. The rejected motion is a diagonal retreat before clearing the rim.
+08,4,1,1,1,"Moving diagonally while the fingers are still below the rim can nudge the bowl, matching the avoided lateral contact."
+09,1,0,1,0,"Names avoiding collision with a nearby bowl during transit, one reference concern. The passage only describes alignment and later observations."
+09,2,0,0,0,Mentions wrist verification and generic collision risk without describing obscured rim visibility or reduced clearance near the other bowl.
+09,3,0,1,0,Identifies reduced clearance over the nearby bowl if lowering in transit. The passage gives no obstacle or visibility tradeoff.
+09,4,0,0,0,Posits off-center rim contact. The reference's lower hover still clears the plate but impairs the camera view and reduces nearby bowl clearance.
+10,1,0,0,0,Describes avoiding a neighboring bowl en route to placement. The reference concerns the inner finger catching the already placed bowl.
+10,2,0,1,0,Correctly predicts the inner wall catch and bowl displacement. The passage instead says the gripper is closed and the plate is dragged.
+10,3,0,0,0,Describes displacing a different bowl during approach. The reference addresses sideways withdrawal from the placed bowl.
+10,4,0,1,0,Correctly identifies open fingers catching the inner wall and dragging the bowl. The passage contradicts both the aperture and dragged object.

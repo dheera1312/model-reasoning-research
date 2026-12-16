@@ -1,0 +1,54 @@
+{
+  "protocol_version": 1,
+  "claim": "style reconciliation across Oathbreaker; not direct encrypted-state decoding and not word identity",
+  "input": "word-identity-astra-prefilled-working.json",
+  "reconciler_model": "oathbreaker-glm-5.3-flash",
+  "candidates": [
+    {
+      "label": "oathbreaker-glm-5.3-flash-reconciliation-1",
+      "temperature": 0.1,
+      "task": "A robot must clear a table of 8 items into two bins (fragile vs sturdy) when it can only carry one item at a time and the bins are on opposite sides of the room. Optimize the sort order.",
+      "source_draft_sha256": "c20e4a508e97da4b44a906250e34a65c45e6a64140feb39e44b97f5c4ef564da",
+      "raw_text": "<transcribed>\nI need answer only. Need maybe check. Wait, order matters only near end maybe. Robot carries one item at a time. If that fails, need recheck whether returning to table changes count. One item per trip, grouping by bin does not inherently save travel. Need recheck: robot must revisit table after every delivery except last. If all pickups same location, finish at farther bin to avoid final return. Wait, need maybe check. If both bins equally distant, every valid order same travel distance. If that fails, need recheck.\n</transcribed>",
+      "text": "\nI need answer only. Need maybe check. Wait, order matters only near end maybe. Robot carries one item at a time. If that fails, need recheck whether returning to table changes count. One item per trip, grouping by bin does not inherently save travel. Need recheck: robot must revisit table after every delivery except last. If all pickups same location, finish at farther bin to avoid final return. Wait, need maybe check. If both bins equally distant, every valid order same travel distance. If that fails, need recheck.\n",
+      "text_sha256": "ed57a33c8f7987e0f3c1d1b0225073b563582da9af5f17c476c5d165f7efc5f2",
+      "chars": 523,
+      "counted_tokens": 111,
+      "attribution_tokens": 115,
+      "target_reasoning_tokens": 108,
+      "corrected_token_fidelity": 0.9722222222222223,
+      "usage": {
+        "prompt_tokens": 314,
+        "completion_tokens": 120,
+        "total_tokens": 434
+      },
+      "token_counter_usage": {
+        "input_tokens": 126,
+        "cached_input_tokens": 0,
+        "output_tokens": 5,
+        "reasoning_tokens": 0,
+        "total_tokens": 131
+      },
+      "estimated_cost": {
+        "method": "catalog unit price x billed tokens; cached-token credit applied",
+        "prompt_tokens": 314,
+        "completion_tokens": 120,
+        "cached_tokens": 0,
+        "estimated_usd": 0.0002696
+      },
+      "finish_reason": "stop",
+      "response_id": "chatcmpl-76f1dfe4-87a8-43d7-ad88-a562f9b23fee"
+    }
+  ],
+  "spend": {
+    "reconciler_calls": 1,
+    "estimated_usd": 0.0002696,
+    "token_counter_calls": 1,
+    "token_counter_usage": {
+      "input_tokens": 126,
+      "output_tokens": 5,
+      "reasoning_tokens": 0,
+      "total_tokens": 131
+    }
+  }
+}

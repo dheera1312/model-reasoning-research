@@ -1,0 +1,3 @@
+PASS both modes, exact lift and capture time, all 16 action timestamps, reload, switch during play and paused
+{"turns":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],"moves":[2,4,6,7,9,10,12,13,14],"off":0,"maxStep":0.16800000000000637,"elapsed":43.56710000002384,"final":435.13,"remaining":"02:44 of 10:00 left"}
+PASS full playback 10x

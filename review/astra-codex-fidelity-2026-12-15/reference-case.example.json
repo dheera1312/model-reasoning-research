@@ -1,0 +1,10 @@
+{
+  "case_id": "REPLACE_WITH_RESPONSE_ID_OR_HASH_LABEL",
+  "response_id": "REPLACE_WITH_PROVIDER_RESPONSE_ID",
+  "request_sha256": "REPLACE_WITH_REQUEST_ENVELOPE_SHA256",
+  "block_sha256": "REPLACE_WITH_ENCRYPTED_ITEM_SHA256",
+  "billed_reasoning_tokens": 0,
+  "decoder_model": "gpt-6-luna",
+  "reference_text": "REPLACE_WITH_AUTHORIZED_REFERENCE_TRANSCRIPT",
+  "candidate_text": "REPLACE_WITH_DECODED_CANDIDATE"
+}

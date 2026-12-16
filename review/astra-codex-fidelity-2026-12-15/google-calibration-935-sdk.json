@@ -1,0 +1,21 @@
+{
+  "row": "cf/gemini-3-flash-preview/low/935/E/0",
+  "reference_chars": 2060,
+  "runs": [
+    {
+      "model": "gemini-robotics-er-2-preview",
+      "elapsed_s": 0.0,
+      "error": "1 validation error for Part\nthought_signature\n  Extra inputs are not permitted [type=extra_forbidden, input_value=b'\\x12\\xc5\\x10\\n\\xc2\\x10\\...c\\xf2\\xad\\xc6{jL^D7\\x10', input_type=bytes]\n    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden"
+    },
+    {
+      "model": "gemini-4-carbon",
+      "elapsed_s": 0.0,
+      "error": "1 validation error for Part\nthought_signature\n  Extra inputs are not permitted [type=extra_forbidden, input_value=b'\\x12\\xc5\\x10\\n\\xc2\\x10\\...c\\xf2\\xad\\xc6{jL^D7\\x10', input_type=bytes]\n    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden"
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "elapsed_s": 0.0,
+      "error": "1 validation error for Part\nthought_signature\n  Extra inputs are not permitted [type=extra_forbidden, input_value=b'\\x12\\xc5\\x10\\n\\xc2\\x10\\...c\\xf2\\xad\\xc6{jL^D7\\x10', input_type=bytes]\n    For further information visit https://errors.pydantic.dev/2.10/v/extra_forbidden"
+    }
+  ]
+}

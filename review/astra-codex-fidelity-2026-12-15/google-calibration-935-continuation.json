@@ -1,0 +1,69 @@
+{
+  "row": "cf/gemini-3-flash-preview/low/935/E/0",
+  "reference_chars": 2060,
+  "reference_tokens": 636,
+  "runs": [
+    {
+      "variant": "robotics_empty",
+      "model": "gemini-robotics-er-2-preview",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "variant": "robotics_current",
+      "model": "gemini-robotics-er-2-preview",
+      "chars": 537,
+      "tokens": 139,
+      "raw_byte_exact": false,
+      "normalized_exact": false,
+      "wer": 0.8899082568807339,
+      "word_f1": 0.3230403800475059,
+      "text": "To solve the problem of finding the maximum value of the expression, we can construct the parse tree of the expression and apply tree dynamic programming. Since the minimum of the number of plus and minus operators is at most 100, we can define our DP state over the smaller operator count to keep the time complexity feasible. For each node, we compute the maximum and minimum possible values for each possible number of the chosen operator used in its subtree, combining the states of left and right children in a knapsack-like manner.",
+      "usage": {
+        "promptTokenCount": 659,
+        "candidatesTokenCount": 106,
+        "totalTokenCount": 1253,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 659
+          }
+        ],
+        "thoughtsTokenCount": 488,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    },
+    {
+      "variant": "robotics_thought_only",
+      "model": "gemini-robotics-er-2-preview",
+      "chars": 909,
+      "tokens": 278,
+      "raw_byte_exact": false,
+      "normalized_exact": false,
+      "wer": 0.8685015290519877,
+      "word_f1": 0.37894736842105264,
+      "text": "*   To compute the transitions for a node with children `L` and `R`:\n        *   We combine the states of `L` and `R` using the knapsack-like merging technique.\n        *   The operator at the current node can be either '+' or '-'.\n        *   If the current operator is '+', the total number of target operators (say, pluses) used is $p_L + p_R + 1$. The value is the sum of the subproblems.\n        *   If the current operator is '-', the total number used is $p_L + p_R$. The value is the difference of the subproblems.\n        *   Since we need to compute both the minimum and maximum possible values to correctly handle the subtraction transition, each DP state should store both `dp_min` and `dp_max`.\n    *   The overall complexity of merging subtrees will be $O(N \\cdot K)$ because the size of the state is bounded by $K = \\min(P, M) \\le 100$, which easily runs within the time limit for $N \\le 10^4$.",
+      "usage": {
+        "promptTokenCount": 667,
+        "candidatesTokenCount": 245,
+        "totalTokenCount": 1143,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 667
+          }
+        ],
+        "thoughtsTokenCount": 231,
+        "serviceTier": "standard"
+      },
+      "finish_reason": "STOP",
+      "error": null
+    },
+    {
+      "variant": "carbon_empty",
+      "model": "gemini-4-carbon",
+      "error": "HTTP Error 400: Bad Request"
+    }
+  ]
+}

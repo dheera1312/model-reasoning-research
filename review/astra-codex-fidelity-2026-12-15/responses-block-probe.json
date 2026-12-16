@@ -1,0 +1,94 @@
+{
+  "id": "gen-1797359483-rW2SgUdydLLNdOw4Juw0",
+  "object": "response",
+  "created_at": 1797359483,
+  "model": "google/gemini-4-carbon",
+  "status": "completed",
+  "completed_at": 1797359517,
+  "output": [
+    {
+      "id": "rs_tmp_fhz55tc9jai",
+      "type": "reasoning",
+      "status": "completed",
+      "content": [
+        {
+          "type": "reasoning_text",
+          "text": "**Prioritizing Task Elements**\n\nI'm currently focused on dissecting the core constraints of the robot's task. My initial thoughts are on how to efficiently manage the one-item carrying capacity and the spatially separated bins, as these seem to be the primary drivers of complexity for the optimization challenge.\n\n**Refining Path Strategies**\n\nI'm now considering how to best navigate between the distinct operational zones within the environment. My focus is on developing efficient pathfinding algorithms that account for the bin locations and the single-item carrying constraint, aiming to minimize travel time and maximize throughput for the sorting task.\n\n**Formulating Binning Logic**\n\nI'm concentrating on the critical decision of which bin to deposit each item into. My current thoughts are on how to establish a clear, direct logic for assigning items to the 'fragile' or 'sturdy' bins, ensuring this assignment is optimally integrated with the pathfinding and one-item carrying constraints to achieve the task efficiently.\n\n**Optimizing Item Sequencing**\n\nI'm reassessing the item delivery sequence. My current thinking is that the crucial optimization lies in strategically selecting which item to deliver last. By sending the item destined for the furthest bin last, I can eliminate the longest return trip to the table entirely, thereby maximizing efficiency.\n\n**Balancing Pick-up Strategies**\n\nI'm now considering the implications of items being equidistant from the robot. My current focus is on integrating safety protocols, prioritizing the removal of fragile items or those that obstruct access to others, to prevent potential collisions and optimize the pick-up sequence.\n\n**Refining Item Selection**\n\nI'm now thinking about the best way to select the next item for retrieval. My focus is on efficiently handling situations where multiple items are equally distant, prioritizing fragile items or those blocking access to others to maintain safety and optimize the pick-up order.\n\n**Revising Drop-off Strategy**\n\nI'm now analyzing the path constraints and realize that with the one-item carry limit, every drop-off except the last necessitates a return trip to the table. This leads me to conclude that the optimal strategy involves saving an item destined for the farther bin for the very last delivery, thereby eliminating its return journey.\n\n"
+        }
+      ],
+      "summary": []
+    },
+    {
+      "id": "msg_tmp_h9xs5i01fi",
+      "type": "message",
+      "role": "assistant",
+      "status": "completed",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "I analyze the robot's movement constraints and recognize that carrying one item at a time requires a round trip between the table and a bin for every item except the last one. Because the order of the first seven items does not change the total travel distance, I minimize path length by saving an item destined for the farther bin for the final trip. To reduce the risk of accidental collisions on the tabletop during manipulation, I prioritize clearing accessible fragile items first before moving on to the sturdy items.",
+          "annotations": [],
+          "logprobs": []
+        }
+      ]
+    },
+    {
+      "id": "rs_tmp_ak61q9s62p",
+      "type": "reasoning",
+      "status": "completed",
+      "summary": [],
+      "encrypted_content": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LWNhcmJvbi0yMDI2MTExMHxnb29nbGUtdmVydGV4L2dsb2JhbCJ9"
+    }
+  ],
+  "error": null,
+  "incomplete_details": null,
+  "access_programs": null,
+  "tools": [],
+  "tool_choice": "auto",
+  "parallel_tool_calls": true,
+  "max_output_tokens": 6000,
+  "temperature": 0,
+  "top_p": 1,
+  "presence_penalty": 0,
+  "frequency_penalty": 0,
+  "top_logprobs": 0,
+  "max_tool_calls": null,
+  "metadata": {},
+  "background": false,
+  "previous_response_id": null,
+  "service_tier": "default",
+  "truncation": "disabled",
+  "store": false,
+  "instructions": null,
+  "text": {
+    "format": {
+      "type": "text"
+    }
+  },
+  "reasoning": {
+    "effort": "high",
+    "summary": "detailed"
+  },
+  "safety_identifier": null,
+  "prompt_cache_key": null,
+  "prompt_cache_options": null,
+  "usage": {
+    "input_tokens": 338,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens": 1768,
+    "output_tokens_details": {
+      "reasoning_tokens": 1670
+    },
+    "total_tokens": 2106,
+    "cost": 0.036712,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.036712,
+      "upstream_inference_input_cost": 0.001352,
+      "upstream_inference_output_cost": 0.03536
+    }
+  }
+}
