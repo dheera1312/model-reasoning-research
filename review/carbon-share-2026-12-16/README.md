@@ -36,6 +36,7 @@ The precise limit is stated on the proof: Carbon wording is not yet independentl
 | `evidence.json`, `files.json` | Turn hashes and deployed asset hashes. |
 | `verification/` | Offline evidence viewer, protocol, metrics and screenshots. |
 | `deploy/` | Static Fly deployment, including the recorded frames and simulation video. |
+| `latest-local.html` | Standalone self-contained viewer snapshot, retained alongside the deployable copy. |
 | `*.log`, `*.cjs`, `*.py` | Local QA, public-DNS checks and packaging/verification utilities. |
 
 ## Sample links
@@ -65,4 +66,4 @@ python3 ../../tools/verify_known_reasoning.py
 shasum -a 256 -c ../known-reasoning-2026-12-16/SHA256SUMS
 ```
 
-The public sample remains separate from this evidence bundle. The standalone `latest-local.html` viewer was not duplicated here; `deploy/www` is the packaged copy.
+The public sample remains separate from this evidence bundle. The standalone `latest-local.html` viewer and the packaged `deploy/www` copy are both retained; only vendored `verification/node_modules` is omitted.
